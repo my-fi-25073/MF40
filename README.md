@@ -1,49 +1,20 @@
-# MF40 PCB Project
+# MF40
 
-[한국어 README](README.ko.md)
+[한국어](README.ko.md)
 
-MF40 is my-fi's mini 40% custom keyboard PCB family. The variants share the same general design direction, but differ by horizontal width, column configuration, and bottom-row style.
+| PCB | Layout | Spacebar options | Files |
+| --- | --- | --- | --- |
+| [R12AW](KicadFiles/R12-AW/R12-AW.kicad_pro) | 12u · 12 columns · WK | 4.5u, 5u, 7u or 2u + 1u + 2u | [QMK](FirmwareFiles/mf40_r12aw/readme.md) · [VIA](FirmwareFiles/mf40_r12aw/via.json) |
+| [R13AH](KicadFiles/R13-AH/R13-AH.kicad_pro) | 13u · 13 columns · HHKB (1.125u) | 6.25u or split | [QMK](FirmwareFiles/mf40_r13ah/readme.md) · [VIA](FirmwareFiles/mf40_r13ah/via.json) |
+| [R13AW](KicadFiles/R13-AW/R13-AW.kicad_pro) | 13u · 13 columns · WK | 6u, 2-piece split or 4-piece split | [QMK](FirmwareFiles/mf40_r13aw/readme.md) · [VIA](FirmwareFiles/mf40_r13aw/via.json) |
+| [R13BW](KicadFiles/R13-BW/R13-BW.kicad_pro) | 13u · 12 columns · WK | 6u, 2-piece split or 4-piece split | [QMK](FirmwareFiles/mf40_r13bw/readme.md) · [VIA](FirmwareFiles/mf40_r13bw/via.json) |
 
-This repository contains the hardware design files, QMK/VIA firmware source files, and sample plate drawing files for the MF40 PCBs.
+- **R13AH and R13AW** — 2u or split Backspace
+- **R13BW** — ANSI, ISO, split or BAE Enter. Either Shift key can be split independently.
 
-## Type
+## Licenses
 
-The type indicates the PCB width and layout configuration.
+- Original hardware designs by MYFI — [MIT](LICENSE)
+- QMK firmware — [GNU GPL and file notices](FirmwareFiles/LICENSE.md)
 
-* `12` / `13`: Indicates the horizontal PCB length in Cherry MX unit increments.
-* `A`: Indicates a configuration where the horizontal width is fully filled with 1u columns.
-* `B`: Indicates a configuration with one fewer column than the `A` configuration at the same horizontal width.
-* `W`: Indicates support for a full WK-style bottom row.
-* `H`: Indicates support for a 1.125u HHKB-style bottom row.
-
-## Variants
-
-| Variant      | Layout Configuration              | Main Layout Options                                                      |
-| ------------ | --------------------------------- | ------------------------------------------------------------------------ |
-| `MF40-R12AW` | 12u, 12-column, WK-style layout   | 3-split spacebar, 4.5u, 5u, or 7u spacebar                               |
-| `MF40-R13AH` | 13u, 13-column, HHKB-style layout | Split or 2u Backspace, 6.25u or split spacebar                           |
-| `MF40-R13AW` | 13u, 13-column, WK-style layout   | Split or 2u Backspace, 6u or split spacebar                              |
-| `MF40-R13BW` | 13u, 12-column, WK-style layout   | ANSI/ISO/split/BAE Enter, left/right Shift options, 6u or split spacebar |
-
-## Repository Structure
-
-```text
-KicadFiles/       KiCad schematic and PCB files
-FirmwareFiles/    QMK/VIA firmware source folders
-PlateFiles/       DXF plate drawing files
-OtherFiles/       Other project files
-```
-
-## Firmware
-
-Each firmware folder under `FirmwareFiles/` corresponds to one PCB variant. To compile the firmware, copy the relevant folder into QMK's `keyboards/` directory.
-
-The firmware supports VIA and custom LED control.
-
-## Hardware
-
-Each PCB variant is managed as an independent KiCad project under `KicadFiles/`. If production outputs are available, they are placed in the `production/` directory of each variant.
-
-## License
-
-See [LICENSE](LICENSE).
+Third-party materials retain their own licenses.
