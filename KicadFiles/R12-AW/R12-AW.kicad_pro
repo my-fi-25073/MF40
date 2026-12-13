@@ -78,63 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|182311250|75155000|12dfb324-a507-4866-bd91-88fe62fb0007|8bce8f6a-7b37-4e37-9cc9-acf1204c9bbf",
-          ""
-        ],
-        [
-          "courtyards_overlap|203742500|75155000|6ffab121-2938-44b2-b3b5-c80e44f914d9|fcc1a81a-5523-40ab-a2bc-549445cdcc84",
-          ""
-        ],
-        [
-          "courtyards_overlap|206123750|56105000|3847a054-b28f-49f8-991a-bbb42d022e94|f72ddfef-0b79-4443-aaac-de571f6125c1",
-          ""
-        ],
-        [
-          "courtyards_overlap|215648750|56105000|414a01ba-7a9b-4f23-9064-ba2942180c5a|f72ddfef-0b79-4443-aaac-de571f6125c1",
-          ""
-        ],
-        [
-          "courtyards_overlap|220113750|56105000|3847a054-b28f-49f8-991a-bbb42d022e94|414a01ba-7a9b-4f23-9064-ba2942180c5a",
-          ""
-        ],
-        [
-          "courtyards_overlap|229638750|56105000|414a01ba-7a9b-4f23-9064-ba2942180c5a|64130bc9-f7de-48ff-9e22-146b5bcb315e",
-          ""
-        ],
-        [
-          "courtyards_overlap|229638750|56105000|414a01ba-7a9b-4f23-9064-ba2942180c5a|74403b46-8719-4e40-8ab7-513d50d4b0fe",
-          ""
-        ],
-        [
-          "courtyards_overlap|239163750|56105000|64130bc9-f7de-48ff-9e22-146b5bcb315e|74403b46-8719-4e40-8ab7-513d50d4b0fe",
-          ""
-        ],
-        [
-          "courtyards_overlap|44198750|75155000|43a4662a-3dc3-41ef-98cf-7bbcfef5b78f|718c8336-792a-4a76-a987-434c4c02f31f",
-          ""
-        ],
-        [
-          "courtyards_overlap|77238750|75155000|a60fb64c-57d0-4b84-b990-4311d75d927e|c98aa071-5fdb-4c5f-820d-0f63ed34b545",
-          ""
-        ],
-        [
-          "extra_footprint|225780000|32770000|d30dad96-ab4e-4362-9590-82c53ff19ea1|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "hole_clearance|184543750|82150000|caf03766-3a8a-4ec8-b4d8-734ca2f3631f|7e48c5e9-9555-4948-b7e0-15a24d80c892",
-          ""
-        ],
-        [
-          "hole_clearance|208356250|82150000|01fd8868-5723-416a-b95c-f581038750b3|032eb9dd-552f-41a6-8479-c0083d6c6523",
-          ""
-        ],
-        [
-          "hole_clearance|210737500|63100000|190c5033-ca56-45a3-9b86-2767103fa78f|1ac80910-7155-484f-b55b-5820428bb4b9",
-          ""
-        ],
-        [
-          "hole_clearance|234550000|56115000|f72f54c9-21f4-4a61-ae5d-b3c586a1f44c|b3fb81ef-e01c-423e-ac92-a2f369e04045",
           ""
         ],
         [
