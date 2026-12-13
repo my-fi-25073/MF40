@@ -64,24 +64,32 @@ enum my_keymap_layers
 // 커스텀 키코드 정의
 enum my_keycodes
 {
-    GO_LEFT = QK_KB_0, // ctrl + left, left desktop, win ctrl <
-    GO_RGHT,           // ctrl + right, right desktop, win ctrl >
-    GO_UP,             // ctrl + up, mission control, win tab
+    OS_VDL = QK_KB_0, // virtual desktop left
+    OS_VDR,           // virtual desktop right
+    OS_OVV,           // OS overview
+    OS_WDL,           // word left
+    OS_WDR,           // word right
+    OS_LANG,          // input language
+    OS_SRCH,          // system search
+    OS_PSCR,          // full screenshot
+    OS_CPTR,          // area screenshot
+    OS_PATH,          // copy selected file/folder path
+    OS_EMOJ,          // emoji picker
+    OS_DEL,           // delete selected item
+    OS_REN,           // rename selected item
+    OS_LOCK,          // lock screen
+    OS_APP,           // app switcher
+    OS_CMD,           // lctl on Windows, lgui on macOS
+    OS_CTL,           // lgui on Windows, lctl on macOS
 
-    WO_LEFT, // next word
-    WO_RGHT, // prev word
-    OS_LANG, // change language, ctrl + space at mac, right alt at window
-    OS_PSCR,
-
-    MC_LCMD, // work lcmd on mac, lctl on win
-    MC_LCTL, // work lctl on mac, lgui on win
-
-    VS_BRCK, // visual studio put break point
-    VC_FLDA, // visual studio code fold all
-    VC_UFDA, // visual studio code unfold all
-    VC_FLDR, // visual studio code fold recursive
-    VC_UFDR, // visual studio code unfold recursive
-    OS_CPATH, // copy selected file/folder path, cmd+opt+c on mac, ctrl+shift+c on win
+    GO_LEFT = OS_VDL,
+    GO_RGHT = OS_VDR,
+    GO_UP = OS_OVV,
+    WO_LEFT = OS_WDL,
+    WO_RGHT = OS_WDR,
+    MC_LCMD = OS_CMD,
+    MC_LCTL = OS_CTL,
+    OS_CPATH = OS_PATH,
 };
 
 // 핸들러 진입점: 처리했다면 false 반환(상위 처리 중단), 미처리면 true 반환

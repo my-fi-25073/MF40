@@ -34,212 +34,212 @@
                 "4 Split Style"
             ]
         ],
-        "keymap": [
+        "keymap": 
         [
-            {
-            "x": 5.5,
-            "c": "#777777",
-            "w": 1.5
-            },
-            "0,0",
-            {
-            "c": "#cccccc"
-            },
-            "0,1",
-            "0,2",
-            "0,3",
-            "0,4",
-            "0,5",
-            "0,6",
-            "0,7",
-            "0,8",
-            "0,9",
-            "0,10",
-            {
-            "c": "#aaaaaa",
-            "w": 1.5
-            },
-            "0,11\n\n\n0,0",
-            {
-            "x": 2,
-            "c": "#777777",
-            "w": 1.25,
-            "h": 2,
-            "w2": 1.5,
-            "h2": 1,
-            "x2": -0.25
-            },
-            "1,11\n\n\n0,2",
-            {
-            "x": 1.75,
-            "c": "#aaaaaa",
-            "w": 1.5
-            },
-            "0,11\n\n\n0,2",
-            {
-            "x": 1.75,
-            "c": "#777777",
-            "w": 1.5,
-            "h": 2,
-            "w2": 2.25,
-            "h2": 1,
-            "x2": -0.75,
-            "y2": 1
-            },
-            "1,11\n\n\n0,3"
-        ],
-        [
-            {
-            "x": 5.5,
-            "c": "#aaaaaa",
-            "w": 1.75
-            },
-            "1,0",
-            {
-            "c": "#cccccc"
-            },
-            "1,1",
-            "1,2",
-            "1,3",
-            "1,4",
-            "1,5",
-            "1,6",
-            "1,7",
-            "1,8",
-            "1,9",
-            {
-            "c": "#777777",
-            "w": 2.25
-            },
-            "1,11\n\n\n0,0",
-            {
-            "x": 1,
-            "c": "#cccccc"
-            },
-            "1,10\n\n\n0,2",
-            {
-            "x": 2.25
-            },
-            "1,10\n\n\n0,2",
-            {
-            "c": "#777777",
-            "w": 1.25
-            },
-            "1,11\n\n\n0,2"
-        ],
-        [
-            {
-            "c": "#aaaaaa",
-            "w": 1.25
-            },
-            "2,0\n\n\n1,2",
-            "2,1\n\n\n1,2",
-            {
-            "x": 0.5
-            },
-            "2,0\n\n\n1,1",
-            {
-            "w": 1.25
-            },
-            "2,1\n\n\n1,1",
-            {
-            "x": 0.5,
-            "w": 2.25
-            },
-            "2,1\n\n\n1,0",
-            {
-            "c": "#cccccc"
-            },
-            "2,2",
-            "2,3",
-            "2,4",
-            "2,5",
-            "2,6",
-            "2,7",
-            "2,8",
-            "2,9",
-            {
-            "c": "#aaaaaa",
-            "w": 2.75
-            },
-            "2,11\n\n\n2,0",
-            {
-            "x": 0.5,
-            "c": "#cccccc"
-            },
-            "2,10\n\n\n2,1",
-            {
-            "c": "#aaaaaa",
-            "w": 1.75
-            },
-            "2,11\n\n\n2,1",
-            {
-            "x": 0.5,
-            "w": 1.75
-            },
-            "2,11\n\n\n2,2",
-            "2,12\n\n\n2,2"
-        ],
-        [
-            {
-            "x": 5.5,
-            "w": 1.25
-            },
-            "3,0",
-            "3,1",
-            {
-            "w": 1.25
-            },
-            "3,2",
-            {
-            "c": "#cccccc",
-            "w": 6
-            },
-            "3,5\n\n\n2,0",
-            {
-            "c": "#aaaaaa",
-            "w": 1.25
-            },
-            "3,9",
-            "3,10",
-            {
-            "w": 1.25
-            },
-            "3,12"
-        ],
-        [
-            {
-            "x": 9,
-            "c": "#cccccc",
-            "w": 3
-            },
-            "3,4\n\n\n2,1",
-            {
-            "w": 3
-            },
-            "3,7\n\n\n2,1"
-        ],
-        [
-            {
-            "x": 9,
-            "w": 1.25
-            },
-            "3,3\n\n\n2,2",
-            {
-            "w": 1.75
-            },
-            "3,4\n\n\n2,2",
-            {
-            "w": 1.75
-            },
-            "3,7\n\n\n2,2",
-            {
-            "w": 1.25
-            },
-            "3,8\n\n\n2,2"
-        ]
-        ]
-                   
+  [
+    {
+      "x": 5.5,
+      "c": "#777777",
+      "w": 1.5
+    },
+    "0,0",
+    {
+      "c": "#cccccc"
+    },
+    "0,1",
+    "0,2",
+    "0,3",
+    "0,4",
+    "0,5",
+    "0,6",
+    "0,7",
+    "0,8",
+    "0,9",
+    "0,10",
+    {
+      "c": "#aaaaaa",
+      "w": 1.5
+    },
+    "0,11\n\n\n0,0",
+    {
+      "x": 2,
+      "c": "#777777",
+      "w": 1.25,
+      "h": 2,
+      "w2": 1.5,
+      "h2": 1,
+      "x2": -0.25
+    },
+    "1,11\n\n\n0,1",
+    {
+      "x": 1.75,
+      "c": "#aaaaaa",
+      "w": 1.5
+    },
+    "0,11\n\n\n0,2",
+    {
+      "x": 1.75,
+      "c": "#777777",
+      "w": 1.5,
+      "h": 2,
+      "w2": 2.25,
+      "h2": 1,
+      "x2": -0.75,
+      "y2": 1
+    },
+    "1,11\n\n\n0,3"
+  ],
+  [
+    {
+      "x": 5.5,
+      "c": "#aaaaaa",
+      "w": 1.75
+    },
+    "1,0",
+    {
+      "c": "#cccccc"
+    },
+    "1,1",
+    "1,2",
+    "1,3",
+    "1,4",
+    "1,5",
+    "1,6",
+    "1,7",
+    "1,8",
+    "1,9",
+    {
+      "c": "#777777",
+      "w": 2.25
+    },
+    "1,11\n\n\n0,0",
+    {
+      "x": 1,
+      "c": "#cccccc"
+    },
+    "1,10\n\n\n0,1",
+    {
+      "x": 2.25
+    },
+    "1,10\n\n\n0,2",
+    {
+      "c": "#777777",
+      "w": 1.25
+    },
+    "1,11\n\n\n0,2"
+  ],
+  [
+    {
+      "c": "#aaaaaa",
+      "w": 1.25
+    },
+    "2,0\n\n\n1,2",
+    "2,1\n\n\n1,2",
+    {
+      "x": 0.5
+    },
+    "2,0\n\n\n1,1",
+    {
+      "w": 1.25
+    },
+    "2,1\n\n\n1,1",
+    {
+      "x": 0.5,
+      "w": 2.25
+    },
+    "2,1\n\n\n1,0",
+    {
+      "c": "#cccccc"
+    },
+    "2,2",
+    "2,3",
+    "2,4",
+    "2,5",
+    "2,6",
+    "2,7",
+    "2,8",
+    "2,9",
+    {
+      "c": "#aaaaaa",
+      "w": 2.75
+    },
+    "2,11\n\n\n2,0",
+    {
+      "x": 0.5,
+      "c": "#cccccc"
+    },
+    "2,10\n\n\n2,1",
+    {
+      "c": "#aaaaaa",
+      "w": 1.75
+    },
+    "2,11\n\n\n2,1",
+    {
+      "x": 0.5,
+      "w": 1.75
+    },
+    "2,11\n\n\n2,2",
+    "2,12\n\n\n2,2"
+  ],
+  [
+    {
+      "x": 5.5,
+      "w": 1.25
+    },
+    "3,0",
+    "3,1",
+    {
+      "w": 1.25
+    },
+    "3,2",
+    {
+      "c": "#cccccc",
+      "w": 6
+    },
+    "3,5\n\n\n3,0",
+    {
+      "c": "#aaaaaa",
+      "w": 1.25
+    },
+    "3,9",
+    "3,10",
+    {
+      "w": 1.25
+    },
+    "3,12"
+  ],
+  [
+    {
+      "x": 9,
+      "c": "#cccccc",
+      "w": 3
+    },
+    "3,4\n\n\n3,1",
+    {
+      "w": 3
+    },
+    "3,7\n\n\n3,1"
+  ],
+  [
+    {
+      "x": 9,
+      "w": 1.25
+    },
+    "3,3\n\n\n3,2",
+    {
+      "w": 1.75
+    },
+    "3,4\n\n\n3,2",
+    {
+      "w": 1.75
+    },
+    "3,7\n\n\n3,2",
+    {
+      "w": 1.25
+    },
+    "3,8\n\n\n3,2"
+  ]
+]
     },
     "menus": [
         {
@@ -770,79 +770,89 @@
     ],
     "customKeycodes": [
         {
-            "title": "Go to the virtual desktop on the left",
-            "name": "VD Left",
+            "title": "Switch to the virtual desktop on the left. Sends Windows+Control+Left on Windows and Control+Left to move to the Space on the left on macOS.",
+            "name": "Virtual Desktop Left",
             "shortName": "VD Left"
         },
         {
-            "title": "Go to the virtual desktop on the right",
-            "name": "VD Right",
+            "title": "Switch to the virtual desktop on the right. Sends Windows+Control+Right on Windows and Control+Right to move to the Space on the right on macOS.",
+            "name": "Virtual Desktop Right",
             "shortName": "VD Right"
         },
         {
-            "title": "Open Task View to switch virtual desktops",
-            "name": "VD Task View",
-            "shortName": "VD Task"
+            "title": "Open the operating system overview. Sends Windows+Tab to open Task View on Windows and Control+Up to open Mission Control on macOS.",
+            "name": "Task View / Mission Control",
+            "shortName": "OS View"
         },
         {
-            "title": "Move the cursor to the word on the left",
+            "title": "Move the text cursor one word to the left. Sends Ctrl+Left on Windows and Option+Left on macOS.",
             "name": "Word Left",
-            "shortName": "WO Left"
+            "shortName": "Word L"
         },
         {
-            "title": "Move the cursor to the word on the right",
+            "title": "Move the text cursor one word to the right. Sends Ctrl+Right on Windows and Option+Right on macOS.",
             "name": "Word Right",
-            "shortName": "WO Right"
+            "shortName": "Word R"
         },
         {
-            "title": "Use the OS shortcut to switch input language",
-            "name": "OS Lang Switch",
-            "shortName": "OS LANG"
+            "title": "Switch the input language. Sends Right Alt on Windows and Control+Space on macOS.",
+            "name": "Input Language",
+            "shortName": "Lang"
         },
         {
-            "title": "Use the OS shortcut to capture a screenshot",
-            "name": "OS Screen shot",
-            "shortName": "OS PSCR"
+            "title": "Open the system search launcher. Sends Windows+S to open Windows Search on Windows and Command+Space to open Spotlight on macOS.",
+            "name": "System Search",
+            "shortName": "Search"
         },
         {
-            "title": "Press Left Control on Windows or Left Command on macOS",
-            "name": "OS Left Control",
-            "shortName": "OS LCTL"
+            "title": "Take a full-screen screenshot. Sends Print Screen on Windows and Command+Shift+3 on macOS.",
+            "name": "Full Screenshot",
+            "shortName": "Full Cap"
         },
         {
-            "title": "Press Left GUI key on Windows or Left Control on macOS",
-            "name": "OS Left GUI",
-            "shortName": "OS LGUI"
+            "title": "Capture a selected screen area. Sends Windows+Shift+S to open Snipping Tool capture on Windows and Command+Shift+4 on macOS.",
+            "name": "Area Screenshot",
+            "shortName": "Area Cap"
         },
         {
-            "title": "Pause and put a breakpoint in Microsoft Visual Studio",
-            "name": "VS Break point",
-            "shortName": "VS BRCK"
+            "title": "Copy the selected file or folder path. Sends Ctrl+Shift+C on Windows and Command+Option+C on macOS Finder.",
+            "name": "Copy File Path",
+            "shortName": "Path"
         },
         {
-            "title": "Fold all code regions in Visual Studio Code",
-            "name": "VS Code Fold All",
-            "shortName": "VC FLDA"
+            "title": "Open the emoji and symbol picker. Sends Windows+Period on Windows and Control+Command+Space on macOS.",
+            "name": "Emoji",
+            "shortName": "Emoji"
         },
         {
-            "title": "Unfold all code regions in Visual Studio Code",
-            "name": "VS Code Unfold All",
-            "shortName": "VC UFDA"
+            "title": "Delete the selected file or item. Sends Delete on Windows and Command+Delete on macOS.",
+            "name": "Delete Item",
+            "shortName": "Delete"
         },
         {
-            "title": "Fold the current region recursively in Visual Studio Code",
-            "name": "VS Code Fold Recursive",
-            "shortName": "VC FLDR"
+            "title": "Rename the selected file or item. Sends F2 on Windows and Return on macOS.",
+            "name": "Rename Item",
+            "shortName": "Rename"
         },
         {
-            "title": "Unfold the current region recursively in Visual Studio Code",
-            "name": "VS Code Unfold Recursive",
-            "shortName": "VC UFDR"
+            "title": "Lock the current session. Sends Windows+L on Windows and Control+Command+Q on macOS.",
+            "name": "Lock Screen",
+            "shortName": "Lock"
         },
         {
-            "title": "Copy the selected file or folder path",
-            "name": "OS Copy Path",
-            "shortName": "OS PATH"
+            "title": "Switch to the next application. Sends Alt+Tab on Windows and Command+Tab on macOS.",
+            "name": "App Switcher",
+            "shortName": "App Sw"
+        },
+        {
+            "title": "Hold the primary shortcut modifier for the current OS. Holds Left Control on Windows and Left Command on macOS.",
+            "name": "Command / Ctrl",
+            "shortName": "Cmd/Ctrl"
+        },
+        {
+            "title": "Hold the secondary system modifier for the current OS. Holds the Windows key on Windows and Left Control on macOS.",
+            "name": "Windows / Control",
+            "shortName": "Win/Ctrl"
         }
     ]
 }
