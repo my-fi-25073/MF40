@@ -98,8 +98,8 @@
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "ignore",
-        "hole_to_hole": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -124,7 +124,7 @@
         "silk_over_copper": "ignore",
         "silk_overlap": "ignore",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "ignore",
+        "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
@@ -159,7 +159,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.005,
@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "R13-BW.kicad_pro",
+    "filename": "MF40-R13BH.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -525,7 +525,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -674,9 +674,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "R13-BW.kicad_sch",
-        "name": "R13-BW",
-        "uuid": "07f776ad-48ce-458d-a9b4-13d0dffceed6"
+        "filename": "MF40-R13BH.kicad_sch",
+        "name": "R13-BH",
+        "uuid": "48d1da45-c583-5f39-9b80-4d251bc88f21"
       }
     ],
     "used_designators": "",
@@ -684,8 +684,8 @@
   },
   "sheets": [
     [
-      "07f776ad-48ce-458d-a9b4-13d0dffceed6",
-      "R13-BW"
+      "48d1da45-c583-5f39-9b80-4d251bc88f21",
+      "R13-BH"
     ]
   ],
   "text_variables": {},

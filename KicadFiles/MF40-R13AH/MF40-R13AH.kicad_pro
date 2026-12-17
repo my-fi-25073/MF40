@@ -536,7 +536,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "R13-AH.kicad_pro",
+    "filename": "MF40-R13AH.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -697,7 +697,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "R13-AH.kicad_sch",
+        "filename": "MF40-R13AH.kicad_sch",
         "name": "R13-AH",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }

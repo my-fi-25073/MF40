@@ -4,6 +4,7 @@
 	(generator_version "9.0")
 	(uuid "21ca95b6-bd45-4418-964d-e031fad51c62")
 	(paper "A3")
+	(title_block (title "MF40-R13AH"))
 	(lib_symbols
 		(symbol "Connector:Conn_01x01_Pin"
 			(pin_names
@@ -4864,6 +4865,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 125.73 100.33)
@@ -5883,22 +5999,10 @@
 		(uuid "28fb3d57-5b58-4861-8a54-ab5f46fe32d4")
 	)
 	(junction
-		(at 175.26 261.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2930f30c-f313-4d00-a5d8-95ee1e01340a")
-	)
-	(junction
 		(at 90.17 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fca9951-97a2-4f6e-9adb-2d0790531e96")
-	)
-	(junction
-		(at 149.86 269.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3045b051-7c98-4f22-bb2a-071b73a64f88")
 	)
 	(junction
 		(at 113.03 120.65)
@@ -5955,12 +6059,6 @@
 		(uuid "3c33d53c-941c-46e6-b19a-0e496faae523")
 	)
 	(junction
-		(at 175.26 269.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d800753-9886-4e11-8e49-c66545fb9c87")
-	)
-	(junction
 		(at 44.45 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6013,12 +6111,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d0808d8-7d6e-459d-9482-505918019972")
-	)
-	(junction
-		(at 162.56 269.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d4a15a3-56de-4685-bf85-cb693f781bf6")
 	)
 	(junction
 		(at 142.24 190.5)
@@ -6411,22 +6503,10 @@
 		(uuid "da13b87b-3be2-40f0-a09a-c1fe6fa282a3")
 	)
 	(junction
-		(at 149.86 261.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db1f319e-fc3f-4ada-861b-9dadf3210b52")
-	)
-	(junction
 		(at 153.67 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc1cea7a-b668-4a53-9a19-c3f9cde81702")
-	)
-	(junction
-		(at 162.56 261.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd8c0bb8-b437-4370-a47e-00664b597ce0")
 	)
 	(junction
 		(at 90.17 120.65)
@@ -6632,16 +6712,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 269.24) (xy 175.26 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f2a81d3-3920-4bbc-aae0-065d70029632")
-	)
-	(wire
-		(pts
 			(xy 245.11 226.06) (xy 245.11 227.33)
 		)
 		(stroke
@@ -6679,16 +6749,6 @@
 			(type default)
 		)
 		(uuid "1439bccf-9163-4c70-a319-08b563b3c1ac")
-	)
-	(wire
-		(pts
-			(xy 149.86 269.24) (xy 162.56 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "143b9fa4-2354-40bd-8ce2-67a0cdd96d9a")
 	)
 	(wire
 		(pts
@@ -6932,16 +6992,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 261.62) (xy 149.86 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30e16d9e-c4d7-4122-b3fd-096fe1527d9b")
-	)
-	(wire
-		(pts
 			(xy 62.23 39.37) (xy 62.23 62.23)
 		)
 		(stroke
@@ -7082,16 +7132,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 269.24) (xy 162.56 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40ba70cb-4f5e-4dc1-8623-d01c0c9eed26")
-	)
-	(wire
-		(pts
 			(xy 232.41 271.78) (xy 245.11 271.78)
 		)
 		(stroke
@@ -7129,16 +7169,6 @@
 			(type default)
 		)
 		(uuid "45b4c5ba-0e2b-4e22-b2ff-761b2c53e0a4")
-	)
-	(wire
-		(pts
-			(xy 137.16 269.24) (xy 149.86 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45c685a5-4826-48a5-8df4-5ea3bb48459f")
 	)
 	(wire
 		(pts
@@ -7319,16 +7349,6 @@
 			(type default)
 		)
 		(uuid "5f4ebd5c-884f-4283-b777-ab9d88c84544")
-	)
-	(wire
-		(pts
-			(xy 162.56 261.62) (xy 175.26 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f9ccd73-10fa-4f77-bb3b-90f6eea31e86")
 	)
 	(wire
 		(pts
@@ -7792,16 +7812,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 261.62) (xy 162.56 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f1d127a-0ccb-4ee7-b9ee-6822fd285f67")
-	)
-	(wire
-		(pts
 			(xy 67.31 97.79) (xy 90.17 97.79)
 		)
 		(stroke
@@ -8079,16 +8089,6 @@
 			(type default)
 		)
 		(uuid "b2e7fc57-54b9-472b-9ded-88b961646edb")
-	)
-	(wire
-		(pts
-			(xy 162.56 260.35) (xy 162.56 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3f4ccf9-a065-4307-909f-defd74793ea0")
 	)
 	(wire
 		(pts
@@ -8392,16 +8392,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 261.62) (xy 187.96 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df0e4132-0fac-48d7-a637-ec9a31268d7c")
-	)
-	(wire
-		(pts
 			(xy 204.47 74.93) (xy 227.33 74.93)
 		)
 		(stroke
@@ -8509,16 +8499,6 @@
 			(type default)
 		)
 		(uuid "ebdc0429-8900-4cce-b0ee-de1aa56cfa0f")
-	)
-	(wire
-		(pts
-			(xy 175.26 269.24) (xy 187.96 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed37f121-bed5-4dfe-a8c3-997dfa672568")
 	)
 	(wire
 		(pts
@@ -9922,7 +9902,7 @@
 			(uuid "bc067afc-5bd6-43db-9090-805bfd4e9aae")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX22")
 					(unit 1)
@@ -9990,7 +9970,7 @@
 			(uuid "0ed2e9cc-e464-455f-baed-9523f745ab75")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX42")
 					(unit 1)
@@ -10058,7 +10038,7 @@
 			(uuid "18c53ce3-ac14-4680-93ac-86998970a073")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX14")
 					(unit 1)
@@ -10126,7 +10106,7 @@
 			(uuid "728cdf58-9253-4801-890e-0f99dfc1a36a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX20")
 					(unit 1)
@@ -10193,7 +10173,7 @@
 			(uuid "e0a290bd-9837-4bbb-93a0-ad04c148b233")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R1")
 					(unit 1)
@@ -10280,7 +10260,7 @@
 			(uuid "6271a314-b881-490d-9112-00f4e381ff50")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D31")
 					(unit 1)
@@ -10498,7 +10478,7 @@
 			(uuid "a93a5e7c-26a9-4f7f-925b-b0bf512f27e7")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "U2")
 					(unit 1)
@@ -10566,7 +10546,7 @@
 			(uuid "1982dd7e-8dc0-4889-a819-2045a37886e0")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX24")
 					(unit 1)
@@ -10634,7 +10614,7 @@
 			(uuid "b2cbe95a-0980-411e-9456-118595585ca2")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX6")
 					(unit 1)
@@ -10721,7 +10701,7 @@
 			(uuid "36560985-890d-4f24-9618-5e0b78e2651a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D16")
 					(unit 1)
@@ -10787,7 +10767,7 @@
 			(uuid "aa1a91eb-006d-4267-9c75-35bf0039f9fd")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR05")
 					(unit 1)
@@ -10855,7 +10835,7 @@
 			(uuid "a4274023-506f-41c5-be6b-7231771c677d")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX31")
 					(unit 1)
@@ -10923,79 +10903,9 @@
 			(uuid "587d1672-aa76-41c4-a399-d2511514b462")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 162.56 265.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16a93c1d-996a-40aa-87cd-b6a1437009a8")
-		(property "Reference" "C5"
-			(at 166.37 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 166.37 266.6999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 163.5252 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 162.56 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 162.56 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "42c7d2ee-1bd3-4e9d-b3a3-948c70f53443")
-		)
-		(pin "1"
-			(uuid "0daba4d0-a692-4eba-8829-841257cd0510")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11058,7 +10968,7 @@
 			(uuid "326fa4a7-9bce-4fc6-ae9f-00cd206a2f33")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "J1")
 					(unit 1)
@@ -11145,7 +11055,7 @@
 			(uuid "0f78879c-0f2b-429e-a791-d53f9d63fa5d")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D24")
 					(unit 1)
@@ -11211,7 +11121,7 @@
 			(uuid "8face94b-3756-4690-bc9f-6e8c01d706bf")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR015")
 					(unit 1)
@@ -11298,7 +11208,7 @@
 			(uuid "1f571979-e5cd-41ac-bea5-74956d692ed5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D5")
 					(unit 1)
@@ -11385,7 +11295,7 @@
 			(uuid "91e272f5-cab5-4254-b7be-a5477612519b")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D27")
 					(unit 1)
@@ -11455,7 +11365,7 @@
 			(uuid "4de48099-5fab-4766-8ba6-7a2e0a019a18")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R6")
 					(unit 1)
@@ -11523,7 +11433,7 @@
 			(uuid "5374385f-150f-44d3-9acb-ab32030c7f78")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX37")
 					(unit 1)
@@ -11591,7 +11501,7 @@
 			(uuid "2da983ce-3aaa-4731-8544-2c2af05c2552")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX19")
 					(unit 1)
@@ -11678,7 +11588,7 @@
 			(uuid "9e446726-4043-487f-bd13-4e757c1d088f")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D18")
 					(unit 1)
@@ -11743,7 +11653,7 @@
 			(uuid "2f1ea889-a3b7-450e-88d2-6a6cde5ee1ca")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR09")
 					(unit 1)
@@ -11830,7 +11740,7 @@
 			(uuid "a78b4062-6443-4237-98e6-1321acb63904")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D8")
 					(unit 1)
@@ -11915,7 +11825,7 @@
 			(uuid "f31edf09-acd1-46af-8931-87d375d66c65")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "SW1")
 					(unit 1)
@@ -11981,7 +11891,7 @@
 			(uuid "4656063e-1f68-4d1e-b9eb-3b840a4c1e66")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR010")
 					(unit 1)
@@ -12068,7 +11978,7 @@
 			(uuid "3182c0a2-26b5-4735-9414-ee4bc49e7daf")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D11")
 					(unit 1)
@@ -12134,7 +12044,7 @@
 			(uuid "1acf692e-ced5-45b5-886d-9dec446d1804")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR011")
 					(unit 1)
@@ -12221,7 +12131,7 @@
 			(uuid "c565044f-2b1a-4624-a224-cde31dc1d37c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D49")
 					(unit 1)
@@ -12308,7 +12218,7 @@
 			(uuid "d7de8325-d64c-4d74-b2b7-01f1b2f44e5f")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D19")
 					(unit 1)
@@ -12376,7 +12286,7 @@
 			(uuid "366b6bc9-d3cf-41da-b93c-1e34dae50d6c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX27")
 					(unit 1)
@@ -12442,7 +12352,7 @@
 			(uuid "be80fd7f-ee76-4ec7-9686-6a97ac9bca80")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR016")
 					(unit 1)
@@ -12529,7 +12439,7 @@
 			(uuid "65d9abdc-b8f1-4b20-94cb-7286b02849fd")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D39")
 					(unit 1)
@@ -12616,7 +12526,7 @@
 			(uuid "f97c98c1-e8cc-4096-83f3-6bd68c41b897")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D21")
 					(unit 1)
@@ -12682,7 +12592,7 @@
 			(uuid "6d70501c-78b2-4d09-9c88-6331850e7365")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR024")
 					(unit 1)
@@ -12749,7 +12659,7 @@
 			(uuid "d1e7a61e-3f10-43f8-8b36-ab14f3d65656")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "C1")
 					(unit 1)
@@ -12817,7 +12727,7 @@
 			(uuid "b5fc7a8d-f262-466d-968e-e3b6d21b9a3d")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX44")
 					(unit 1)
@@ -12904,7 +12814,7 @@
 			(uuid "fc62d502-9d94-451b-a106-b966122d80f4")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D36")
 					(unit 1)
@@ -12971,7 +12881,7 @@
 			(uuid "6c034168-3a7f-4fa9-9e85-5eb04f6938c6")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R3")
 					(unit 1)
@@ -13058,7 +12968,7 @@
 			(uuid "c02880a4-99b5-41ba-ab7b-916637ce74a5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D17")
 					(unit 1)
@@ -13126,7 +13036,7 @@
 			(uuid "61f1e156-7f7d-42f9-bfa8-23c76df6f593")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX39")
 					(unit 1)
@@ -13232,7 +13142,7 @@
 			(uuid "f3387572-f838-4f32-8769-58e8211fe9c7")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "J3")
 					(unit 1)
@@ -13358,7 +13268,7 @@
 			(uuid "9d7e6028-054f-4ec0-bfb8-0ed704c58bbf")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "U1")
 					(unit 1)
@@ -13424,7 +13334,7 @@
 			(uuid "524032e3-cdd0-432d-ac7e-9cdd103ac8e9")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR022")
 					(unit 1)
@@ -13492,7 +13402,7 @@
 			(uuid "51c3b938-b22f-4d3b-a104-23506f601e55")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX23")
 					(unit 1)
@@ -13560,7 +13470,7 @@
 			(uuid "5f3de4a6-a23a-4975-b870-502470f36165")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX28")
 					(unit 1)
@@ -13647,7 +13557,7 @@
 			(uuid "6f6b03c9-284a-40a3-a3ef-f5f2b431094c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D14")
 					(unit 1)
@@ -13711,7 +13621,7 @@
 			)
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "S46")
 					(unit 1)
@@ -13775,7 +13685,7 @@
 			)
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "S47")
 					(unit 1)
@@ -13862,7 +13772,7 @@
 			(uuid "d6bcd230-c447-4ae4-bdbe-9a38ae5f7c02")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D4")
 					(unit 1)
@@ -13949,7 +13859,7 @@
 			(uuid "54f55b6a-5cc0-4cc9-b6a1-4afbe4c5f83e")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D6")
 					(unit 1)
@@ -14036,7 +13946,7 @@
 			(uuid "11677012-8ed4-48c6-8ff4-7e908fed6a33")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D12")
 					(unit 1)
@@ -14100,7 +14010,7 @@
 			)
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "S39")
 					(unit 1)
@@ -14166,7 +14076,7 @@
 			(uuid "3c7079d4-861d-4b1e-92bd-94e908f25d60")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR018")
 					(unit 1)
@@ -14234,7 +14144,7 @@
 			(uuid "9264997a-fe5f-4eb9-aa9b-c7ab80dddf39")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX43")
 					(unit 1)
@@ -14302,79 +14212,9 @@
 			(uuid "074b95ca-2ace-484c-b6df-a644046f2bb5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 175.26 265.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6db96ff9-ca77-4192-af0c-bab7dfbdf6aa")
-		(property "Reference" "C6"
-			(at 179.07 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 179.07 266.6999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 176.2252 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 175.26 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 175.26 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3959030b-c0ee-4e7f-8372-7917e620fbbe")
-		)
-		(pin "1"
-			(uuid "5023cde7-4855-4a0c-af87-587a90470bd5")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -14459,7 +14299,7 @@
 			(uuid "9249a64d-94ad-44e6-ad0c-2477447ac7ff")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D44")
 					(unit 1)
@@ -14527,7 +14367,7 @@
 			(uuid "e1f7c8e9-ea56-4fbe-896b-6c19b86af0c1")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX18")
 					(unit 1)
@@ -14614,7 +14454,7 @@
 			(uuid "d31f87bb-d4e2-46ba-9db6-f8f7d8adc947")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D28")
 					(unit 1)
@@ -14682,7 +14522,7 @@
 			(uuid "7e74e016-06b0-45d1-88b9-54a883ae1eb3")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX47")
 					(unit 1)
@@ -14750,7 +14590,7 @@
 			(uuid "35df1fda-cd51-4d2d-ba7e-8cc7a96824ec")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX36")
 					(unit 1)
@@ -14816,7 +14656,7 @@
 			(uuid "ccb442c0-a877-4a32-a376-09d33339c97d")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR023")
 					(unit 1)
@@ -14903,7 +14743,7 @@
 			(uuid "28094ee3-0006-42b7-b2ce-835d0a902e54")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D41")
 					(unit 1)
@@ -14970,7 +14810,7 @@
 			(uuid "0576097a-96d5-40da-87ad-0aa59df0b008")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R4")
 					(unit 1)
@@ -15057,7 +14897,7 @@
 			(uuid "4b65cb09-597c-4c9b-a42c-45202b07c5c9")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D10")
 					(unit 1)
@@ -15125,7 +14965,7 @@
 			(uuid "c80d4358-9ded-431a-b258-baf9a4c35acd")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX3")
 					(unit 1)
@@ -15193,7 +15033,7 @@
 			(uuid "80aae48c-228e-44c5-b723-db436ee84c8e")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX13")
 					(unit 1)
@@ -15261,7 +15101,7 @@
 			(uuid "d9940a1f-450a-4d79-b86a-a32443b3c600")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX34")
 					(unit 1)
@@ -15326,7 +15166,7 @@
 			(uuid "9e58b5d9-b02f-47d8-83c3-bd37e376725e")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR08")
 					(unit 1)
@@ -15394,7 +15234,7 @@
 			(uuid "7d66f6e9-13a7-4ffa-a1bd-ba3501b06eeb")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX17")
 					(unit 1)
@@ -15460,7 +15300,7 @@
 			(uuid "ab94aa24-41b2-4421-a8c5-4a53ae8325f0")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR012")
 					(unit 1)
@@ -15547,7 +15387,7 @@
 			(uuid "2ccbaf64-49aa-4cf6-9993-13f5ecedd0fb")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D23")
 					(unit 1)
@@ -15615,7 +15455,7 @@
 			(uuid "65cb51a5-13cd-4394-bc5d-31a57c906174")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX50")
 					(unit 1)
@@ -15683,7 +15523,7 @@
 			(uuid "4987058d-2ba0-4ec2-94fa-d178f5b56cd2")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX2")
 					(unit 1)
@@ -15751,7 +15591,7 @@
 			(uuid "140a8864-5737-4367-beb7-491d750a4f15")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX30")
 					(unit 1)
@@ -15830,7 +15670,7 @@
 			(uuid "d4025263-129b-4cc6-9391-2dea00ecc20c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "LED4")
 					(unit 1)
@@ -15898,7 +15738,7 @@
 			(uuid "da1d826f-d2c1-406b-b83b-0652cb17d622")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX41")
 					(unit 1)
@@ -15985,7 +15825,7 @@
 			(uuid "dc3f0c11-9ffd-4374-9e78-d1e10a4b7cc7")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D34")
 					(unit 1)
@@ -16053,7 +15893,7 @@
 			(uuid "0ab3c49c-f883-48dd-b9de-819ca0cc7485")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX29")
 					(unit 1)
@@ -16140,75 +15980,9 @@
 			(uuid "4b1fe401-d596-456e-b2ad-34367e675fe7")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 162.56 270.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9da785ac-f0dc-4d3d-8a94-008dd2428079")
-		(property "Reference" "#PWR025"
-			(at 162.56 276.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 162.56 275.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 162.56 270.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 270.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 270.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e4fd2c32-66be-47bd-8826-d61bf9ea5a56")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -16272,7 +16046,7 @@
 			(uuid "8c50c356-efe2-4a67-9707-41b6ad429913")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR027")
 					(unit 1)
@@ -16359,7 +16133,7 @@
 			(uuid "e65f802a-9aea-4ae6-ac78-a6c91e9398b4")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D26")
 					(unit 1)
@@ -16427,7 +16201,7 @@
 			(uuid "029b9a43-3d97-4346-86a3-4f523364969a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX7")
 					(unit 1)
@@ -16514,7 +16288,7 @@
 			(uuid "0b0812e2-6dc6-4e2b-a713-8f6dc5802ca2")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D25")
 					(unit 1)
@@ -16601,7 +16375,7 @@
 			(uuid "b6c1acc0-6a6f-4cb5-ac5c-2dda1a47c335")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D22")
 					(unit 1)
@@ -16688,7 +16462,7 @@
 			(uuid "afa4890c-55ca-4e0f-830b-17990c2777d4")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D47")
 					(unit 1)
@@ -16775,7 +16549,7 @@
 			(uuid "fd79a629-ed6a-4045-93b7-95a6412528eb")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D9")
 					(unit 1)
@@ -16842,7 +16616,7 @@
 			(uuid "20733f56-1cbd-4e5a-9227-f7022f89b9a5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R2")
 					(unit 1)
@@ -16929,7 +16703,7 @@
 			(uuid "e36aea9d-a9d3-44db-85eb-f36d2a04bedb")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D7")
 					(unit 1)
@@ -16999,7 +16773,7 @@
 			(uuid "8647bb96-e378-424a-bc59-9055cb289072")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "C2")
 					(unit 1)
@@ -17067,7 +16841,7 @@
 			(uuid "742c4183-5f86-4d33-8760-eef0192526b7")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX5")
 					(unit 1)
@@ -17133,7 +16907,7 @@
 			(uuid "06c69260-cf61-41a5-9d1c-aa49fb41b157")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR07")
 					(unit 1)
@@ -17201,7 +16975,7 @@
 			(uuid "4803e190-22d6-4e24-a3ce-009ad0494e47")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX33")
 					(unit 1)
@@ -17271,7 +17045,7 @@
 			(uuid "aa20a608-62ba-4130-8ebd-4733ba708b9c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "C8")
 					(unit 1)
@@ -17338,7 +17112,7 @@
 			(uuid "8ddb8873-8d03-416c-a5e5-14d14f9c2073")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "R5")
 					(unit 1)
@@ -17404,7 +17178,7 @@
 			(uuid "c6de70d1-6f9f-43de-a0b4-f94d7e7afa29")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR028")
 					(unit 1)
@@ -17472,7 +17246,7 @@
 			(uuid "4eabbf6d-cf80-45ac-bcbd-9ba3a865fa21")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX16")
 					(unit 1)
@@ -17559,7 +17333,7 @@
 			(uuid "9bf62e76-b3f5-4ed7-8c21-e9febf2f5162")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D32")
 					(unit 1)
@@ -17625,7 +17399,7 @@
 			(uuid "e3f32efe-a8a5-4461-a22f-902146638524")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR026")
 					(unit 1)
@@ -17712,7 +17486,7 @@
 			(uuid "92a3e9cb-b402-4965-8fc6-96ac8a4b4e2f")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D33")
 					(unit 1)
@@ -17776,7 +17550,7 @@
 			)
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "S13")
 					(unit 1)
@@ -17844,7 +17618,7 @@
 			(uuid "efc31139-881a-4b1c-b1fd-00a46904d891")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX40")
 					(unit 1)
@@ -17931,7 +17705,7 @@
 			(uuid "b9a5dad0-178b-4ee9-afb5-0176b568ba79")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D42")
 					(unit 1)
@@ -18014,7 +17788,7 @@
 			(uuid "f31edf09-acd1-46af-8931-87d375d66c66")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "SW2")
 					(unit 1)
@@ -18082,7 +17856,7 @@
 			(uuid "be8242d7-a678-4bb8-b50b-5e96981227a1")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX48")
 					(unit 1)
@@ -18169,79 +17943,9 @@
 			(uuid "07f346ee-b296-442c-8813-f6ac70fddb4f")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 187.96 265.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b952870e-c64c-4530-a11a-227f82baf873")
-		(property "Reference" "C7"
-			(at 191.77 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 191.77 266.6999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 188.9252 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 187.96 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 187.96 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "90dd93a1-e5e7-4278-a674-10969b1fcf6b")
-		)
-		(pin "1"
-			(uuid "2afea418-3756-4283-a6e6-de70b0a56b16")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -18318,7 +18022,7 @@
 			(uuid "0f0531cc-a889-4159-8e8d-78c780dfceae")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "J2")
 					(unit 1)
@@ -18384,7 +18088,7 @@
 			(uuid "2476e850-d312-4556-83e1-1d5015d98623")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR013")
 					(unit 1)
@@ -18452,7 +18156,7 @@
 			(uuid "e7199cab-49e5-4b37-9809-0f1d986752fc")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX4")
 					(unit 1)
@@ -18529,7 +18233,7 @@
 			(uuid "6ca60556-cf52-4dbf-b352-ab8d6470018e")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "F1")
 					(unit 1)
@@ -18610,7 +18314,7 @@
 			(uuid "b8483c52-9572-482a-9625-c91cba5b0e64")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "U3")
 					(unit 1)
@@ -18697,7 +18401,7 @@
 			(uuid "a60909f5-0973-4d32-8e65-3fa0b5c45b50")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D3")
 					(unit 1)
@@ -18784,7 +18488,7 @@
 			(uuid "da0c01d2-b927-45b7-a502-495c967174fa")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D20")
 					(unit 1)
@@ -18852,7 +18556,7 @@
 			(uuid "cf5e5016-d475-4277-a18c-f3071dcf9da6")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX46")
 					(unit 1)
@@ -18920,7 +18624,7 @@
 			(uuid "4097d03c-baea-408d-835f-48e36fcca97c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX26")
 					(unit 1)
@@ -18986,7 +18690,7 @@
 			(uuid "f41e1a14-cc21-4415-a806-edca12c19375")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR06")
 					(unit 1)
@@ -19073,7 +18777,7 @@
 			(uuid "6b582faf-6f27-4085-9e4d-f83f7db26102")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D30")
 					(unit 1)
@@ -19141,7 +18845,7 @@
 			(uuid "409b39b9-4b46-4428-8565-c2955ddfa84b")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX10")
 					(unit 1)
@@ -19228,7 +18932,7 @@
 			(uuid "dc302eb0-172f-44f4-9e9a-5f4d5665b7bf")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D35")
 					(unit 1)
@@ -19296,7 +19000,7 @@
 			(uuid "82d8e7f3-04ea-4978-97c5-2defe401c880")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX38")
 					(unit 1)
@@ -19364,7 +19068,7 @@
 			(uuid "a659f0e4-a595-4fd4-a8ab-91960cbd4992")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX35")
 					(unit 1)
@@ -19430,7 +19134,7 @@
 			(uuid "d78fe8e8-16b0-4908-98c4-121a66717578")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR03")
 					(unit 1)
@@ -19496,7 +19200,7 @@
 			(uuid "39b70895-9424-4f00-9898-a967388d6eb1")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR014")
 					(unit 1)
@@ -19583,7 +19287,7 @@
 			(uuid "48b29b74-1fd5-4f04-82cd-19749cf115b1")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D2")
 					(unit 1)
@@ -19648,7 +19352,7 @@
 			(uuid "73bd915b-5cc1-4d1d-81ff-e3016939652a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR04")
 					(unit 1)
@@ -19727,7 +19431,7 @@
 			(uuid "b04a3bf0-e76b-4a7b-8990-09379b59fc1b")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "LED1")
 					(unit 1)
@@ -19795,7 +19499,7 @@
 			(uuid "879eb98f-abea-450c-8a86-4bef28a26e9d")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX9")
 					(unit 1)
@@ -19860,7 +19564,7 @@
 			(uuid "97c18522-51ef-4940-a5d9-ade0dc706cd8")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR019")
 					(unit 1)
@@ -19926,7 +19630,7 @@
 			(uuid "5fd0ebba-a763-4fa7-9943-b8d2a193e07a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR01")
 					(unit 1)
@@ -20013,78 +19717,9 @@
 			(uuid "cdc61586-555d-428d-812c-8b9da1f1242a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 137.16 265.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dc91be9d-7ccf-442c-8bf3-100042d99400")
-		(property "Reference" "C3"
-			(at 140.97 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 140.97 266.6999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 138.1252 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 137.16 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 137.16 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1942d62d-1abc-4430-b13b-476fdd1ad98c")
-		)
-		(pin "1"
-			(uuid "234748b7-306d-4f57-919c-3d4ace300134")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -20150,7 +19785,7 @@
 			(uuid "e1522438-4bd9-4e7d-a058-eed8ee6db5e5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX32")
 					(unit 1)
@@ -20237,7 +19872,7 @@
 			(uuid "271540ea-f84d-4636-8d49-f8f9f5ef4dc5")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D43")
 					(unit 1)
@@ -20340,7 +19975,7 @@
 			(uuid "4b40f772-8f3d-4bb1-b401-040e34a1444a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D201")
 					(unit 1)
@@ -20427,7 +20062,7 @@
 			(uuid "cbcaeeaa-082d-4554-ad74-2068cbfe8460")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D1")
 					(unit 1)
@@ -20514,7 +20149,7 @@
 			(uuid "24c13c4e-8dd0-48d0-8f45-c715994e82ea")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D46")
 					(unit 1)
@@ -20582,7 +20217,7 @@
 			(uuid "3219e86e-5a5c-4a94-a477-f2baee188ba9")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX1")
 					(unit 1)
@@ -20647,7 +20282,7 @@
 			(uuid "a0f79b88-0549-49b2-9c11-7e898f6b31fd")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR020")
 					(unit 1)
@@ -20715,7 +20350,7 @@
 			(uuid "bafecbcf-5a93-4026-bac7-287627c2d9a9")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX8")
 					(unit 1)
@@ -20783,7 +20418,7 @@
 			(uuid "14176cea-8af9-4137-b4c9-b457497912ca")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX25")
 					(unit 1)
@@ -20862,79 +20497,9 @@
 			(uuid "4b6e5d8a-d75f-4061-9bbf-4f09ef097d6c")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "LED2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 149.86 265.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef2fa4e3-a943-4779-8f46-f73c4c3d4314")
-		(property "Reference" "C4"
-			(at 153.67 264.1599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 153.67 266.6999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 150.8252 269.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 149.86 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 149.86 265.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "35ae3202-ef6e-434a-8aed-4c00fd2d379e")
-		)
-		(pin "1"
-			(uuid "b18112bf-8772-4ec7-bdd9-dd617304040a")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -21019,7 +20584,7 @@
 			(uuid "b8c2fc8c-ed10-427c-8794-751170bd4ef2")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D50")
 					(unit 1)
@@ -21106,7 +20671,7 @@
 			(uuid "a6dbe0d7-7cfb-45ea-b4a5-79c4f455a3ec")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D45")
 					(unit 1)
@@ -21185,7 +20750,7 @@
 			(uuid "f94aabcc-c162-49cf-971c-101b24992133")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "LED3")
 					(unit 1)
@@ -21255,7 +20820,7 @@
 			(uuid "a1dba9ca-eae2-4bb7-8507-3348b159b7c4")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "C9")
 					(unit 1)
@@ -21323,7 +20888,7 @@
 			(uuid "60810462-4560-4f2b-8ec7-66029d7c8583")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX49")
 					(unit 1)
@@ -21389,75 +20954,9 @@
 			(uuid "4e10958a-51e8-4406-a661-d97a07264134")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 162.56 260.35 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fac282ab-a4c7-46e7-a6ec-436e2a36647a")
-		(property "Reference" "#PWR021"
-			(at 162.56 264.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 162.56 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 162.56 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 162.56 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d53b9393-31bc-4ecf-a82d-892e23bfc1a9")
-		)
-		(instances
-			(project "R13-AH"
-				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -21523,7 +21022,7 @@
 			(uuid "a4158f4b-ce7b-4f8c-969a-79d09e4fff4a")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX12")
 					(unit 1)
@@ -21591,7 +21090,7 @@
 			(uuid "5f032425-2e54-4ccd-9d51-09408625a960")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX45")
 					(unit 1)
@@ -21678,7 +21177,7 @@
 			(uuid "ec978f32-2887-4f5e-86c9-810ab4772244")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "D38")
 					(unit 1)
@@ -21746,13 +21245,1684 @@
 			(uuid "22c6c346-c1cc-4a64-bb82-907576979005")
 		)
 		(instances
-			(project "R13-AH"
+			(project "MF40-R13AH"
 				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
 					(reference "MX11")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(junction
+		(at 137.16 276.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abaad6a3-26e1-448e-aa4b-757cd3f59b4e")
+	)
+	(junction
+		(at 137.16 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d50ff0a2-f149-49aa-94b9-3911a1b2a4dc")
+	)
+	(junction
+		(at 168.91 276.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf22f8d0-3cab-47f1-ac9a-f6ab96e90a05")
+	)
+	(junction
+		(at 189.23 248.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5ed1d0b-a8d5-461e-9e42-2e41c2fce03a")
+	)
+	(junction
+		(at 189.23 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "527822a6-1e89-4c05-b62f-e2a272ffac6e")
+	)
+	(junction
+		(at 168.91 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e95f851-4f37-46e6-a2a2-965fa0cc1749")
+	)
+	(wire
+		(pts
+			(xy 168.91 269.24) (xy 180.34 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "243823e5-443d-4770-ab02-a6fe5e95300b")
+	)
+	(wire
+		(pts
+			(xy 168.91 276.86) (xy 180.34 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7cfad26-94c0-40c4-8e75-8dde37dac5e5")
+	)
+	(wire
+		(pts
+			(xy 189.23 248.92) (xy 200.66 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6fcebb-7731-4ad7-b133-2bf350b8dbd0")
+	)
+	(wire
+		(pts
+			(xy 189.23 256.54) (xy 200.66 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78343d28-778d-4c60-8e07-bb4eca9231ad")
+	)
+	(wire
+		(pts
+			(xy 137.16 269.24) (xy 149.86 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5e5672b-5ddc-4c3f-b945-6e8c6b8243da")
+	)
+	(wire
+		(pts
+			(xy 137.16 276.86) (xy 149.86 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f36db321-176b-4f45-9c66-f6a242368c89")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 137.16 273.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dc91be9d-7ccf-442c-8bf3-100042d99400")
+		(property "Reference" "C3"
+			(at 140.97 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 140.97 274.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 138.1252 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 137.16 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1942d62d-1abc-4430-b13b-476fdd1ad98c")
+		)
+		(pin "1"
+			(uuid "234748b7-306d-4f57-919c-3d4ace300134")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 161.29 252.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6db96ff9-ca77-4192-af0c-bab7dfbdf6aa")
+		(property "Reference" "C6"
+			(at 165.1 251.4599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 165.1 253.9999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 162.2552 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 161.29 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 161.29 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3959030b-c0ee-4e7f-8372-7917e620fbbe")
+		)
+		(pin "1"
+			(uuid "5023cde7-4855-4a0c-af87-587a90470bd5")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 137.16 269.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8a4d023-2390-4fc4-be52-96fa8c4280c6")
+		(property "Reference" "#PWR0501"
+			(at 137.16 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 137.16 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 137.16 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "63f0de1d-298e-40db-b2e1-6fb3b9057b9e")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 276.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ad7e770-b501-46c9-a052-35c5583c65e2")
+		(property "Reference" "#PWR0502"
+			(at 137.16 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.065 278.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "982f7566-6ed1-496b-ad0e-0dc9a8c62cce")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 201.93 269.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dffefd8-04d5-4d9e-abe6-b28c12b4078d")
+		(property "Reference" "#PWR0503"
+			(at 201.93 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 201.93 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 201.93 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6e2fc35-028c-4188-ac66-4a5c7e136349")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 201.93 276.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abcc64b5-350c-4b67-a7f7-7e80787d85a3")
+		(property "Reference" "#PWR0504"
+			(at 201.93 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.835 278.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee51c27e-b587-404c-b39d-860dc1da0abb")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 168.91 269.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55892d53-a248-4d76-9af5-4dd9ee54775b")
+		(property "Reference" "#PWR0505"
+			(at 168.91 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 168.91 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 168.91 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "da8241e8-f980-4c82-891b-9666ad43f102")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 276.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7b17ed5-e1e9-478d-b12f-31b61edc25b9")
+		(property "Reference" "#PWR0506"
+			(at 168.91 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.815 278.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27b1fc3e-e848-406c-a023-0aefe2a1250e")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 189.23 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac8fee6a-f8e5-4909-bf49-4de9e3de98c6")
+		(property "Reference" "#PWR0507"
+			(at 189.23 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 189.23 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 189.23 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff44897c-97a0-49cd-9aaa-6e1d8baa99fa")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "034755f6-a800-4375-b504-cf91d2fe4a32")
+		(property "Reference" "#PWR0508"
+			(at 189.23 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 191.135 257.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a822c215-d9b9-47bf-99dd-10bd1bdd83f5")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 161.29 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b726fc76-a140-4c3e-802d-e5dc25e0921b")
+		(property "Reference" "#PWR0509"
+			(at 161.29 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 161.29 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 161.29 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "152b9745-a754-43ce-b353-f578d3811376")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0509")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 161.29 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aa7900e4-01ac-43d5-8b9f-b5c09d5f48f0")
+		(property "Reference" "#PWR0510"
+			(at 161.29 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.195 257.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a05c7b89-ae00-42f2-8722-e3e09d6f3280")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0510")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 133.35 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52d6187d-a4ca-4f94-9072-28b19390cef9")
+		(property "Reference" "#PWR0511"
+			(at 133.35 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 133.35 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 133.35 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d28eb9d4-4851-40b7-b297-c10a46599dc1")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0511")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83044ab1-5b0a-4ee8-a74b-41208b0cdab9")
+		(property "Reference" "#PWR0512"
+			(at 133.35 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.255 257.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 133.35 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1658e41-9b16-4b68-8fc3-6e17828177fb")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "#PWR0512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 168.91 273.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef2fa4e3-a943-4779-8f46-f73c4c3d4314")
+		(property "Reference" "C4"
+			(at 172.72 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 172.72 274.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 169.8752 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 168.91 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "35ae3202-ef6e-434a-8aed-4c00fd2d379e")
+		)
+		(pin "1"
+			(uuid "b18112bf-8772-4ec7-bdd9-dd617304040a")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 273.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16a93c1d-996a-40aa-87cd-b6a1437009a8")
+		(property "Reference" "C5"
+			(at 205.74 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 205.74 274.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 202.8952 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 201.93 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 201.93 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "42c7d2ee-1bd3-4e9d-b3a3-948c70f53443")
+		)
+		(pin "1"
+			(uuid "0daba4d0-a692-4eba-8829-841257cd0510")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 189.23 252.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bd0ed28-22d8-4491-a2ce-f449b33d1964")
+		(property "Reference" "C10"
+			(at 193.04 251.4599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 193.04 253.9999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 190.1952 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 189.23 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "69ef701f-7a36-41d5-af4c-40ce0fe21eb6")
+		)
+		(pin "1"
+			(uuid "fea582c2-5612-461b-bbb7-781774c4afa0")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 200.66 252.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "09f5b9df-c11b-4a6c-9f1b-aa952cbb2cb1")
+		(property "Reference" "C11"
+			(at 204.47 251.4599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 204.47 253.9999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 201.6252 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 200.66 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7aa71982-20f1-4a19-82ae-bf420b63cffd")
+		)
+		(pin "1"
+			(uuid "f20f68f5-6dbb-4e6d-9aa8-d17b4de357c8")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 273.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84624826-052d-4d6b-aa9b-55cbbcde3626")
+		(property "Reference" "C12"
+			(at 184.15 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 184.15 274.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 181.3052 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 180.34 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "caf5b4b9-9dde-4868-b612-c2e5e6480a77")
+		)
+		(pin "1"
+			(uuid "d4e5840f-fabe-4072-95fa-159f8b664e25")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 149.86 273.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d60b2583-f431-410a-a10d-f223e5091175")
+		(property "Reference" "C13"
+			(at 153.67 271.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 153.67 274.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 150.8252 276.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 149.86 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c8b11fd2-64c1-4223-b552-26a184c398d6")
+		)
+		(pin "1"
+			(uuid "eb138df4-e36a-4f00-85c8-a557db2e8e62")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 133.35 252.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b952870e-c64c-4530-a11a-227f82baf873")
+		(property "Reference" "C7"
+			(at 137.16 251.4599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 137.16 253.9999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 134.3152 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 133.35 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "90dd93a1-e5e7-4278-a674-10969b1fcf6b")
+		)
+		(pin "1"
+			(uuid "2afea418-3756-4283-a6e6-de70b0a56b16")
+		)
+		(instances
+			(project "MF40-R13AH"
+				(path "/21ca95b6-bd45-4418-964d-e031fad51c62"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 69.85 209.55)
+		(uuid "2bdcfbbf-e2be-46a0-926f-ce10d9069366")
+	)
+	(no_connect
+		(at 69.85 212.09)
+		(uuid "84a8ac9a-8610-475e-b216-d0d1f836a10e")
+	)
+	(no_connect
+		(at 69.85 232.41)
+		(uuid "504f6e4b-410a-43a8-ac9b-8e333b48f236")
+	)
+	(no_connect
+		(at 69.85 234.95)
+		(uuid "8f7bd47f-9c9a-4118-a5ad-46f3d3ce1128")
+	)
+	(no_connect
+		(at 69.85 237.49)
+		(uuid "ea08022d-7d33-4a4e-bd0f-6ff0d0206616")
+	)
+	(no_connect
+		(at 69.85 245.11)
+		(uuid "0986863a-457a-4410-9fab-c918f4027d34")
+	)
+	(no_connect
+		(at 69.85 247.65)
+		(uuid "918feee8-d305-4ea5-8bb9-936c622e42ad")
+	)
+	(no_connect
+		(at 69.85 250.19)
+		(uuid "9b267010-a523-451b-8da9-e36a7e8ae9bf")
+	)
+	(no_connect
+		(at 102.87 209.55)
+		(uuid "d953984b-a948-47e7-b1d2-a26f98c6cd07")
+	)
+	(no_connect
+		(at 102.87 212.09)
+		(uuid "84d0a685-8606-47c0-91d0-5da4238224e6")
+	)
+	(no_connect
+		(at 102.87 214.63)
+		(uuid "7e46d125-1741-4e52-987b-470915ccd2a1")
+	)
+	(no_connect
+		(at 102.87 217.17)
+		(uuid "038caa0a-3021-4c16-b4cb-cdd767d770d8")
+	)
+	(no_connect
+		(at 102.87 234.95)
+		(uuid "50a45a7d-be1a-4e53-86d2-06d1a25c35bc")
+	)
+	(no_connect
+		(at 102.87 237.49)
+		(uuid "fa9c0f0c-e3e4-4ba1-8006-c8c40ea58227")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 137.16 226.06 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a5da065-0296-4126-a9a8-0c64f4bf9c77")
+		(property "Reference" "#FLG01"
+			(at 137.16 226.06 0)
+			(effects (font (size 1.016 1.016)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 137.16 229.68 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Footprint" "" (at 137.16 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "88730317-e031-407c-9049-5e6e159d0515"))
+		(instances (project "MF40-R13AH" (path "/21ca95b6-bd45-4418-964d-e031fad51c62" (reference "#FLG01") (unit 1))))
+	)
+	(wire
+		(pts (xy 142.24 193.04) (xy 132.08 193.04))
+		(stroke (width 0) (type default))
+		(uuid "0f213fd6-9b54-4c3f-b71a-b1727207d5c2")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 132.08 193.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1171e39-e9a6-43c9-8615-04aa8b1360c1")
+		(property "Reference" "#FLG02"
+			(at 132.08 193.04 0)
+			(effects (font (size 1.016 1.016)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.08 196.66 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Footprint" "" (at 132.08 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9d443aeb-185a-4297-9120-6e6460e0f73a"))
+		(instances (project "MF40-R13AH" (path "/21ca95b6-bd45-4418-964d-e031fad51c62" (reference "#FLG02") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 180.34 276.86 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4e345fe-8aef-4b1a-a0e4-c10308fc06dc")
+		(property "Reference" "#FLG03"
+			(at 180.34 276.86 0)
+			(effects (font (size 1.016 1.016)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 180.34 280.48 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Footprint" "" (at 180.34 276.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "335fe950-ce4b-4750-9ce6-6c8b684752b7"))
+		(instances (project "MF40-R13AH" (path "/21ca95b6-bd45-4418-964d-e031fad51c62" (reference "#FLG03") (unit 1))))
+	)
+	(wire
+		(pts (xy 219.71 260.35) (xy 213.36 260.35))
+		(stroke (width 0) (type default))
+		(uuid "e3ff2f76-1330-4c2a-8648-36fbf1bf0f98")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 213.36 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ec3c15e-7a3a-441a-82a6-177d62bc1f66")
+		(property "Reference" "#FLG04"
+			(at 213.36 260.35 0)
+			(effects (font (size 1.016 1.016)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 213.36 256.73 0)
+			(effects (font (size 1.016 1.016)))
+		)
+		(property "Footprint" "" (at 213.36 260.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e13cf2ac-4537-4e68-80d8-146cd1008875"))
+		(instances (project "MF40-R13AH" (path "/21ca95b6-bd45-4418-964d-e031fad51c62" (reference "#FLG04") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"

@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "R13-AW.kicad_pro",
+    "filename": "MF40-R13BW.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -674,9 +674,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "R13-AW.kicad_sch",
-        "name": "R13-AW",
-        "uuid": "35de1736-5581-4b8d-b0c7-a84e8ff91831"
+        "filename": "MF40-R13BW.kicad_sch",
+        "name": "R13-BW",
+        "uuid": "07f776ad-48ce-458d-a9b4-13d0dffceed6"
       }
     ],
     "used_designators": "",
@@ -684,8 +684,8 @@
   },
   "sheets": [
     [
-      "35de1736-5581-4b8d-b0c7-a84e8ff91831",
-      "R13-AW"
+      "07f776ad-48ce-458d-a9b4-13d0dffceed6",
+      "R13-BW"
     ]
   ],
   "text_variables": {},

@@ -39,4 +39,4 @@ __pycache__/
 *.pyc
 
 # Unnamed KiCad assembly export
-/KicadFiles/R13-BW/.step
+/KicadFiles/MF40-R13BW/.step

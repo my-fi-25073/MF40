@@ -76,168 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|184543750|82150000|caf03766-3a8a-4ec8-b4d8-734ca2f3631f|7e48c5e9-9555-4948-b7e0-15a24d80c892",
-          ""
-        ],
-        [
-          "hole_clearance|48812500|82150000|2194a144-b2c2-484b-ba62-36afc8a47bbc|49880d85-bbf3-4467-8253-e05a08f98981",
-          ""
-        ],
-        [
-          "hole_to_hole|170256250|73895000|cd906b9c-e513-4571-bc8d-eea7e1aefa4c|fe92c93e-f4e7-426a-a3dc-4d9f3d76e5ea",
-          ""
-        ],
-        [
-          "hole_to_hole|170256250|89135000|13a0113d-28ff-468b-a381-1b06ef8a321f|e46fb30e-858c-4aa3-85d5-8462cfd0cea0",
-          ""
-        ],
-        [
-          "hole_to_hole|184226250|82150000|7e48c5e9-9555-4948-b7e0-15a24d80c892|da12e3ab-0e5e-44e4-81a6-ceb4a2c32a7b",
-          ""
-        ],
-        [
-          "hole_to_hole|185496250|79610000|7e48c5e9-9555-4948-b7e0-15a24d80c892|caf03766-3a8a-4ec8-b4d8-734ca2f3631f",
-          ""
-        ],
-        [
-          "hole_to_hole|189306250|82150000|1a114af1-c295-46fd-a75b-7e2885d7428c|e31cb7d6-ae3a-45f0-ac1c-47dbedd7de2d",
-          ""
-        ],
-        [
-          "hole_to_hole|205657500|82150000|032eb9dd-552f-41a6-8479-c0083d6c6523|de472961-952a-4e08-885a-616006c5e7cd",
-          ""
-        ],
-        [
-          "hole_to_hole|206927500|79610000|01fd8868-5723-416a-b95c-f581038750b3|032eb9dd-552f-41a6-8479-c0083d6c6523",
-          ""
-        ],
-        [
-          "hole_to_hole|208038750|63100000|1ac80910-7155-484f-b55b-5820428bb4b9|61826986-89c6-4aed-954f-acdafd192b49",
-          ""
-        ],
-        [
-          "hole_to_hole|209308750|60560000|190c5033-ca56-45a3-9b86-2767103fa78f|1ac80910-7155-484f-b55b-5820428bb4b9",
-          ""
-        ],
-        [
-          "hole_to_hole|210737500|82150000|032eb9dd-552f-41a6-8479-c0083d6c6523|7e4a351a-9991-4a9d-80a5-bd3512d36e71",
-          ""
-        ],
-        [
-          "hole_to_hole|210737500|82150000|0d60a566-b8c5-405a-bc2f-badd1b7cb312|7e4a351a-9991-4a9d-80a5-bd3512d36e71",
-          ""
-        ],
-        [
-          "hole_to_hole|213118750|63100000|1ac80910-7155-484f-b55b-5820428bb4b9|3cb27564-c82a-4ade-a5b5-c6da4931a035",
-          ""
-        ],
-        [
-          "hole_to_hole|213118750|63100000|3cb27564-c82a-4ade-a5b5-c6da4931a035|c6d54e31-2a60-4da8-b9a2-f4469c4c708f",
-          ""
-        ],
-        [
-          "hole_to_hole|217563750|63100000|35c67dc6-44f3-456b-8734-a813fdc7a653|c6d54e31-2a60-4da8-b9a2-f4469c4c708f",
-          ""
-        ],
-        [
-          "hole_to_hole|218198750|63100000|35c67dc6-44f3-456b-8734-a813fdc7a653|a713a2ec-a8b0-48f8-bc73-88932305e029",
-          ""
-        ],
-        [
-          "hole_to_hole|227723750|63100000|7a271a83-8ab1-4746-87f9-491367d3c2e9|f0a569ff-c06e-43ac-a1d3-0ff3830d2e2e",
-          ""
-        ],
-        [
-          "hole_to_hole|227723750|63100000|dbb65a2c-d737-4d5a-8927-c27d858d8974|f0a569ff-c06e-43ac-a1d3-0ff3830d2e2e",
-          ""
-        ],
-        [
-          "hole_to_hole|232168750|63100000|1d930880-0086-4946-a431-51560db69fd5|ebc0451b-8c3d-4a1b-8cd8-08f78ace552e",
-          ""
-        ],
-        [
-          "hole_to_hole|232168750|63100000|7a271a83-8ab1-4746-87f9-491367d3c2e9|ebc0451b-8c3d-4a1b-8cd8-08f78ace552e",
-          ""
-        ],
-        [
-          "hole_to_hole|232168750|63100000|8aafc821-73af-4ab4-aa0d-6131023e6131|ebc0451b-8c3d-4a1b-8cd8-08f78ace552e",
-          ""
-        ],
-        [
-          "hole_to_hole|234708750|58020000|b3fb81ef-e01c-423e-ac92-a2f369e04045|f72f54c9-21f4-4a61-ae5d-b3c586a1f44c",
-          ""
-        ],
-        [
-          "hole_to_hole|237248750|63100000|63a8ecee-0f38-4589-9ccb-cb8f884d727c|8aafc821-73af-4ab4-aa0d-6131023e6131",
-          ""
-        ],
-        [
-          "hole_to_hole|46113750|82150000|49880d85-bbf3-4467-8253-e05a08f98981|6faf0810-8628-4ee3-8cd0-22efc7b1ba6d",
-          ""
-        ],
-        [
-          "hole_to_hole|47383750|79610000|2194a144-b2c2-484b-ba62-36afc8a47bbc|49880d85-bbf3-4467-8253-e05a08f98981",
-          ""
-        ],
-        [
-          "hole_to_hole|51193750|82150000|38d06952-ac1f-42bb-901e-72a3f406f5f6|917f260b-cd92-4ffc-89e2-a18ef1eff212",
-          ""
-        ],
-        [
-          "hole_to_hole|51193750|82150000|49880d85-bbf3-4467-8253-e05a08f98981|917f260b-cd92-4ffc-89e2-a18ef1eff212",
-          ""
-        ],
-        [
-          "hole_to_hole|70243750|82150000|3e457f94-ddea-4e46-bdf7-b62cf5ee7606|a6331a4c-cffc-4400-b168-5702e84c34b4",
-          ""
-        ],
-        [
-          "hole_to_hole|70243750|82150000|510f25ec-12d6-422a-9aab-64717ce16b97|a6331a4c-cffc-4400-b168-5702e84c34b4",
-          ""
-        ],
-        [
-          "hole_to_hole|75323750|82150000|4a86b606-1bff-4b7f-a320-fdc767d00e2b|d4f08f04-4891-4bcc-9e37-fa42cda9f713",
-          ""
-        ],
-        [
-          "hole_to_hole|91675000|73895000|89e153e6-c680-4421-a947-cde77816c38f|dd264ad1-1a2f-4e55-a999-6313657a8bfd",
-          ""
-        ],
-        [
-          "hole_to_hole|91675000|89135000|685bc5f5-3b45-4f4c-8ae4-77b74f678544|c0e38dad-36a9-4fee-b405-8561defb0c20",
-          ""
-        ],
-        [
-          "solder_mask_bridge|185020000|80880000|7e48c5e9-9555-4948-b7e0-15a24d80c892|caf03766-3a8a-4ec8-b4d8-734ca2f3631f",
-          ""
-        ],
-        [
-          "solder_mask_bridge|207641875|80880000|032eb9dd-552f-41a6-8479-c0083d6c6523|01fd8868-5723-416a-b95c-f581038750b3",
-          ""
-        ],
-        [
-          "solder_mask_bridge|210023125|61830000|1ac80910-7155-484f-b55b-5820428bb4b9|190c5033-ca56-45a3-9b86-2767103fa78f",
-          ""
-        ],
-        [
-          "solder_mask_bridge|231454375|61830000|ebc0451b-8c3d-4a1b-8cd8-08f78ace552e|1d930880-0086-4946-a431-51560db69fd5",
-          ""
-        ],
-        [
-          "solder_mask_bridge|234629375|57067500|b3fb81ef-e01c-423e-ac92-a2f369e04045|f72f54c9-21f4-4a61-ae5d-b3c586a1f44c",
-          ""
-        ],
-        [
-          "solder_mask_bridge|48098125|80880000|49880d85-bbf3-4467-8253-e05a08f98981|2194a144-b2c2-484b-ba62-36afc8a47bbc",
-          ""
-        ],
-        [
-          "solder_mask_bridge|70720000|80880000|a6331a4c-cffc-4400-b168-5702e84c34b4|3e457f94-ddea-4e46-bdf7-b62cf5ee7606",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -247,7 +86,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -259,8 +98,8 @@
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
-        "hole_to_hole": "warning",
+        "hole_clearance": "ignore",
+        "hole_to_hole": "ignore",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -283,9 +122,9 @@
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
         "silk_over_copper": "ignore",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "error",
+        "solder_mask_bridge": "ignore",
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
@@ -372,8 +211,7 @@
       ],
       "track_widths": [
         0.0,
-        0.3,
-        0.5
+        0.3
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -625,11 +463,14 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -652,6 +493,7 @@
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
       "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "undefined_netclass": "error",
@@ -662,12 +504,10 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": [
-      "My-Fi Symbols"
-    ]
+    "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "R12-AW.kicad_pro",
+    "filename": "MF40-R13AW.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -704,7 +544,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../Otherfiles/",
+      "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -715,6 +555,10 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -794,6 +638,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -817,6 +662,7 @@
     "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "reuse_designators": true,
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -828,16 +674,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "R12-AW.kicad_sch",
-        "name": "R12-AW",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "filename": "MF40-R13AW.kicad_sch",
+        "name": "R13-AW",
+        "uuid": "35de1736-5581-4b8d-b0c7-a84e8ff91831"
       }
-    ]
+    ],
+    "used_designators": "",
+    "variants": []
   },
   "sheets": [
     [
-      "89516db4-9994-44d3-ab66-27e7433db9d8",
-      "Root"
+      "35de1736-5581-4b8d-b0c7-a84e8ff91831",
+      "R13-AW"
     ]
   ],
   "text_variables": {},
