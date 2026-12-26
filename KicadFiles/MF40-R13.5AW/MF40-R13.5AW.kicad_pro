@@ -1,0 +1,1252 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 2.54
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|217881250|75155000|03cd6108-e81f-47d9-900c-34e68ea0c1e1|ccf7c575-2c91-4074-9f3d-563635b4a9b6",
+          "MF40 R13.5AW MX50 / MX51 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|233359375|56105000|8ebf3515-7a35-4d7f-860d-6bbdc7539518|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|240503125|75155000|421fe5b2-e7de-42b2-97f2-aee71eedbf1f|86acbae7-5b75-400f-bdab-2e8174636125",
+          "MF40 R13.5AW MX53 / MX52 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|241693750|56105000|8ec3994e-614a-44b6-84cb-67f809527bdb|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX39 / MX40 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|245265625|37055000|a2880d28-47c4-4296-826b-3ee8f47dea8e|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX26 / MX27 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|251218750|56105000|4d901a04-90fa-4583-b185-e3f7b9b715f4|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX41 / MX40 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|253748750|37055000|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX14 / MX27 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|255981250|37055000|58b0a1af-29d1-4232-b3dd-6d04c84a29c2|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX56 / MX27 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|259553125|56105000|40d964ba-edfb-4a6d-90e8-03682b07fbf3|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX42 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|26190625|75155000|e7452f7c-2135-4b8c-beca-1ae9f8b15558|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|261934375|75155000|3e55406c-3bf7-4e73-9fee-79506b56c0cb|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|265357500|27530000|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61|fb532f7d-4fec-4eca-8a6a-2ce5ea424f43",
+          "MF40 R13.5AW MX14 / MX13 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|267738750|37055000|58b0a1af-29d1-4232-b3dd-6d04c84a29c2|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61",
+          "MF40 R13.5AW MX56 / MX14 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|47621875|75155000|5d540844-3115-4fec-8e5c-9645318307b4|85b6aaa1-4800-4b0d-8a6f-3ffdfdc1fb83",
+          "MF40 R13.5AW MX46 / MX45 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "courtyards_overlap|48650312|55967500|23b8dac3-d998-40fe-bf25-2911f261e962|4268bc48-8519-4398-8356-e9aa0db0a855",
+          ""
+        ],
+        [
+          "courtyards_overlap|70243750|75155000|2a12c6b8-d967-4c84-ae5f-18327d500f74|a9731953-71c5-4b21-adcb-d52da2d25cb8",
+          "MF40 R13.5AW MX47 / MX48 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_clearance|260743750|82150000|845284d3-1360-4ac6-8ae8-d1cd46de8f92|805b20d4-bd10-4d46-9a18-bb139452faa5",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|218198750|82150000|48fd4afa-9e41-4320-a228-9196e9798c66|d1aa61ab-ab1c-4edd-a75d-c8f524656938",
+          "MF40 R13.5AW MX50 / MX51 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|229787500|63100000|00a12702-3a73-47c4-8bad-3ac7fcfd4d83|a9ba5c99-7480-40a1-88a1-19fd962d513a",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|234867500|63100000|ac19f5c7-beae-41c8-ac09-9febdc67c7a1|c30037cf-bd87-40f5-879e-3a86481f3709",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|238995000|82150000|70cb3399-5fb1-4906-a07b-a3d2c38b68ee|8d715995-f514-4681-9a15-da69065271ad",
+          "MF40 R13.5AW MX52 / MX53 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|242011250|63100000|7ea2e191-d3a3-4476-bce8-9c95ace7882c|967baaad-d493-436e-a96c-41a02080c090",
+          "MF40 R13.5AW MX40 / MX39 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|244075000|82150000|9add0dec-7c0a-4198-b935-f70cdd0ebc99|b77ce67a-6d1c-4d86-a1da-5045977b061e",
+          "MF40 R13.5AW MX53 / MX52 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|244392500|44050000|584a674f-4612-4911-b42c-257ce4c50b23|d884b72d-3b3f-47c3-a421-3e2d391b18d1",
+          "MF40 R13.5AW MX27 / MX26 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|46a4af68-67f5-4c75-8441-e52307b546d7|a42ef284-d2ab-4e9b-b776-14547e0f71db",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|49d1deac-9171-4870-b30e-078acc37d02b|a42ef284-d2ab-4e9b-b776-14547e0f71db",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|7c91e67f-f1ee-4f43-bc9a-d1f32edba4b5|a42ef284-d2ab-4e9b-b776-14547e0f71db",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|250901250|63100000|17287537-5f1e-420a-a0ce-005585717134|1f0cd598-69e2-4d59-9979-fecc4f272ff8",
+          "MF40 R13.5AW MX40 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|252488750|22618750|83e399b4-e459-49ff-9c58-083449caf782|bdfc8956-569b-4c37-b627-188b75aef96f",
+          "MF40 R13.5AW MX13 / S14 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|252488750|22618750|bdfc8956-569b-4c37-b627-188b75aef96f|ca780f38-beff-47c1-b737-a125337ac580",
+          "MF40 R13.5AW S14 / MX13 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|252488750|46431250|26cf4c72-99cf-4022-b2a8-cd356cc79477|a404d726-6226-430b-991a-d575503ce2d9",
+          "MF40 R13.5AW S14 / MX27 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|255663750|44050000|0ab8341d-6d00-4339-990c-cb0f428db2a0|955a89cb-693d-41d3-89b0-e04cc6ff5a39",
+          "MF40 R13.5AW MX27 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|258045000|63100000|64781125-a030-4a04-adc6-8b2d98cd4667|9ce39468-2de7-44f0-89a8-97cb571fabc4",
+          "MF40 R13.5AW MX41 / MX42 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|258045000|82150000|1b0618a7-1d13-416a-b01b-89fe7d2b7567|805b20d4-bd10-4d46-9a18-bb139452faa5",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|259315000|79610000|805b20d4-bd10-4d46-9a18-bb139452faa5|845284d3-1360-4ac6-8ae8-d1cd46de8f92",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|263125000|37065000|13709d15-0612-4d86-ad58-ca7ec3fd3194|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5",
+          "MF40 R13.5AW MX56 / S27 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|263125000|37065000|4bcb235a-36d7-43a8-a25f-b798430ed06e|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5",
+          "MF40 R13.5AW MX14 / S27 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|263125000|63100000|40aec512-a32b-4234-be7c-bd2c4330ff96|786d7fe6-0544-4f08-80a9-d77358640f07",
+          "MF40 R13.5AW MX42 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|263125000|82150000|35e3c233-f286-48f9-8e65-d61dd2fbaf0f|805b20d4-bd10-4d46-9a18-bb139452faa5",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|263125000|82150000|35e3c233-f286-48f9-8e65-d61dd2fbaf0f|c36a7af6-4387-4830-84a1-52f1077f8d59",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|30080000|82150000|46a4af68-67f5-4c75-8441-e52307b546d7|c43065b1-30f2-407f-bd35-936aa7ddc07a",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|46113750|82150000|51b74ec0-46e5-4880-b88b-9d5f0aa8ad60|bd490819-f28a-49f2-ab82-c8dc41c91809",
+          "MF40 R13.5AW MX45 / MX46 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|51193750|82150000|1516e938-f154-4fd0-bdbd-f9bec46b95ee|a4437838-205c-40d5-8d2e-f8511fd36037",
+          "MF40 R13.5AW MX45 / MX46 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "hole_to_hole|70561250|82150000|3e7edeb3-2d0e-40ae-ad2c-e8c0c7bfee5b|a2dc9dea-49e8-4ed4-9eac-6637defb3fc5",
+          "MF40 R13.5AW MX48 / MX47 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|19920000|82150000|bd5c0075-79a8-4e7b-9ca6-9db0f9377631|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|217563750|82150000|d1aa61ab-ab1c-4edd-a75d-c8f524656938|03cd6108-e81f-47d9-900c-34e68ea0c1e1",
+          "MF40 R13.5AW MX51 / MX50 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|218198750|82150000|48fd4afa-9e41-4320-a228-9196e9798c66|ccf7c575-2c91-4074-9f3d-563635b4a9b6",
+          "MF40 R13.5AW MX50 / MX51 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|22301250|82150000|7c91e67f-f1ee-4f43-bc9a-d1f32edba4b5|e7452f7c-2135-4b8c-beca-1ae9f8b15558",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|229787500|63100000|00a12702-3a73-47c4-8bad-3ac7fcfd4d83|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|231851250|63100000|a9ba5c99-7480-40a1-88a1-19fd962d513a|8ebf3515-7a35-4d7f-860d-6bbdc7539518",
+          "MF40 R13.5AW MX39 / MX38 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|234550000|56115000|e8935deb-4ab5-4f55-b7cf-0280c344e7bf|8ebf3515-7a35-4d7f-860d-6bbdc7539518",
+          "MF40 R13.5AW S40 / MX38 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|234550000|56115000|e8935deb-4ab5-4f55-b7cf-0280c344e7bf|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW S40 / MX39 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|234550000|71355000|cb3ffb09-6fbc-42c0-b1a1-576fb5ea958b|8ebf3515-7a35-4d7f-860d-6bbdc7539518",
+          "MF40 R13.5AW S40 / MX38 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|234550000|71355000|cb3ffb09-6fbc-42c0-b1a1-576fb5ea958b|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW S40 / MX39 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|234867500|63100000|ac19f5c7-beae-41c8-ac09-9febdc67c7a1|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|236931250|63100000|c30037cf-bd87-40f5-879e-3a86481f3709|8ebf3515-7a35-4d7f-860d-6bbdc7539518",
+          "MF40 R13.5AW MX39 / MX38 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|236931250|82150000|70cb3399-5fb1-4906-a07b-a3d2c38b68ee|421fe5b2-e7de-42b2-97f2-aee71eedbf1f",
+          "MF40 R13.5AW MX52 / MX53 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|238995000|82150000|8d715995-f514-4681-9a15-da69065271ad|86acbae7-5b75-400f-bdab-2e8174636125",
+          "MF40 R13.5AW MX53 / MX52 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|239312500|37065000|8ad70edb-68ac-4ad6-9337-24cfdd9556da|a2880d28-47c4-4296-826b-3ee8f47dea8e",
+          "MF40 R13.5AW S27 / MX26 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|239312500|52305000|33eb102b-99f0-4e9a-984a-e6b49447ae94|a2880d28-47c4-4296-826b-3ee8f47dea8e",
+          "MF40 R13.5AW S27 / MX26 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|241376250|63100000|7ea2e191-d3a3-4476-bce8-9c95ace7882c|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX40 / MX39 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|242011250|63100000|967baaad-d493-436e-a96c-41a02080c090|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX39 / MX40 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|242011250|82150000|b77ce67a-6d1c-4d86-a1da-5045977b061e|421fe5b2-e7de-42b2-97f2-aee71eedbf1f",
+          "MF40 R13.5AW MX52 / MX53 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|244075000|82150000|9add0dec-7c0a-4198-b935-f70cdd0ebc99|86acbae7-5b75-400f-bdab-2e8174636125",
+          "MF40 R13.5AW MX53 / MX52 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|244392500|44050000|d884b72d-3b3f-47c3-a421-3e2d391b18d1|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX26 / MX27 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|246138750|44050000|584a674f-4612-4911-b42c-257ce4c50b23|a2880d28-47c4-4296-826b-3ee8f47dea8e",
+          "MF40 R13.5AW MX27 / MX26 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|25000000|82150000|a42ef284-d2ab-4e9b-b776-14547e0f71db|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|250901250|63100000|1f0cd598-69e2-4d59-9979-fecc4f272ff8|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX41 / MX40 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|251536250|63100000|17287537-5f1e-420a-a0ce-005585717134|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX40 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|252488750|22618750|bdfc8956-569b-4c37-b627-188b75aef96f|fb532f7d-4fec-4eca-8a6a-2ce5ea424f43",
+          "MF40 R13.5AW S14 / MX13 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|252488750|46431250|26cf4c72-99cf-4022-b2a8-cd356cc79477|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW S14 / MX56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|252488750|46431250|26cf4c72-99cf-4022-b2a8-cd356cc79477|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW S14 / MX27 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|255663750|44050000|955a89cb-693d-41d3-89b0-e04cc6ff5a39|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX56 / MX27 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|255663750|82150000|b19cf57d-7596-4da4-8fe5-83a6e2a16e10|3e55406c-3bf7-4e73-9fee-79506b56c0cb",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|255981250|63100000|64781125-a030-4a04-adc6-8b2d98cd4667|40d964ba-edfb-4a6d-90e8-03682b07fbf3",
+          "MF40 R13.5AW MX41 / MX42 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|256298750|44050000|0ab8341d-6d00-4339-990c-cb0f428db2a0|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW MX27 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|258045000|63100000|9ce39468-2de7-44f0-89a8-97cb571fabc4|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX42 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|258045000|82150000|1b0618a7-1d13-416a-b01b-89fe7d2b7567|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|258362500|56115000|64706f03-94ab-4524-b0a2-e08460f5c1e4|40d964ba-edfb-4a6d-90e8-03682b07fbf3",
+          "MF40 R13.5AW S40 / MX42 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|258362500|56115000|64706f03-94ab-4524-b0a2-e08460f5c1e4|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW S40 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|258362500|71355000|e48f12c5-2fce-489e-baeb-5dd033e63fa1|40d964ba-edfb-4a6d-90e8-03682b07fbf3",
+          "MF40 R13.5AW S40 / MX42 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|258362500|71355000|e48f12c5-2fce-489e-baeb-5dd033e63fa1|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW S40 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|260743750|34525000|4bcb235a-36d7-43a8-a25f-b798430ed06e|1a7ebcc1-9afa-4012-ad7f-31c707b353ca",
+          "MF40 R13.5AW MX14 / S27 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|260743750|82150000|805b20d4-bd10-4d46-9a18-bb139452faa5|3e55406c-3bf7-4e73-9fee-79506b56c0cb",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|261061250|63100000|786d7fe6-0544-4f08-80a9-d77358640f07|40d964ba-edfb-4a6d-90e8-03682b07fbf3",
+          "MF40 R13.5AW MX41 / MX42 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|263125000|37065000|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW S27 / MX56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263125000|37065000|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61",
+          "MF40 R13.5AW S27 / MX14 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|263125000|52305000|a89699a9-41a7-409b-9435-46e9d2b2189d|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW S27 / MX56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263125000|63100000|40aec512-a32b-4234-be7c-bd2c4330ff96|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX42 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|263125000|82150000|35e3c233-f286-48f9-8e65-d61dd2fbaf0f|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|265823750|82150000|c36a7af6-4387-4830-84a1-52f1077f8d59|3e55406c-3bf7-4e73-9fee-79506b56c0cb",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|267728750|46431250|f937c7ef-2eaf-446f-aec4-ad056085f838|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW S14 / MX56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|268205000|82150000|8ccb5e4c-5013-49da-909a-9d5a6d6271c0|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|27381250|82150000|46a4af68-67f5-4c75-8441-e52307b546d7|e7452f7c-2135-4b8c-beca-1ae9f8b15558",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|30080000|82150000|c43065b1-30f2-407f-bd35-936aa7ddc07a|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|32461250|82150000|ed3ae882-5ac6-4d87-bacc-87b4c8e09ef0|e7452f7c-2135-4b8c-beca-1ae9f8b15558",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|44050000|82150000|51b74ec0-46e5-4880-b88b-9d5f0aa8ad60|5d540844-3115-4fec-8e5c-9645318307b4",
+          "MF40 R13.5AW MX45 / MX46 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|46113750|82150000|bd490819-f28a-49f2-ab82-c8dc41c91809|85b6aaa1-4800-4b0d-8a6f-3ffdfdc1fb83",
+          "MF40 R13.5AW MX46 / MX45 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|49130000|82150000|1516e938-f154-4fd0-bdbd-f9bec46b95ee|5d540844-3115-4fec-8e5c-9645318307b4",
+          "MF40 R13.5AW MX45 / MX46 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|51193750|82150000|a4437838-205c-40d5-8d2e-f8511fd36037|85b6aaa1-4800-4b0d-8a6f-3ffdfdc1fb83",
+          "MF40 R13.5AW MX46 / MX45 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|69926250|82150000|3e7edeb3-2d0e-40ae-ad2c-e8c0c7bfee5b|2a12c6b8-d967-4c84-ae5f-18327d500f74",
+          "MF40 R13.5AW MX48 / MX47 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "npth_inside_courtyard|70561250|82150000|a2dc9dea-49e8-4ed4-9eac-6637defb3fc5|a9731953-71c5-4b21-adcb-d52da2d25cb8",
+          "MF40 R13.5AW MX47 / MX48 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|21190000|79610000|7d53f064-68d0-4722-9e4b-76091dd194dd|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|215658750|77070000|8678dc3d-4413-42d9-8173-971c6a0779eb|ccf7c575-2c91-4074-9f3d-563635b4a9b6",
+          "MF40 R13.5AW MX50 / MX51 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|218833750|79610000|702d7b82-d24a-4892-81fa-540f2a75aefa|03cd6108-e81f-47d9-900c-34e68ea0c1e1",
+          "MF40 R13.5AW MX51 / MX50 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|232327500|58020000|5b531fc8-7bd9-4723-b7f1-109a5c7e5210|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX38 / MX39 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|233121250|60560000|adc321f7-14f4-4e83-a12f-1f8f6a344383|8ebf3515-7a35-4d7f-860d-6bbdc7539518",
+          "MF40 R13.5AW MX39 / MX38 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|23571250|79610000|49d1deac-9171-4870-b30e-078acc37d02b|e7452f7c-2135-4b8c-beca-1ae9f8b15558",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|23730000|30080000|7e1505a1-a054-46e5-b645-6c1f9acf8183|cacd84f7-2f67-4ca3-8d0f-74266ab49cc6",
+          "MF40 R13.5AW LED1 / MX1 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|239471250|58020000|b30a2aa1-3d5d-4022-979c-1d9674ef7411|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX39 / MX40 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|239471250|77070000|2ddba090-c004-463b-a8cb-e85332494ac3|421fe5b2-e7de-42b2-97f2-aee71eedbf1f",
+          "MF40 R13.5AW MX52 / MX53 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|240265000|79610000|65dc0161-3bac-4596-948f-b76a7d0d715e|86acbae7-5b75-400f-bdab-2e8174636125",
+          "MF40 R13.5AW MX53 / MX52 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|242646250|60560000|a5ac5005-71fb-4427-99a4-446cca2a76e6|8ec3994e-614a-44b6-84cb-67f809527bdb",
+          "MF40 R13.5AW MX40 / MX39 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|248996250|58020000|258e9e71-8043-4a47-9ac1-e70268b8084c|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX40 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|253441250|68180000|23d546a3-91b3-4f62-a8b2-6e3bbc195589|cf5aaf53-1232-4b3d-9720-1d14dd1323d5",
+          "MF40 R13.5AW MX41 / MX40 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|253758750|38970000|8b23ca27-e69f-4dd3-beb4-8bd91f93d50c|58b0a1af-29d1-4232-b3dd-6d04c84a29c2",
+          "MF40 R13.5AW MX27 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|253758750|38970000|8b23ca27-e69f-4dd3-beb4-8bd91f93d50c|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61",
+          "MF40 R13.5AW MX27 / MX14 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|256933750|31985000|36ff744f-ec41-4a17-adad-868bcb6c0282|fb532f7d-4fec-4eca-8a6a-2ce5ea424f43",
+          "MF40 R13.5AW MX14 / MX13 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|256933750|41510000|27173bae-d5fd-41c4-9d04-fc996226684b|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61",
+          "MF40 R13.5AW MX56 / MX14 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|256933750|41510000|27173bae-d5fd-41c4-9d04-fc996226684b|db8152b7-cbb1-4c34-8585-ab0116b90f8d",
+          "MF40 R13.5AW MX56 / MX27 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|256933750|79610000|ccf1b00e-633e-4c48-a9be-5a55ec15439b|3e55406c-3bf7-4e73-9fee-79506b56c0cb",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|259315000|60560000|9ae030d7-2b7b-441e-9075-049cb0ac0de2|4d901a04-90fa-4583-b185-e3f7b9b715f4",
+          "MF40 R13.5AW MX42 / MX41 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|259315000|79610000|845284d3-1360-4ac6-8ae8-d1cd46de8f92|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|259791250|65640000|e6b5bf26-a6dd-4c5c-9f53-2f71dd515c81|40d964ba-edfb-4a6d-90e8-03682b07fbf3",
+          "MF40 R13.5AW MX41 / MX42 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|26270000|30080000|689ab4ca-8064-4523-8edd-a429f5189cb7|cacd84f7-2f67-4ca3-8d0f-74266ab49cc6",
+          "MF40 R13.5AW LED1 / MX1 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|263283750|29445000|78bdd072-dc0a-483e-bc8f-3ec2137a8d93|fb532f7d-4fec-4eca-8a6a-2ce5ea424f43",
+          "MF40 R13.5AW MX14 / MX13 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|263283750|38970000|13709d15-0612-4d86-ad58-ca7ec3fd3194|1a7ebcc1-9afa-4012-ad7f-31c707b353ca",
+          "MF40 R13.5AW MX56 / S27 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "pth_inside_courtyard|263283750|38970000|13709d15-0612-4d86-ad58-ca7ec3fd3194|c9b25f4a-3aa4-4b4a-8211-8b0d1715ac61",
+          "MF40 R13.5AW MX56 / MX14 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|263283750|77070000|5d3cf7d8-fba8-4f3c-a3fa-bf5811355b48|3e55406c-3bf7-4e73-9fee-79506b56c0cb",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|265665000|77070000|916d035a-4aae-43c4-8e5d-b9759d6ea568|917ce4a2-7d54-4ba0-88a6-07d14c068bd1",
+          "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|27540000|77070000|eaf34948-5b8f-4bd3-ab33-68427522487c|fceb829a-360a-4930-a6c5-d6dae03621fc",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|29921250|77070000|e0e1d915-c0aa-45cf-8557-6e5a2858cca2|e7452f7c-2135-4b8c-beca-1ae9f8b15558",
+          "MF40 R13.5AW MX44 / MX43 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|42780000|30080000|74b96e1b-6871-4397-8c92-1f18bac0d8db|0ce0c9d8-7615-4f59-a451-62ffe29778f0",
+          "MF40 R13.5AW LED2 / MX2 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|45320000|30080000|149c34db-79aa-4373-bd88-0e003ea86fbc|0ce0c9d8-7615-4f59-a451-62ffe29778f0",
+          "MF40 R13.5AW LED2 / MX2 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|46590000|77070000|24cf5fa5-9404-4c56-adf3-9b66ed259d8c|5d540844-3115-4fec-8e5c-9645318307b4",
+          "MF40 R13.5AW MX45 / MX46 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|47383750|79610000|53f1950f-fa5e-498c-9add-608c5d0da3a3|85b6aaa1-4800-4b0d-8a6f-3ffdfdc1fb83",
+          "MF40 R13.5AW MX46 / MX45 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|61830000|30080000|d595c1bf-a978-45ab-886e-d59e53a388ee|2a0a73bc-f3b5-4628-8ca4-8c7f33059095",
+          "MF40 R13.5AW LED3 / MX3 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|64370000|30080000|f07683b3-30c5-4ce4-99b1-45b8fac8e393|2a0a73bc-f3b5-4628-8ca4-8c7f33059095",
+          "MF40 R13.5AW LED3 / MX3 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|68021250|77070000|958b29a0-09cc-4be1-b19f-3211d5228bd9|a9731953-71c5-4b21-adcb-d52da2d25cb8",
+          "MF40 R13.5AW MX47 / MX48 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|71196250|79610000|4d3d67af-d2a2-4e8f-848e-62cfe4eac76e|2a12c6b8-d967-4c84-ae5f-18327d500f74",
+          "MF40 R13.5AW MX48 / MX47 · 납땜식 MX 선택 조합 (18조합 배타)"
+        ],
+        [
+          "pth_inside_courtyard|80880000|30080000|e550979e-cb69-4d05-81a2-57dd0f91039e|69702d3c-7340-4dc9-bc2f-d35196579aed",
+          "MF40 R13.5AW LED4 / MX4 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|83420000|30080000|de931b5e-fbc7-4c4c-83ac-f52b591a28bf|69702d3c-7340-4dc9-bc2f-d35196579aed",
+          "MF40 R13.5AW LED4 / MX4 · MX 내부 DIP LED"
+        ],
+        [
+          "solder_mask_bridge|24285625|80880000|a42ef284-d2ab-4e9b-b776-14547e0f71db|49d1deac-9171-4870-b30e-078acc37d02b",
+          "MF40 R13.5AW MX43 / MX44 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|253520625|22539375|bdfc8956-569b-4c37-b627-188b75aef96f|83e399b4-e459-49ff-9c58-083449caf782",
+          "MF40 R13.5AW S14 / MX13 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "solder_mask_bridge|260029375|80880000|805b20d4-bd10-4d46-9a18-bb139452faa5|845284d3-1360-4ac6-8ae8-d1cd46de8f92",
+          "MF40 R13.5AW MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|263204375|38017500|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5|13709d15-0612-4d86-ad58-ca7ec3fd3194",
+          "MF40 R13.5AW S27 / MX56 · 선택 MX와 스테빌라이저"
+        ]
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "warning",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
+        "solder_mask_to_copper_clearance": 0.005,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "MF40-R13.5AW.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "specctra_dsn": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "참조"
+    },
+    "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "MF40-R13.5AW.kicad_sch",
+        "name": "MF40-R13.5AW",
+        "uuid": "426a79ee-0ae8-4838-b8e4-1e0f4e705518"
+      }
+    ],
+    "used_designators": "",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "426a79ee-0ae8-4838-b8e4-1e0f4e705518",
+      "MF40-R13.5AW"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}
