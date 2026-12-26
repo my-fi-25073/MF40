@@ -3710,7 +3710,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:TPD4E05U06DQA"
+		(symbol "My-Fi Symbols:TPD4E05U06DQAR"
 			(pin_names
 				(offset 0)
 			)
@@ -3720,7 +3720,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -0.635 8.89 0)
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3729,43 +3729,28 @@
 					)
 				)
 			)
-			(property "Value" "TPD4E05U06DQA"
-				(at 1.905 -10.16 0)
+			(property "Value" "TPD4E05U06DQAR"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
-				(at 1.905 -12.065 0)
+			(property "Footprint" "MyFi-SMD:USON-10_2.5x1.0mm_P0.5mm"
+				(at 0 26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(justify left)
 				)
 			)
 			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
-				(at 1.905 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3776,8 +3761,52 @@
 					)
 				)
 			)
-			(property "ki_keywords" "ESD protection USB 3.0"
+			(property "Description" "4-channel ESD protection, DQA. Pins 6, 7, 9 and 10 allow PCB feedthrough."
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "TPD4E05U06DQAR"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part Number" "C138714"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "uSON-10"
+				(at 0 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3798,7 +3827,7 @@
 					)
 				)
 			)
-			(symbol "TPD4E05U06DQA_0_0"
+			(symbol "TPD4E05U06DQAR_0_0"
 				(rectangle
 					(start -5.715 6.477)
 					(end 5.715 -6.604)
@@ -3847,7 +3876,7 @@
 					)
 				)
 			)
-			(symbol "TPD4E05U06DQA_0_1"
+			(symbol "TPD4E05U06DQAR_0_1"
 				(polyline
 					(pts
 						(xy -7.747 2.54) (xy -3.175 2.54)
@@ -4023,6 +4052,29 @@
 						(type none)
 					)
 				)
+				(circle
+					(center -1.27 -6.604)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -6.604) (xy -1.27 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(polyline
 					(pts
 						(xy -0.635 0.889) (xy -1.016 0.635)
@@ -4037,29 +4089,6 @@
 				)
 				(circle
 					(center 0 6.477)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -6.604) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -6.604)
 					(radius 0.2794)
 					(stroke
 						(width 0)
@@ -4270,184 +4299,206 @@
 					)
 				)
 			)
-			(symbol "TPD4E05U06DQA_1_1"
-				(pin passive line
+			(symbol "TPD4E05U06DQAR_1_1"
+				(polyline
+					(pts
+						(xy 1.27 -6.604) (xy 1.27 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 -6.604)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin bidirectional line
 					(at -12.7 2.54 0)
 					(length 5.08)
-					(name "D1+"
+					(name "IO1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 -2.54 0)
 					(length 5.08)
-					(name "D1-"
+					(name "IO2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at 0 -12.7 90)
+					(at -1.27 -12.7 90)
 					(length 5.08)
 					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 12.7 2.54 180)
 					(length 5.08)
 					(name "D2+"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 12.7 -2.54 180)
 					(length 5.08)
 					(name "D2-"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin free line
-					(at 12.7 -7.62 180)
+				(pin bidirectional line
+					(at 12.7 -5.08 180)
 					(length 5.08)
 					(name "NC"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin free line
-					(at 12.7 7.62 180)
+				(pin bidirectional line
+					(at 12.7 5.08 180)
 					(length 5.08)
 					(name "NC"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "7"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -12.7 90)
+				(pin power_in line
+					(at 1.27 -12.7 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "8"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin free line
-					(at -12.7 -7.62 0)
+				(pin bidirectional line
+					(at -12.7 -5.08 0)
 					(length 5.08)
 					(name "NC"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "9"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 				)
-				(pin free line
-					(at -12.7 7.62 0)
+				(pin bidirectional line
+					(at -12.7 5.08 0)
 					(length 5.08)
 					(name "NC"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
 					(number "10"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.762 0.762)
 							)
 						)
 					)
@@ -5150,7 +5201,7 @@
 	)
 	(rectangle
 		(start 127 242.57)
-		(end 201.93 283.21)
+		(end 211.455 283.21)
 		(stroke
 			(width 0)
 			(type default)
@@ -5305,7 +5356,7 @@
 		(uuid "c05e76d9-4f33-537e-9d34-794410dbe183")
 	)
 	(rectangle
-		(start 201.93 242.57)
+		(start 211.455 242.57)
 		(end 262.89 283.21)
 		(stroke
 			(width 0)
@@ -5316,7 +5367,7 @@
 		)
 		(uuid "d85d30e6-52e1-5a5b-a699-daeda8b9468e")
 	)
-	(text "Pico-EZmate (fit J2 or J3)"
+	(text "Pico-EZmate"
 		(exclude_from_sim no)
 		(at 223.774 201.676 0)
 		(effects
@@ -5384,7 +5435,7 @@
 	)
 	(text "Regulator XC6206\n5V-3.3V\n"
 		(exclude_from_sim no)
-		(at 203.2 246.38 0)
+		(at 213.36 246.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5395,10 +5446,10 @@
 	)
 	(text "Decoupling Capacitors\n"
 		(exclude_from_sim no)
-		(at 128.27 245.11 0)
+		(at 141.6 245.11 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 			)
 			(justify left)
 		)
@@ -5437,7 +5488,7 @@
 		)
 		(uuid "1d87b164-0e98-50e3-91a9-08ea4416165c")
 	)
-	(text "JST SH (fit J2 or J3)"
+	(text "JST SH"
 		(exclude_from_sim no)
 		(at 15.24 181.61 0)
 		(effects
@@ -5565,9 +5616,30 @@
 		(color 0 0 0 0)
 		(uuid "3ecb813d-7f39-5865-8718-5767eaff2891")
 	)
+	(junction
+		(at 199.39 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea8e7639-7d89-4cd5-a7e9-2e9420ed8af8")
+	)
+	(wire
+		(pts (xy 198.12 232.41) (xy 199.39 232.41))
+		(stroke (width 0) (type default))
+		(uuid "415a2c08-fbd2-4bd0-b6d4-dee784ad9483")
+	)
+	(wire
+		(pts (xy 199.39 232.41) (xy 200.66 232.41))
+		(stroke (width 0) (type default))
+		(uuid "aeb1523a-5c22-4b42-ab8a-35bd9c471851")
+	)
+	(wire
+		(pts (xy 199.39 232.41) (xy 199.39 234.95))
+		(stroke (width 0) (type default))
+		(uuid "11513026-67f2-4ceb-a94b-81582fa5c1a7")
+	)
 	(wire
 		(pts
-			(xy 213.36 212.09) (xy 212.09 212.09)
+			(xy 213.36 214.63) (xy 212.09 214.63)
 		)
 		(stroke
 			(width 0)
@@ -5727,7 +5799,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 227.33) (xy 213.36 227.33)
+			(xy 212.09 224.79) (xy 213.36 224.79)
 		)
 		(stroke
 			(width 0)
@@ -5957,7 +6029,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 212.09) (xy 186.69 212.09)
+			(xy 185.42 214.63) (xy 186.69 214.63)
 		)
 		(stroke
 			(width 0)
@@ -6007,7 +6079,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 227.33) (xy 186.69 227.33)
+			(xy 185.42 224.79) (xy 186.69 224.79)
 		)
 		(stroke
 			(width 0)
@@ -6449,7 +6521,7 @@
 	)
 	(global_label "DN"
 		(shape output)
-		(at 213.36 227.33 0)
+		(at 213.36 224.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6459,7 +6531,7 @@
 		)
 		(uuid "937eebfa-105d-5062-bcdd-b3cd526e8734")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.2121 227.33 0)
+			(at 218.2121 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6953,7 +7025,7 @@
 	)
 	(global_label "DP"
 		(shape output)
-		(at 213.36 212.09 0)
+		(at 213.36 214.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6963,7 +7035,7 @@
 		)
 		(uuid "145589df-4396-506f-8c80-844e3cdc389f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.1516 212.09 0)
+			(at 218.1516 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7217,7 +7289,7 @@
 	)
 	(global_label "DP"
 		(shape output)
-		(at 185.42 212.09 180)
+		(at 185.42 214.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7227,7 +7299,7 @@
 		)
 		(uuid "cd022ffa-952b-5630-b405-3d7f4683c59a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.6284 212.09 0)
+			(at 180.6284 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7385,7 @@
 	)
 	(global_label "DN"
 		(shape output)
-		(at 185.42 227.33 180)
+		(at 185.42 224.79 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7323,7 +7395,7 @@
 		)
 		(uuid "d8dd1cf0-594d-542b-bd17-1defdd004e6c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.5679 227.33 0)
+			(at 180.5679 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7401,7 +7473,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 152.4 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7422,6 +7494,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 152.4 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF1004TCE"
+			(at 152.4 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C26083"
+			(at 152.4 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 152.4 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "1MΩ ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 152.4 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "d226e79c-216c-511b-a9b3-d6862059bd58")
@@ -7495,6 +7587,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 87.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "STM32F072CBT6"
+			(at 87.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C81720"
+			(at 87.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "STMicroelectronics Arm Cortex-M0 MCU, 128KB flash, 16KB RAM, 48 MHz, 2.0-3.6V, 37 GPIO, LQFP48"
 			(at 87.63 232.41 0)
 			(hide yes)
@@ -7506,7 +7631,7 @@
 				)
 			)
 		)
-		(property "MPN" "C81720"
+		(property "MPN" "STM32F072CBT6"
 			(at 87.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -7516,6 +7641,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Package" "LQFP-48"
+			(at 87.63 232.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "41"
 			(uuid "08e3ef21-034b-596a-8442-a0144cced2e1")
@@ -7756,7 +7885,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebf16850-3af3-544a-bdd0-5946a22a46a8")
@@ -7827,7 +7956,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 199.39 232.41 0)
+		(at 199.39 234.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7837,7 +7966,7 @@
 		(dnp no)
 		(uuid "6be24e09-7c7b-5050-ac6e-17eaf9ad21a2")
 		(property "Reference" "#PWR015"
-			(at 199.39 238.76 0)
+			(at 199.39 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7848,7 +7977,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 199.517 236.8042 0)
+			(at 199.517 239.3442 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 232.41 0)
+			(at 199.39 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7870,7 +7999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 232.41 0)
+			(at 199.39 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7881,7 +8010,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 232.41 0)
+			(at 199.39 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7947,7 +8076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 30.48 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -7968,6 +8097,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 30.48 266.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF1002TCE"
+			(at 30.48 266.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25744"
+			(at 30.48 266.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 30.48 266.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "10kΩ ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 30.48 266.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "3fe07c83-dad7-56ff-bf9c-6d96bb92c8da")
@@ -7992,7 +8141,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1007b7da-a6b6-52af-9fe6-e6c5d2940170")
@@ -8199,7 +8348,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C318884.pdf"
+			(at 39.37 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 39.37 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-1187A-B-A-B"
+			(at 39.37 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C318884"
 			(at 39.37 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -8221,7 +8403,7 @@
 				)
 			)
 		)
-		(property "MPN" "C318884"
+		(property "MPN" "TS-1187A-B-A-B"
 			(at 39.37 226.06 90)
 			(hide yes)
 			(show_name no)
@@ -8231,6 +8413,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Package" "TS-1187A"
+			(at 39.37 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "45f4ac49-e3b9-5aa1-89a7-ceda650eb67b")
@@ -8601,7 +8787,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/61b8a52ad9f6bbda0838948a03e436a3.pdf"
 			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8622,6 +8808,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 152.4 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B472KB5NNNC"
+			(at 152.4 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C84705"
+			(at 152.4 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 152.4 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "4.7nF ±10% 50V Ceramic Capacitor X7R 0402"
+			(at 152.4 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "6714d432-9f40-5ef2-a73b-42917bc4307f")
@@ -8680,7 +8886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 382.27 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8701,6 +8907,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 382.27 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF2200TCE"
+			(at 382.27 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25091"
+			(at 382.27 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 382.27 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "220Ω ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 382.27 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "1ff39ea6-0854-5dfb-96c0-38ac96e2b432")
@@ -8763,7 +8989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/781/78171/781710004_sd.pdf"
 			(at 233.68 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -8818,6 +9044,10 @@
 				)
 			)
 		)
+		(property "Package" "78171-0004"
+			(at 233.68 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "3"
 			(uuid "7a83fb73-e2ab-5e5b-8b83-039ed4b2c3da")
 		)
@@ -8843,7 +9073,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TPD4E05U06DQA")
+		(lib_id "My-Fi Symbols:TPD4E05U06DQAR")
 		(at 199.39 219.71 0)
 		(unit 1)
 		(body_style 1)
@@ -8854,7 +9084,7 @@
 		(dnp no)
 		(uuid "6ced6ebe-9294-550a-8668-5ced0914c7c5")
 		(property "Reference" "U1"
-			(at 199.39 207.8736 0)
+			(at 199.39 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8864,7 +9094,7 @@
 			)
 		)
 		(property "Value" "TPD4E05U06DQAR"
-			(at 199.39 210.185 0)
+			(at 199.39 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8884,7 +9114,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
 			(at 199.39 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -9264,7 +9494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 335.28 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -9285,6 +9515,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 335.28 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF2200TCE"
+			(at 335.28 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25091"
+			(at 335.28 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 335.28 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "220Ω ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 335.28 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "40f5191c-9d2c-5bee-a87a-38300a6806ab")
@@ -9541,7 +9791,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f7b0eb3-82a8-5f8d-9d65-8b5aef9b9481")
@@ -9746,7 +9996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 335.28 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9767,6 +10017,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 335.28 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF2200TCE"
+			(at 335.28 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25091"
+			(at 335.28 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 335.28 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "220Ω ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 335.28 190.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "06608032-ac94-5ff0-8e74-3cab6c7600ff")
@@ -9828,7 +10098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 29.21 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -9849,6 +10119,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 29.21 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 29.21 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C1525"
+			(at 29.21 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 29.21 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "100nF ±10% 16V Ceramic Capacitor X7R 0402"
+			(at 29.21 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "6a0dd3e9-5fc1-53ac-ac54-84a50e45372f")
@@ -9988,7 +10278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 219.71 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -10009,6 +10299,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 219.71 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+			(at 219.71 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C52923"
+			(at 219.71 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 219.71 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "1uF ±10% 25V Ceramic Capacitor X5R 0402"
+			(at 219.71 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "1f06cd13-736b-501e-ab1c-32d116ed039b")
@@ -10067,7 +10377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 382.27 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10088,6 +10398,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 382.27 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF2200TCE"
+			(at 382.27 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25091"
+			(at 382.27 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 382.27 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "220Ω ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 382.27 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "0ac4e90f-17c9-5ed6-aaac-07eddecf6669")
@@ -10303,7 +10633,40 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C318884.pdf"
+			(at 38.1 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 38.1 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-1187A-B-A-B"
+			(at 38.1 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C318884"
 			(at 38.1 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -10325,7 +10688,7 @@
 				)
 			)
 		)
-		(property "MPN" "C318884"
+		(property "MPN" "TS-1187A-B-A-B"
 			(at 38.1 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -10335,6 +10698,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Package" "TS-1187A"
+			(at 38.1 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "33c4faa0-53f4-5b37-bc40-a4f4f96f5339")
@@ -10397,7 +10764,29 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+			(at 29.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 29.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "SM04B-SRSS-TB(LF)(SN)"
 			(at 29.21 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -10418,6 +10807,18 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC Part Number" "C160404"
+			(at 29.21 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SM04B-SRSS-TB"
+			(at 29.21 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "1A 1mm 4P"
+			(at 29.21 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "3"
 			(uuid "f1976297-4317-5470-86b7-85dbcddcde0a")
@@ -10485,7 +10886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf"
 			(at 289.56 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10506,6 +10907,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 289.56 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "0402WGF2200TCE"
+			(at 289.56 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C25091"
+			(at 289.56 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 289.56 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "220Ω ±1% 62.5mW 0402 Thick Film Resistor"
+			(at 289.56 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "4025a232-33b0-5383-9335-6dc137855980")
@@ -10643,7 +11064,40 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C70076.pdf"
+			(at 152.4 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TECHFUSE"
+			(at 152.4 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "nSMD050-24V"
+			(at 152.4 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C70076"
 			(at 152.4 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -10675,6 +11129,14 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Package" "1206"
+			(at 152.4 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Polymeric PTC Resettable Fuse 24V 500mA Surface Mount 1206"
+			(at 152.4 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "b424c857-269a-5e88-ad32-751b5538dc4f")
@@ -10735,7 +11197,40 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9d9b76789af5b670db8e123c61b358b0.pdf"
+			(at 232.41 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HXY MOSFET"
+			(at 232.41 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "XC6206P332MR"
+			(at 232.41 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C5148692"
 			(at 232.41 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -10757,7 +11252,7 @@
 				)
 			)
 		)
-		(property "MPN" "C5148692"
+		(property "MPN" "XC6206P332MR"
 			(at 232.41 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -10767,6 +11262,14 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Package" "SOT-23-3"
+			(at 232.41 260.35 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "3.3V 300mA"
+			(at 232.41 260.35 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "7dc7e163-0a07-54c1-8381-5217d3bd1436")
@@ -11105,7 +11608,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8d028ca-7e17-5524-82a2-ace9bc4aa690")
@@ -11388,7 +11891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C708002.pdf"
 			(at 161.29 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11452,6 +11955,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Rating" "10.3VC Clamp 19.4A Ipp TVS DIODE SOD-123FL"
+			(at 161.29 228.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "e59daa2d-da6f-5be4-98bc-5451bf17d08a")
@@ -11553,7 +12060,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "531c34ee-de8a-5135-b590-bedadba777ab")
@@ -11646,7 +12153,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e77da710-64b3-504e-b5cb-f8dbf7f5866a")
@@ -11776,7 +12283,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 245.11 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -11797,6 +12304,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 245.11 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+			(at 245.11 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C52923"
+			(at 245.11 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 245.11 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "1uF ±10% 25V Ceramic Capacitor X5R 0402"
+			(at 245.11 265.43 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "8ff75e61-0e50-5de3-ab18-ecef5f78afdc")
@@ -11852,7 +12379,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f478033-02f7-5177-bbb7-40b857ba515a")
@@ -11969,7 +12496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 41.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12013,6 +12540,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 41.91 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 41.91 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 41.91 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 41.91 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 41.91 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0d4fd747-a5cc-59f9-8ab2-3b55f9e05c5d")
 		)
@@ -12043,7 +12590,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ce8980e-0bef-5c24-8cb3-5fadec0b8ab0")
@@ -12124,7 +12671,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f98afe35-05bd-5436-ae52-b925219522f9")
@@ -12241,7 +12788,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 41.91 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12285,6 +12832,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 41.91 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 41.91 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 41.91 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 41.91 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 41.91 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d965f19f-bbcf-5d0f-a6a1-ddf687f226b5")
 		)
@@ -12315,7 +12882,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b30d6ee-04b6-5065-9846-d521afcaaeff")
@@ -12396,7 +12963,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a22a5c18-b117-5a34-93aa-46e75033df89")
@@ -12513,7 +13080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 41.91 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12556,6 +13123,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 41.91 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 41.91 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 41.91 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 41.91 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 41.91 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "9c4126e0-55ed-56a1-a7c8-fffed82f975a")
@@ -12611,7 +13198,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06e48be3-3ebd-5b5e-8fab-a7271261cf5f")
@@ -12728,7 +13315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 69.85 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12772,6 +13359,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 69.85 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 69.85 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 69.85 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 69.85 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 69.85 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "7267e6e2-efce-5765-ba63-886334fef083")
 		)
@@ -12802,7 +13409,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea36947a-d264-5097-8622-674a62cfd74e")
@@ -12919,7 +13526,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 69.85 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12963,6 +13570,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 69.85 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 69.85 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 69.85 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 69.85 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 69.85 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "7efc2f02-4cd2-5fa7-87b0-102cd77e8830")
 		)
@@ -12993,7 +13620,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15d3a68e-3881-5a8f-aaa0-a79c7e888dea")
@@ -13074,7 +13701,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7d8e16b-8afd-5012-80cc-a41376c78a88")
@@ -13155,7 +13782,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f66783c3-dee7-54be-b8a9-f3bde4be8041")
@@ -13272,7 +13899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 69.85 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13316,6 +13943,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 69.85 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 69.85 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 69.85 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 69.85 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 69.85 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "763858f5-9937-574f-8a69-5fe08d5b1e01")
 		)
@@ -13339,7 +13986,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9237368a-7009-5bf4-9251-f1700cd3d645")
@@ -13421,7 +14068,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d82a32a-5d79-5f8a-acaa-63b47f955ff7")
@@ -13538,7 +14185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 69.85 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13581,6 +14228,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 69.85 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 69.85 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 69.85 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 69.85 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 69.85 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "31c897bb-ad72-5c7e-ba07-b6576c3cdd10")
@@ -13636,7 +14303,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa6e2ed5-f6c0-5e1e-a909-2cb820d5b640")
@@ -13753,7 +14420,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 105.41 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13797,6 +14464,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 105.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 105.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 105.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 105.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 105.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8be435fb-4a53-5d32-bfae-3d7be8d58314")
 		)
@@ -13827,7 +14514,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d33441df-10f2-55c0-95f4-6642ab5eba65")
@@ -13944,7 +14631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 105.41 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13988,6 +14675,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 105.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 105.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 105.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 105.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 105.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "6e23b4a1-a5b4-579d-abdb-2691148c710e")
 		)
@@ -14018,7 +14725,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bb6598f-2eb2-58a9-9ac1-99b4474b17eb")
@@ -14135,7 +14842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 105.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14179,6 +14886,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 105.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 105.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 105.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 105.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 105.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "3ffff2b9-da58-5dba-8e5c-69ec5612d642")
 		)
@@ -14209,7 +14936,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a8a4cae-f28f-5e22-80f5-8a2815d4c110")
@@ -14326,7 +15053,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 105.41 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -14369,6 +15096,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 105.41 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 105.41 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 105.41 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 105.41 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 105.41 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "5f6798e1-a899-515a-acbf-905e80831b7c")
@@ -14424,7 +15171,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9f38ebc-e848-5bac-9975-8827183d354c")
@@ -14541,7 +15288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 130.81 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14585,6 +15332,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 130.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 130.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 130.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 130.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 130.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8188a1c0-91af-5b2d-bddb-b2b19be13ee7")
 		)
@@ -14615,7 +15382,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae403dbb-a49f-5748-aedf-dc1f33725216")
@@ -14732,7 +15499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 130.81 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -14776,6 +15543,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 130.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 130.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 130.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 130.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 130.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d1819d99-836c-5d1c-aa54-97e22c5dae76")
 		)
@@ -14806,7 +15593,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34a364b5-38b5-588a-9e7e-4f10db5c8291")
@@ -14923,7 +15710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 130.81 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14967,6 +15754,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 130.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 130.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 130.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 130.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 130.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "fa8891c8-0a53-5ccb-ae37-8ed15529400d")
 		)
@@ -14997,7 +15804,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8eabb38d-96a7-5491-9228-92fce834ac52")
@@ -15114,7 +15921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 130.81 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15157,6 +15964,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 130.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 130.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 130.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 130.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 130.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "32446124-7070-5ad2-a472-53b59f3ffe7c")
@@ -15212,7 +16039,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bfdf54d-566b-512b-bbc2-a29a6ba3c766")
@@ -15329,7 +16156,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 156.21 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15373,6 +16200,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 156.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 156.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 156.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 156.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 156.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "875b2851-c1f4-5413-bfcf-0d74234b428a")
 		)
@@ -15403,7 +16250,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "565a1638-0c64-5f38-89e9-f04dcc360e9d")
@@ -15520,7 +16367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 156.21 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -15564,6 +16411,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 156.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 156.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 156.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 156.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 156.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "784f1275-1d35-5816-b4e2-8b88283a63ef")
 		)
@@ -15594,7 +16461,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "548e6285-44aa-542c-8bd4-36644f760ef5")
@@ -15711,7 +16578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 156.21 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15755,6 +16622,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 156.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 156.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 156.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 156.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 156.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0fed5297-175a-5244-a0da-b94840d04e1a")
 		)
@@ -15785,7 +16672,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4c3977d-8173-5def-aef3-269d96229b57")
@@ -15902,7 +16789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 156.21 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15945,6 +16832,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 156.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 156.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 156.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 156.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 156.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "fb38fc4e-d591-501f-a242-e51e311c0b5a")
@@ -16000,7 +16907,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "113374de-e00d-5141-b023-329483956689")
@@ -16117,7 +17024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 181.61 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16161,6 +17068,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 181.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 181.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 181.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 181.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 181.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1e785e1c-c88e-59e2-97ba-bb793967d5df")
 		)
@@ -16191,7 +17118,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ec6c1c3-9652-5695-ac6e-973315e38676")
@@ -16308,7 +17235,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 181.61 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -16352,6 +17279,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 181.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 181.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 181.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 181.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 181.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "07e736ac-9266-5dbe-a259-ba5805bb5235")
 		)
@@ -16382,7 +17329,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90a8526f-c61f-5ab9-92cc-154741b37f94")
@@ -16499,7 +17446,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 181.61 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -16543,6 +17490,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 181.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 181.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 181.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 181.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 181.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "cef7ca25-c4cb-55d2-8303-b92a62288b13")
 		)
@@ -16573,7 +17540,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f63e5a3e-0d03-597b-9d04-5c7b40d9d7b5")
@@ -16690,7 +17657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 181.61 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -16734,6 +17701,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 181.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 181.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 181.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 181.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 181.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "17704364-b0f8-55fd-b5ed-5c71a71c07fa")
 		)
@@ -16757,7 +17744,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a34a0f89-010b-58d1-b548-e24049200262")
@@ -16863,7 +17850,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "597271ed-9f9c-52d4-a2b9-efcf67a3f00d")
@@ -16980,7 +17967,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 207.01 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17024,6 +18011,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 207.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 207.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 207.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 207.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 207.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d8420a4e-9c16-566d-bf7e-54cbb7e57bab")
 		)
@@ -17054,7 +18061,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26c031f7-e838-5500-8699-14f16e4b5383")
@@ -17171,7 +18178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 207.01 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -17215,6 +18222,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 207.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 207.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 207.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 207.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 207.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "7de06738-372f-53d0-9a35-e6c14ef94443")
 		)
@@ -17245,7 +18272,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98958617-f5ec-55cd-9633-37ce33b3bd5f")
@@ -17362,7 +18389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 207.01 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -17406,6 +18433,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 207.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 207.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 207.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 207.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 207.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "ac304d3e-6da7-5dab-b57a-fe86a18bb9df")
 		)
@@ -17436,7 +18483,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c198cde5-e0ab-531e-aac7-be7d3bf5a26f")
@@ -17553,7 +18600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 207.01 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -17597,6 +18644,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 207.01 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 207.01 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 207.01 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 207.01 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 207.01 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8ee4e8c8-22ee-5ca0-8de3-70abe20458f3")
 		)
@@ -17620,7 +18687,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e550e909-d10e-5f13-9c88-a44a17d10d1e")
@@ -17726,7 +18793,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fbb26b8-5123-55b0-ab7e-035218107e8c")
@@ -17843,7 +18910,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 232.41 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17887,6 +18954,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 232.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 232.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 232.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 232.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 232.41 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "07d364d6-1caf-5d9d-afa0-f45abd4a3d9a")
 		)
@@ -17917,7 +19004,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b131cc9-438f-500a-a0df-774a2874a2a4")
@@ -18034,7 +19121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 232.41 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -18078,6 +19165,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 232.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 232.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 232.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 232.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 232.41 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "b01e5991-df9e-5876-8fbb-81447792427d")
 		)
@@ -18108,7 +19215,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2681f329-bffd-560e-8771-1db1bdef4138")
@@ -18225,7 +19332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -18268,6 +19375,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 232.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 232.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 232.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 232.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 232.41 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "b493032d-aa27-5108-ab46-ba9304ccf08f")
@@ -18323,7 +19450,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccb621fa-eb52-53a2-a5f0-f4bf22f17c3c")
@@ -18440,7 +19567,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 257.81 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18484,6 +19611,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 257.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 257.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 257.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 257.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 257.81 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1e909580-a90e-5816-8310-1a8c43e11780")
 		)
@@ -18514,7 +19661,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2aadbc2f-a161-50c9-8ca2-cde79bb5edce")
@@ -18631,7 +19778,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 257.81 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -18675,6 +19822,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 257.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 257.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 257.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 257.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 257.81 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "5e8a2d78-e38f-5990-a69c-abcee802ec77")
 		)
@@ -18705,7 +19872,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d555a57-50e4-5844-b1ec-4ab5f086a4a9")
@@ -18822,7 +19989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 257.81 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -18866,6 +20033,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 257.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 257.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 257.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 257.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 257.81 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c7ad19db-a3c1-5d1c-a635-27201db1903e")
 		)
@@ -18896,7 +20083,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f71302ec-d0e5-5eef-8cfe-105656ca7e10")
@@ -19013,7 +20200,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 257.81 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19056,6 +20243,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 257.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 257.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 257.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 257.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 257.81 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "f427b267-05c7-5cff-8ae9-30842844ff2e")
@@ -19111,7 +20318,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77d6794d-f16c-53e8-810c-829f66c26480")
@@ -19228,7 +20435,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 283.21 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19272,6 +20479,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 283.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 283.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 283.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 283.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 283.21 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "94734351-b6d2-54ad-b20a-fc2529a56978")
 		)
@@ -19302,7 +20529,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6d64c56-a43a-559b-8c5c-bc31d443e420")
@@ -19419,7 +20646,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 283.21 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -19463,6 +20690,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 283.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 283.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 283.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 283.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 283.21 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d830afa2-a83c-5bcb-acef-904a6755c8ac")
 		)
@@ -19493,7 +20740,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10ea66ba-4845-54a6-b104-b45fc2d8f926")
@@ -19610,7 +20857,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -19654,6 +20901,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 283.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 283.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 283.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 283.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 283.21 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "27c7b681-7f92-5283-a2ce-dab9f4c6c7be")
 		)
@@ -19684,7 +20951,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05262cb1-aad2-504b-8d74-c8965cac3a67")
@@ -19801,7 +21068,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 283.21 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19844,6 +21111,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 283.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 283.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 283.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 283.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 283.21 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "038f088e-609f-56b2-ab02-e616f69e2d6e")
@@ -19899,7 +21186,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7cb9cb3e-bfbd-5117-9885-c6c447dfa361")
@@ -20016,7 +21303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 308.61 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -20060,6 +21347,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 308.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 308.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 308.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 308.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 308.61 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "b7c44298-810c-5e04-9dfd-72dd356bd5d1")
 		)
@@ -20090,7 +21397,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d749cf6f-3e7e-54c0-9dbb-09b6b81f6f8a")
@@ -20207,7 +21514,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 308.61 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -20251,6 +21558,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 308.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 308.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 308.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 308.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 308.61 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "4a8d2c72-e60e-5478-94d8-b4fec59d4187")
 		)
@@ -20281,7 +21608,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bce4729-068a-5166-965e-5d8cea2a8cfd")
@@ -20398,7 +21725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 308.61 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -20442,6 +21769,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 308.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 308.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 308.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 308.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 308.61 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d13d8131-39f3-5991-a74f-f8b19fd2df68")
 		)
@@ -20472,7 +21819,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f49d81e-fe32-5d69-8450-b423bd8d37e8")
@@ -20589,7 +21936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 308.61 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -20632,6 +21979,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 308.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 308.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 308.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 308.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 308.61 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "e012d33f-a956-5fb2-a71f-270deccb7767")
@@ -20687,7 +22054,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef116b85-d57a-5803-90cc-857f0af96c5b")
@@ -20804,7 +22171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 334.01 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -20848,6 +22215,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 334.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 334.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 334.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 334.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 334.01 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "f448328b-b3f9-5d83-ac71-cb324c557ddf")
 		)
@@ -20878,7 +22265,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a880d7b9-9c90-5c15-9c23-08cf14c4c6ba")
@@ -20959,7 +22346,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50d42132-c475-59bf-807c-271986d55276")
@@ -21040,7 +22427,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa9d8240-c6b3-5cfb-a5fe-7727bebc62d3")
@@ -21157,7 +22544,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 334.01 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -21201,6 +22588,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 334.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 334.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 334.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 334.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 334.01 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1c8f8f9b-9018-552a-84a9-d985e479146a")
 		)
@@ -21224,7 +22631,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "707efabe-95bd-5941-94a9-de8704c8b041")
@@ -21299,7 +22706,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b973830d-f666-564d-acbc-395f1d7191cc")
@@ -21381,7 +22788,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b3c8d7f-462c-5745-b5b1-d59a5469a8dc")
@@ -21462,7 +22869,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bf0153b-aae2-51d2-b23c-906c14f1b668")
@@ -21543,7 +22950,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e6f850c-8df5-5625-a8be-78056abaa2df")
@@ -21660,7 +23067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 334.01 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -21704,6 +23111,26 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 334.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 334.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 334.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 334.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 334.01 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "458c575b-f7f7-5308-980c-a1b0176e5896")
 		)
@@ -21727,7 +23154,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b22975b-60b7-5fff-8507-56f47bd1d63e")
@@ -21833,7 +23260,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bfb04b7-916e-53e4-8040-502ff3dc9c45")
@@ -21950,7 +23377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf"
 			(at 375.92 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -21993,6 +23420,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "JSCJ"
+			(at 375.92 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "1N4148WS"
+			(at 375.92 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C2128"
+			(at 375.92 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "SOD-323"
+			(at 375.92 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "Diode Independent 100V 150mA Surface Mount SOD-323"
+			(at 375.92 119.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
 			(uuid "46c852cc-e3f9-5472-bdab-b872c7015837")
@@ -23782,22 +25229,22 @@
 		(uuid "18843a32-1d83-5a96-b84a-88af2ae579b1")
 	)
 	(wire
-		(pts (xy 186.69 212.09) (xy 186.69 217.17))
+		(pts (xy 186.69 214.63) (xy 186.69 217.17))
 		(stroke (width 0) (type default))
 		(uuid "e7e45787-9b7f-58a6-bbc8-4fa8319a1ef9")
 	)
 	(wire
-		(pts (xy 186.69 222.25) (xy 186.69 227.33))
+		(pts (xy 186.69 222.25) (xy 186.69 224.79))
 		(stroke (width 0) (type default))
 		(uuid "473195b2-0288-5f0d-9c60-ad0c2a62e0a2")
 	)
 	(wire
-		(pts (xy 212.09 212.09) (xy 212.09 217.17))
+		(pts (xy 212.09 214.63) (xy 212.09 217.17))
 		(stroke (width 0) (type default))
 		(uuid "2b535844-812d-5870-862f-263762721e04")
 	)
 	(wire
-		(pts (xy 212.09 222.25) (xy 212.09 227.33))
+		(pts (xy 212.09 222.25) (xy 212.09 224.79))
 		(stroke (width 0) (type default))
 		(uuid "a5da9312-4183-50fa-a49c-5c5af06fb9ed")
 	)
@@ -24096,7 +25543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 137.16 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -24117,6 +25564,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 137.16 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 137.16 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C1525"
+			(at 137.16 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 137.16 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "100nF ±10% 16V Ceramic Capacitor X7R 0402"
+			(at 137.16 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "533abd56-5dde-5480-85e6-f2058b06c09b")
@@ -24178,7 +25645,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 161.29 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -24199,6 +25666,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 161.29 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 161.29 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C1525"
+			(at 161.29 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 161.29 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "100nF ±10% 16V Ceramic Capacitor X7R 0402"
+			(at 161.29 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "6ee318aa-a831-5ed4-8602-e6471217a421")
@@ -24707,7 +26194,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 189.23 242.57 0)
+			(at 193.73 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24863,7 +26350,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 161.29 242.57 0)
+			(at 165.79 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25019,7 +26506,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 133.35 242.57 0)
+			(at 137.85 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25164,23 +26651,23 @@
 		(fields_autoplaced yes)
 		(uuid "da4d61c7-9f8d-53dc-a069-991222e1eeff")
 		(property "Reference" "C4"
-			(at 172.72 270.5099 0)
+			(at 172.085 270.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 172.72 273.0499 0)
+			(at 172.085 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 				(justify left)
 			)
@@ -25196,7 +26683,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 168.91 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25217,6 +26704,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 168.91 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 168.91 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C1525"
+			(at 168.91 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 168.91 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "100nF ±10% 16V Ceramic Capacitor X7R 0402"
+			(at 168.91 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "2b8ce8d0-d617-5297-800a-f60f415a97d3")
@@ -25246,25 +26753,25 @@
 		(fields_autoplaced yes)
 		(uuid "05ef2729-8f12-5827-93f8-e3b810fd8be9")
 		(property "Reference" "C5"
-			(at 205.74 270.5099 0)
+			(at 198.12 270.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF"
-			(at 205.74 273.0499 0)
+			(at 198.12 273.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
@@ -25278,7 +26785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 201.93 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25299,6 +26806,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 201.93 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B104KO5NNNC"
+			(at 201.93 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C1525"
+			(at 201.93 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 201.93 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "100nF ±10% 16V Ceramic Capacitor X7R 0402"
+			(at 201.93 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "027d74c9-11b7-55d8-a964-a072a2502819")
@@ -25359,7 +26886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 189.23 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -25380,6 +26907,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 189.23 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05B103KB5NNNC"
+			(at 189.23 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C15195"
+			(at 189.23 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 189.23 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "10nF ±10% 50V Ceramic Capacitor X7R 0402"
+			(at 189.23 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "9c25e799-a8e3-4911-aeed-e176030973ce")
@@ -25440,7 +26987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 200.66 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -25461,6 +27008,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 200.66 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+			(at 200.66 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C52923"
+			(at 200.66 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 200.66 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "1uF ±10% 25V Ceramic Capacitor X5R 0402"
+			(at 200.66 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "3510a8b1-3870-4b48-96b9-c3a540a0a828")
@@ -25521,7 +27088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 180.34 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25542,6 +27109,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 180.34 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
+			(at 180.34 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C23733"
+			(at 180.34 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 180.34 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "4.7uF ±20% 10V Ceramic Capacitor X5R 0402"
+			(at 180.34 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "45277bbb-fd77-463a-8d74-cf38afe43bb3")
@@ -25602,7 +27189,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
 			(at 149.86 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25623,6 +27210,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 149.86 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
+			(at 149.86 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C23733"
+			(at 149.86 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 149.86 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "4.7uF ±20% 10V Ceramic Capacitor X5R 0402"
+			(at 149.86 271.78 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "476f6f1f-49ae-409e-a08e-a6f0ba5da703")
@@ -25684,7 +27291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf"
 			(at 133.35 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -25705,6 +27312,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 133.35 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
+			(at 133.35 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC Part Number" "C15525"
+			(at 133.35 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Package" "0402"
+			(at 133.35 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Rating" "10uF ±20% 6.3V Ceramic Capacitor X5R 0402"
+			(at 133.35 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "2"
 			(uuid "628b6f9d-b976-52ba-b6b9-34a1495bb886")
