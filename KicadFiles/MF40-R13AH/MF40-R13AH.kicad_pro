@@ -76,40 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "extra_footprint|244410000|33530000|c0d3762b-ba98-4a2c-b2a9-1e3f614034db|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "hole_clearance|189306250|73895000|49d68c15-8e7d-454f-b32e-edb453196d9f|13bc90f2-48cd-40e9-89b9-e6127bf238c2",
-          ""
-        ],
-        [
-          "hole_clearance|251218750|63100000|a03de8b5-e4c9-4bc1-8214-472525077851|64e23421-20ea-4d8f-9f56-0c476083dc25",
-          ""
-        ],
-        [
-          "hole_clearance|253600000|56115000|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d|ae69f6de-8f98-4c69-abe0-e3f73fa496ad",
-          ""
-        ],
-        [
-          "solder_mask_bridge|229073125|61830000|aa76d0fc-36ed-4bc4-b45c-734c07cf4695|9ebebe15-89d0-4f00-9f39-31792ee39729",
-          ""
-        ],
-        [
-          "solder_mask_bridge|250504375|61830000|64e23421-20ea-4d8f-9f56-0c476083dc25|a03de8b5-e4c9-4bc1-8214-472525077851",
-          ""
-        ],
-        [
-          "solder_mask_bridge|253679375|57067500|ae69f6de-8f98-4c69-abe0-e3f73fa496ad|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d",
-          ""
-        ],
-        [
-          "solder_mask_bridge|256060625|18967500|5b3d2133-d59e-4b9c-9fe2-d85bcb3ccd58|d3b8144c-73bc-4eff-8395-21dca2139749",
-          ""
-        ]
-      ],
+      "drc_exclusions": [["courtyards_overlap|230978125|56105000|369fd05e-d35a-4626-8011-ff28793c8f4a|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 02afdbd220c7 MX37 / MX38 · MX 스위치 쌍"],["courtyards_overlap|235740625|56105000|369fd05e-d35a-4626-8011-ff28793c8f4a|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 411bfa3f7689 MX37 / MX39 · MX 스위치 쌍"],["courtyards_overlap|236931250|56105000|434d7c5e-1547-45cc-8881-34b01b2884c9|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 4700df8f6452 MX38 / MX39 · MX 스위치 쌍"],["courtyards_overlap|239312500|18005000|090d8969-7d13-409d-9875-0af5ef415518|96f68b9b-a74e-4e26-bb02-a1e4f12ec570","registered 3a049083dc64 MX12 / MX13 · MX 스위치 쌍"],["courtyards_overlap|246456250|56105000|26454eae-c204-4db2-8738-06885fac4d2a|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 85c42c128cbb MX40 / MX39 · MX 스위치 쌍"],["courtyards_overlap|247646875|56105000|181f50b6-1036-4bec-99f3-15b6bfae9453|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 8e13412f22d6 MX41 / MX39 · MX 스위치 쌍"],["courtyards_overlap|248837500|18005000|96f68b9b-a74e-4e26-bb02-a1e4f12ec570|e27cce78-f05d-42cd-9fb9-f011627738b4","registered 531d1b5c46e9 MX13 / MX14 · MX 스위치 쌍"],["courtyards_overlap|252409375|56105000|181f50b6-1036-4bec-99f3-15b6bfae9453|26454eae-c204-4db2-8738-06885fac4d2a","registered b932a18417c2 MX41 / MX40 · MX 스위치 쌍"],["hole_clearance|229787500|63100000|9ebebe15-89d0-4f00-9f39-31792ee39729|aa76d0fc-36ed-4bc4-b45c-734c07cf4695","registered dce50bd824e7 MX38 / MX37 · MX 스위치 쌍"],["hole_clearance|251218750|63100000|a03de8b5-e4c9-4bc1-8214-472525077851|64e23421-20ea-4d8f-9f56-0c476083dc25","registered 814cb58e5630 MX41 / MX40 · MX 스위치 쌍"],["hole_clearance|253600000|56115000|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d|ae69f6de-8f98-4c69-abe0-e3f73fa496ad","registered 7cb83faa9da4 MX40 / S39 · 선택 MX와 스테빌라이저"],["hole_clearance|255981250|18015000|d3b8144c-73bc-4eff-8395-21dca2139749|5b3d2133-d59e-4b9c-9fe2-d85bcb3ccd58","registered 2f75086d07a8 MX14 / S13 · 선택 MX와 스테빌라이저"],["hole_to_hole|229787500|63100000|9ebebe15-89d0-4f00-9f39-31792ee39729|aa76d0fc-36ed-4bc4-b45c-734c07cf4695","registered 2b7b9f4c5342 MX38 / MX37 · MX 스위치 쌍"],["hole_to_hole|229787500|63100000|aa76d0fc-36ed-4bc4-b45c-734c07cf4695|eef60fb5-3240-417b-b36c-0ca3b5f7e86c","registered 7d02013a8525 MX37 / MX38 · MX 스위치 쌍"],["hole_to_hole|229787500|63100000|aa76d0fc-36ed-4bc4-b45c-734c07cf4695|f3d7d701-7cc2-4a16-8c32-60d3da6e83d0","registered 5332b3b06a7f MX37 / MX38 · MX 스위치 쌍"],["hole_to_hole|234867500|63100000|5ad1bc28-f23d-47a5-88c7-8ac5d3546bb7|69c4d51c-d137-40d6-a24c-e03ad156754d","registered 99abf6f46dbd MX39 / MX37 · MX 스위치 쌍"],["hole_to_hole|234867500|63100000|69c4d51c-d137-40d6-a24c-e03ad156754d|eef60fb5-3240-417b-b36c-0ca3b5f7e86c","registered 0d3b8906e6b9 MX37 / MX38 · MX 스위치 쌍"],["hole_to_hole|237248750|63100000|29737125-14ae-4ca5-a471-6862b9580663|5ad1bc28-f23d-47a5-88c7-8ac5d3546bb7","registered 31217aedf052 MX38 / MX39 · MX 스위치 쌍"],["hole_to_hole|239630000|25000000|3d18ad8b-22e0-4059-8ae7-b9e36776f4be|a376c234-d2fd-42b6-a384-9d25e4fb6e6a","registered 9d708457669a MX12 / MX13 · MX 스위치 쌍"],["hole_to_hole|246138750|63100000|59cba1fa-a48f-4403-bed7-a4072e7cd972|5c0c8d82-e6db-49db-92b0-efcdf46888d7","registered 7c601612e71a MX39 / MX40 · MX 스위치 쌍"],["hole_to_hole|248520000|63100000|12e1a94d-5005-4e06-a203-2779f69b09f5|59cba1fa-a48f-4403-bed7-a4072e7cd972","registered ba7569dcd664 MX41 / MX39 · MX 스위치 쌍"],["hole_to_hole|248520000|63100000|12e1a94d-5005-4e06-a203-2779f69b09f5|64e23421-20ea-4d8f-9f56-0c476083dc25","registered 4a0f5d07fed3 MX41 / MX40 · MX 스위치 쌍"],["hole_to_hole|249155000|25000000|8433b96f-78b3-4ac5-aef1-f4f3f6ff3a64|fd17896d-b3bc-46b7-8a90-463baca5b818","registered 0b3be8309293 MX14 / MX13 · MX 스위치 쌍"],["hole_to_hole|249790000|60560000|64e23421-20ea-4d8f-9f56-0c476083dc25|a03de8b5-e4c9-4bc1-8214-472525077851","registered cfa36a608f8d MX40 / MX41 · MX 스위치 쌍"],["hole_to_hole|253600000|63100000|19a67687-ea85-487c-8d7d-655e5ea95a07|85e25174-0c6b-4713-abb7-61cf23fd8beb","registered 91893ffb67a6 MX40 / MX41 · MX 스위치 쌍"],["hole_to_hole|253600000|63100000|64e23421-20ea-4d8f-9f56-0c476083dc25|85e25174-0c6b-4713-abb7-61cf23fd8beb","registered 90a419240c9c MX40 / MX41 · MX 스위치 쌍"],["hole_to_hole|253758750|58020000|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d|ae69f6de-8f98-4c69-abe0-e3f73fa496ad","registered cb11ff36dae3 MX40 / S39 · 선택 MX와 스테빌라이저"],["hole_to_hole|255981250|18015000|5b3d2133-d59e-4b9c-9fe2-d85bcb3ccd58|d3b8144c-73bc-4eff-8395-21dca2139749","registered 59dfd946529b S13 / MX14 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|144062500|73895000|a391b8ab-e54c-42b6-89bc-ee980f9d4186|7cf465e1-0574-423b-85b0-af15ad2c4e8f","registered bb05a7de7df6 S46 / MX46 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|144062500|89135000|dfc02f47-0ea5-4701-882e-c733b7a87fb6|7cf465e1-0574-423b-85b0-af15ad2c4e8f","registered f6fcfb268b52 S46 / MX46 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|189306250|73895000|13bc90f2-48cd-40e9-89b9-e6127bf238c2|67f3ba2b-7bcc-418f-b978-ef492204684f","registered 3dd4e490e7cc S46 / MX48 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|189306250|89135000|17fc56a3-e134-4259-bc29-7ae8b84109da|67f3ba2b-7bcc-418f-b978-ef492204684f","registered 99c2cddb5cf2 S46 / MX48 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|224707500|63100000|567f8dbe-1791-4e5f-a2b1-de46f5274317|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 77959f4e3727 MX37 / MX38 · MX 스위치 쌍"],["npth_inside_courtyard|227088750|63100000|f3d7d701-7cc2-4a16-8c32-60d3da6e83d0|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 9857e890216e MX38 / MX37 · MX 스위치 쌍"],["npth_inside_courtyard|229787500|56115000|db933a1f-df1b-4b75-a6ba-7c53109b0852|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 923186892c9b S39 / MX37 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|229787500|56115000|db933a1f-df1b-4b75-a6ba-7c53109b0852|434d7c5e-1547-45cc-8881-34b01b2884c9","registered c2957e22cadc S39 / MX38 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|229787500|63100000|aa76d0fc-36ed-4bc4-b45c-734c07cf4695|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 7ea2760f9f65 MX37 / MX38 · MX 스위치 쌍"],["npth_inside_courtyard|229787500|71355000|7bda0742-291f-47d6-b240-b6f631365f08|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 5ab49efc729e S39 / MX37 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|229787500|71355000|7bda0742-291f-47d6-b240-b6f631365f08|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 66fc65d9a4af S39 / MX38 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|232168750|18015000|14d42537-0a3e-4955-80c9-8175102415ba|090d8969-7d13-409d-9875-0af5ef415518","registered 7dc3b21a4680 S13 / MX12 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|232168750|33255000|78140dba-7135-4b20-baa8-80e2e6049f24|090d8969-7d13-409d-9875-0af5ef415518","registered e386f4d6c6f6 S13 / MX12 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|232168750|63100000|eef60fb5-3240-417b-b36c-0ca3b5f7e86c|369fd05e-d35a-4626-8011-ff28793c8f4a","registered f795b3e25c29 MX38 / MX37 · MX 스위치 쌍"],["npth_inside_courtyard|234867500|63100000|69c4d51c-d137-40d6-a24c-e03ad156754d|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 2c6915ffc1ec MX37 / MX38 · MX 스위치 쌍"],["npth_inside_courtyard|234867500|63100000|69c4d51c-d137-40d6-a24c-e03ad156754d|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 9495ac9e3d68 MX37 / MX39 · MX 스위치 쌍"],["npth_inside_courtyard|236613750|63100000|5ad1bc28-f23d-47a5-88c7-8ac5d3546bb7|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 1b6225a18f8d MX39 / MX37 · MX 스위치 쌍"],["npth_inside_courtyard|236613750|63100000|5ad1bc28-f23d-47a5-88c7-8ac5d3546bb7|434d7c5e-1547-45cc-8881-34b01b2884c9","registered d6ffe501d83c MX39 / MX38 · MX 스위치 쌍"],["npth_inside_courtyard|237248750|63100000|29737125-14ae-4ca5-a471-6862b9580663|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 5fba3bc9bdd0 MX38 / MX37 · MX 스위치 쌍"],["npth_inside_courtyard|237248750|63100000|29737125-14ae-4ca5-a471-6862b9580663|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 5b4fa9b85535 MX38 / MX39 · MX 스위치 쌍"],["npth_inside_courtyard|238995000|25000000|a376c234-d2fd-42b6-a384-9d25e4fb6e6a|090d8969-7d13-409d-9875-0af5ef415518","registered ed656ed55c38 MX13 / MX12 · MX 스위치 쌍"],["npth_inside_courtyard|239630000|25000000|3d18ad8b-22e0-4059-8ae7-b9e36776f4be|96f68b9b-a74e-4e26-bb02-a1e4f12ec570","registered 882629b6e887 MX12 / MX13 · MX 스위치 쌍"],["npth_inside_courtyard|246138750|63100000|5c0c8d82-e6db-49db-92b0-efcdf46888d7|181f50b6-1036-4bec-99f3-15b6bfae9453","registered b90a2efd2be9 MX40 / MX41 · MX 스위치 쌍"],["npth_inside_courtyard|246138750|63100000|5c0c8d82-e6db-49db-92b0-efcdf46888d7|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered e62b9027024e MX40 / MX39 · MX 스위치 쌍"],["npth_inside_courtyard|246773750|63100000|59cba1fa-a48f-4403-bed7-a4072e7cd972|181f50b6-1036-4bec-99f3-15b6bfae9453","registered 9ec9afe9d67a MX39 / MX41 · MX 스위치 쌍"],["npth_inside_courtyard|246773750|63100000|59cba1fa-a48f-4403-bed7-a4072e7cd972|26454eae-c204-4db2-8738-06885fac4d2a","registered 55da5b32c81d MX39 / MX40 · MX 스위치 쌍"],["npth_inside_courtyard|248520000|25000000|8433b96f-78b3-4ac5-aef1-f4f3f6ff3a64|96f68b9b-a74e-4e26-bb02-a1e4f12ec570","registered 0c5644456252 MX14 / MX13 · MX 스위치 쌍"],["npth_inside_courtyard|248520000|63100000|12e1a94d-5005-4e06-a203-2779f69b09f5|26454eae-c204-4db2-8738-06885fac4d2a","registered 9459f3d44297 MX41 / MX40 · MX 스위치 쌍"],["npth_inside_courtyard|248520000|63100000|12e1a94d-5005-4e06-a203-2779f69b09f5|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 903baff165e0 MX41 / MX39 · MX 스위치 쌍"],["npth_inside_courtyard|249155000|25000000|fd17896d-b3bc-46b7-8a90-463baca5b818|e27cce78-f05d-42cd-9fb9-f011627738b4","registered d8dc7e681aa3 MX13 / MX14 · MX 스위치 쌍"],["npth_inside_courtyard|251218750|63100000|64e23421-20ea-4d8f-9f56-0c476083dc25|181f50b6-1036-4bec-99f3-15b6bfae9453","registered 1f6f3fd53ade MX40 / MX41 · MX 스위치 쌍"],["npth_inside_courtyard|253600000|56115000|ae69f6de-8f98-4c69-abe0-e3f73fa496ad|181f50b6-1036-4bec-99f3-15b6bfae9453","registered 088735ffb184 S39 / MX41 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|253600000|56115000|ae69f6de-8f98-4c69-abe0-e3f73fa496ad|26454eae-c204-4db2-8738-06885fac4d2a","registered 081adf281280 S39 / MX40 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|253600000|63100000|85e25174-0c6b-4713-abb7-61cf23fd8beb|26454eae-c204-4db2-8738-06885fac4d2a","registered 7d1bbc36bb59 MX41 / MX40 · MX 스위치 쌍"],["npth_inside_courtyard|253600000|71355000|6348660e-1dad-40c9-89e4-dd2b24cf8522|181f50b6-1036-4bec-99f3-15b6bfae9453","registered c9b21a486930 S39 / MX41 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|253600000|71355000|6348660e-1dad-40c9-89e4-dd2b24cf8522|26454eae-c204-4db2-8738-06885fac4d2a","registered ad0bdfcb0f36 S39 / MX40 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|255981250|18015000|5b3d2133-d59e-4b9c-9fe2-d85bcb3ccd58|e27cce78-f05d-42cd-9fb9-f011627738b4","registered 1424e30322ee S13 / MX14 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|255981250|33255000|27132627-4a3b-4b45-9add-f06203093a14|e27cce78-f05d-42cd-9fb9-f011627738b4","registered 27c98c9ee481 S13 / MX14 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|256298750|63100000|19a67687-ea85-487c-8d7d-655e5ea95a07|181f50b6-1036-4bec-99f3-15b6bfae9453","registered cd247a6c1d41 MX40 / MX41 · MX 스위치 쌍"],["npth_inside_courtyard|258680000|63100000|10ec7725-602a-49bc-8a6a-12e8aca38819|26454eae-c204-4db2-8738-06885fac4d2a","registered d38499e401b9 MX41 / MX40 · MX 스위치 쌍"],["npth_inside_courtyard|89293750|73895000|7e018fa3-a22c-41e6-932a-35b722a7346a|4756f9ea-896c-497a-ab13-29f651307787","registered c8ac056a9ff7 S46 / MX44 · 선택 MX와 스테빌라이저"],["npth_inside_courtyard|89293750|89135000|608dad22-2aaa-470a-9128-7bff719eca96|4756f9ea-896c-497a-ab13-29f651307787","registered 85cf7b366f3c S46 / MX44 · 선택 MX와 스테빌라이저"],["pth_inside_courtyard|225977500|60560000|9af8d0d3-3c6c-422e-ad5a-2ebcaeeba44f|434d7c5e-1547-45cc-8881-34b01b2884c9","registered 8220f1cec29e MX37 / MX38 · MX 스위치 쌍"],["pth_inside_courtyard|228358750|60560000|9ebebe15-89d0-4f00-9f39-31792ee39729|369fd05e-d35a-4626-8011-ff28793c8f4a","registered be3e9de6c2c8 MX38 / MX37 · MX 스위치 쌍"],["pth_inside_courtyard|232327500|58020000|fa5fbc35-c664-4110-b80c-d4b6a5ea2ff6|434d7c5e-1547-45cc-8881-34b01b2884c9","registered f37aca2cc603 MX37 / MX38 · MX 스위치 쌍"],["pth_inside_courtyard|234708750|58020000|02a7d940-2a3e-49d2-a09e-5c7f6d2ee8c1|369fd05e-d35a-4626-8011-ff28793c8f4a","registered 2af79dc15690 MX38 / MX37 · MX 스위치 쌍"],["pth_inside_courtyard|234708750|58020000|02a7d940-2a3e-49d2-a09e-5c7f6d2ee8c1|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered d812b02ab808 MX38 / MX39 · MX 스위치 쌍"],["pth_inside_courtyard|237090000|19920000|2cc6f0b2-a89d-4542-b031-5b4bb81d071c|96f68b9b-a74e-4e26-bb02-a1e4f12ec570","registered 7b3f5781dacb MX12 / MX13 · MX 스위치 쌍"],["pth_inside_courtyard|23730000|30080000|39c6972d-b5f6-481d-9b85-6ef9ddd7fe7e|8df580e2-fc1f-44d3-ad05-9002b4b7800f","registered 66b0a144c3a0 LED1 / MX1 · MX 내부 DIP LED"],["pth_inside_courtyard|237883750|60560000|ad0bb85f-28f8-4534-b7ce-14fcd708fdf3|434d7c5e-1547-45cc-8881-34b01b2884c9","registered fe0fa41ef1db MX39 / MX38 · MX 스위치 쌍"],["pth_inside_courtyard|240265000|22460000|95f82e6d-60cf-4d90-8166-4615dc6cf353|090d8969-7d13-409d-9875-0af5ef415518","registered 1a157472d5d2 MX13 / MX12 · MX 스위치 쌍"],["pth_inside_courtyard|244233750|58020000|ee86dc7c-2ecc-4828-bed6-e4eef7571414|26454eae-c204-4db2-8738-06885fac4d2a","registered a077c9f9f2bc MX39 / MX40 · MX 스위치 쌍"],["pth_inside_courtyard|246615000|19920000|2fda9d2a-7d0d-45d2-9843-e77e7b73984c|e27cce78-f05d-42cd-9fb9-f011627738b4","registered 7b168d438c6b MX13 / MX14 · MX 스위치 쌍"],["pth_inside_courtyard|247408750|60560000|ada6c9a8-bdfa-4fa0-9a76-9a14df16c8be|181f50b6-1036-4bec-99f3-15b6bfae9453","registered ebef1a2a8ff0 MX40 / MX41 · MX 스위치 쌍"],["pth_inside_courtyard|247408750|60560000|ada6c9a8-bdfa-4fa0-9a76-9a14df16c8be|4c88d5a1-be1c-40d0-a613-1db39a5fe647","registered 518a2a326531 MX40 / MX39 · MX 스위치 쌍"],["pth_inside_courtyard|249790000|22460000|087c1dc3-8583-4974-adb6-28d9b310f843|96f68b9b-a74e-4e26-bb02-a1e4f12ec570","registered 4220f4107b80 MX14 / MX13 · MX 스위치 쌍"],["pth_inside_courtyard|249790000|60560000|a03de8b5-e4c9-4bc1-8214-472525077851|26454eae-c204-4db2-8738-06885fac4d2a","registered bb888db369f9 MX41 / MX40 · MX 스위치 쌍"],["pth_inside_courtyard|253758750|58020000|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d|181f50b6-1036-4bec-99f3-15b6bfae9453","registered e828b739225c MX40 / MX41 · MX 스위치 쌍"],["pth_inside_courtyard|253758750|58020000|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d|ed07f993-a00d-4182-be58-6d773bf6f994","registered 1816efcc7e9d MX40 / S39 · 선택 MX와 스테빌라이저"],["pth_inside_courtyard|256140000|19920000|d3b8144c-73bc-4eff-8395-21dca2139749|c22147d5-2331-4639-b284-c6d3ebbd6d8c","registered b835aef9c5b2 MX14 / S13 · 선택 MX와 스테빌라이저"],["pth_inside_courtyard|256140000|58020000|f10f23bb-ba37-4a0c-a364-b8ee964803b8|26454eae-c204-4db2-8738-06885fac4d2a","registered e99f79cc6875 MX41 / MX40 · MX 스위치 쌍"],["pth_inside_courtyard|26270000|30080000|1c8a8e24-9579-492a-9019-eb8d50bced98|8df580e2-fc1f-44d3-ad05-9002b4b7800f","registered 4f1baa905f61 LED1 / MX1 · MX 내부 DIP LED"],["pth_inside_courtyard|42780000|30080000|af3a7456-8bf4-47b7-a33e-2dc7d14c45d1|ce8af2d3-2917-4c19-9e2b-d6b47cf8d180","registered 31f3b9a4acc6 LED2 / MX2 · MX 내부 DIP LED"],["pth_inside_courtyard|45320000|30080000|1f171e7d-c3cf-4664-8d1d-b36f58c61620|ce8af2d3-2917-4c19-9e2b-d6b47cf8d180","registered 0f3bc7c4ca64 LED2 / MX2 · MX 내부 DIP LED"],["pth_inside_courtyard|61830000|30080000|5b31fb80-a033-41ef-8501-07ef06460338|d84dd62c-4214-46bb-945e-ae072518ca09","registered 5c8a75025fac LED3 / MX3 · MX 내부 DIP LED"],["pth_inside_courtyard|64370000|30080000|04c8d26e-1aed-4878-8f6d-2fe1312c2a9f|d84dd62c-4214-46bb-945e-ae072518ca09","registered 5772a7ca2c11 LED3 / MX3 · MX 내부 DIP LED"],["pth_inside_courtyard|80880000|30080000|95ed00be-c0d9-4b7a-a0c3-44c81aed8648|3e4220c5-9f16-4398-a724-64ac37d31fbf","registered 3f353773c226 LED4 / MX4 · MX 내부 DIP LED"],["pth_inside_courtyard|83420000|30080000|e7eaa3b6-7766-4356-b804-9ce15c371786|3e4220c5-9f16-4398-a724-64ac37d31fbf","registered d401303a612f LED4 / MX4 · MX 내부 DIP LED"],["solder_mask_bridge|229073125|61830000|aa76d0fc-36ed-4bc4-b45c-734c07cf4695|9ebebe15-89d0-4f00-9f39-31792ee39729","registered 5844c4664c9a MX37 / MX38 · MX 스위치 쌍"],["solder_mask_bridge|250504375|61830000|64e23421-20ea-4d8f-9f56-0c476083dc25|a03de8b5-e4c9-4bc1-8214-472525077851","registered 79afa1c8de03 MX40 / MX41 · MX 스위치 쌍"],["solder_mask_bridge|253679375|57067500|ae69f6de-8f98-4c69-abe0-e3f73fa496ad|4dddf9dd-b2c6-449d-8ba3-d91b16faf04d","registered 94db15122172 S39 / MX40 · 선택 MX와 스테빌라이저"],["solder_mask_bridge|256060625|18967500|5b3d2133-d59e-4b9c-9fe2-d85bcb3ccd58|d3b8144c-73bc-4eff-8395-21dca2139749","registered e2dacda5d0d4 S13 / MX14 · 선택 MX와 스테빌라이저"]],
       "meta": {
         "version": 2
       },
@@ -119,7 +86,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "ignore",
+        "courtyards_overlap": "error",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -132,7 +99,7 @@
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
-        "hole_to_hole": "ignore",
+        "hole_to_hole": "warning",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -148,10 +115,10 @@
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
-        "nonmirrored_text_on_back_layer": "ignore",
-        "npth_inside_courtyard": "ignore",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
         "padstack": "warning",
-        "pth_inside_courtyard": "ignore",
+        "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
         "silk_over_copper": "ignore",
@@ -496,11 +463,14 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -523,6 +493,7 @@
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
       "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "undefined_netclass": "error",
@@ -584,6 +555,10 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -663,6 +638,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -686,6 +662,7 @@
     "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "reuse_designators": true,
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -701,7 +678,9 @@
         "name": "R13-AH",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
-    ]
+    ],
+    "used_designators": "",
+    "variants": []
   },
   "sheets": [
     [
