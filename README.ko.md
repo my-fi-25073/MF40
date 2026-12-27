@@ -1,20 +1,18 @@
 # MF40
 
-[English](README.md)
+[English](README.md) · **한국어**
 
-| 기판 | 배열 | 스페이스바 옵션 | 파일 |
-| --- | --- | --- | --- |
-| [MF40-R12AW](KicadFiles/MF40-R12AW/MF40-R12AW.kicad_pro) | 12u · 12열 · WK | 4.5u, 5u, 7u 또는 2u + 1u + 2u | [QMK](FirmwareFiles/mf40_r12aw/readme.md) · [VIA](FirmwareFiles/mf40_r12aw/via.json) |
-| [MF40-R13AH](KicadFiles/MF40-R13AH/MF40-R13AH.kicad_pro) | 13u · 13열 · HHKB (1.125u) | 6.25u 또는 분할 | [QMK](FirmwareFiles/mf40_r13ah/readme.md) · [VIA](FirmwareFiles/mf40_r13ah/via.json) |
-| [MF40-R13AW](KicadFiles/MF40-R13AW/MF40-R13AW.kicad_pro) | 13u · 13열 · WK | 6u, 2분할 또는 4분할 | [QMK](FirmwareFiles/mf40_r13aw/readme.md) · [VIA](FirmwareFiles/mf40_r13aw/via.json) |
-| [MF40-R13BW](KicadFiles/MF40-R13BW/MF40-R13BW.kicad_pro) | 13u · 12열 · WK | 6u, 2분할 또는 4분할 | [QMK](FirmwareFiles/mf40_r13bw/readme.md) · [VIA](FirmwareFiles/mf40_r13bw/via.json) |
+MF 시리즈는 무보강 빌드에서도 스위치가 단단히 고정되고, 같은 배열을 쓰는 대부분의 키보드에 맞도록 설계한 기판입니다.
 
-- **MF40-R13AH · MF40-R13AW** — 2u 또는 분할 백스페이스
-- **MF40-R13BW** — ANSI, ISO, 분할, BAE 엔터 지원. 좌우 시프트 개별 분할 가능
+| 모델 | 배열 | 기판 |
+| :--- | :--- | :---: |
+| [**MF40-C12AW**](KicadFiles/MF40-C12AW/README.md) | 12U | [<img src="images/MF40-C12AW.png" alt="MF40-C12AW 기판 앞면" width="300">](KicadFiles/MF40-C12AW/README.md) |
+| [**MF40-R12AW**](KicadFiles/MF40-R12AW/README.md) | 12U | [<img src="images/MF40-R12AW.png" alt="MF40-R12AW 기판 앞면" width="300">](KicadFiles/MF40-R12AW/README.md) |
+| [**MF40-R12.75AW**](KicadFiles/MF40-R12.75AW/README.md) | 12.75U | [<img src="images/MF40-R12.75AW.png" alt="MF40-R12.75AW 기판 앞면" width="300">](KicadFiles/MF40-R12.75AW/README.md) |
+| [**MF40-R13AW**](KicadFiles/MF40-R13AW/README.md) | 13U·13Col | [<img src="images/MF40-R13AW.png" alt="MF40-R13AW 기판 앞면" width="300">](KicadFiles/MF40-R13AW/README.md) |
+| [**MF40-R13BW**](KicadFiles/MF40-R13BW/README.md) | 13U·12Col | [<img src="images/MF40-R13BW.png" alt="MF40-R13BW 기판 앞면" width="300">](KicadFiles/MF40-R13BW/README.md) |
+| [**MF40-R13AH**](KicadFiles/MF40-R13AH/README.md) | 13U·13Col | [<img src="images/MF40-R13AH.png" alt="MF40-R13AH 기판 앞면" width="300">](KicadFiles/MF40-R13AH/README.md) |
+| [**MF40-R13BH**](KicadFiles/MF40-R13BH/README.md) | 13U·12Col | [<img src="images/MF40-R13BH.png" alt="MF40-R13BH 기판 앞면" width="300">](KicadFiles/MF40-R13BH/README.md) |
+| [**MF40-R13.5AW**](KicadFiles/MF40-R13.5AW/README.md) | 13.5U | [<img src="images/MF40-R13.5AW.png" alt="MF40-R13.5AW 기판 앞면" width="300">](KicadFiles/MF40-R13.5AW/README.md) |
 
-## 라이선스
-
-- MYFI가 직접 설계한 하드웨어 — [MIT](LICENSE)
-- QMK 펌웨어 — [GNU GPL 및 파일별 고지](FirmwareFiles/LICENSE.md)
-
-제3자 자료에는 각 저작자의 라이선스가 적용됩니다.
+[하드웨어 · MIT](LICENSE)　 [QMK 펌웨어 · GNU GPL 및 파일별 고지](FirmwareFiles/LICENSE.md)
