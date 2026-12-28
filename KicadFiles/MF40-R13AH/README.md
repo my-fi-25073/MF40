@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF40-R13AH PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@20df1e780aab4763100d6b6973c4717a8a23b48e/images/MF40-R13AH-render.png)
+![MF40-R13AH PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@8f1311f036bc8b0511ef2d1bb7625c3f573cde13/images/MF40-R13AH-render.png)
