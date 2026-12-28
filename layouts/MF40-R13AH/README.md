@@ -1,8 +1,8 @@
 [← MF40-R13AH](../../KicadFiles/MF40-R13AH/README.md)
 
-# MF40-R13AH 배열
+# MF40-R13AH Layouts
 
-| 번호 | 백스페이스 | 우측 시프트 | 스페이스바 | 키 수 | KLE |
+| No. | Backspace | Right Shift | Spacebar | Keys | KLE |
 | ---: | --- | --- | --- | ---: | --- |
 | 1 | 1U + 1U | 2.25U | 6.25U | 41 | [JSON](001.json) |
 | 2 | 1U + 1U | 2.25U | 1.25U + 1.75U + 2U + 1.25U | 44 | [JSON](002.json) |

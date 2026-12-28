@@ -1,8 +1,8 @@
 [← MF40-R12AW](../../KicadFiles/MF40-R12AW/README.md)
 
-# MF40-R12AW 배열
+# MF40-R12AW Layouts
 
-| 번호 | 우측 시프트 | 스페이스바 | 키 수 | KLE |
+| No. | Right Shift | Spacebar | Keys | KLE |
 | ---: | --- | --- | ---: | --- |
 | 1 | 2.25U | 4.5U | 40 | [JSON](001.json) |
 | 2 | 2.25U | 5U | 40 | [JSON](002.json) |

@@ -1,1 +1,1 @@
-[42키 JSON](42.json) · [40키 JSON](40.json) · [38키 JSON](38.json) · [36키 JSON](36.json)
+[42-key JSON](42.json) · [40-key JSON](40.json) · [38-key JSON](38.json) · [36-key JSON](36.json)

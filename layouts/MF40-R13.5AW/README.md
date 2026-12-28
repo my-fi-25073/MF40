@@ -1,8 +1,8 @@
 [← MF40-R13.5AW](../../KicadFiles/MF40-R13.5AW/README.md)
 
-# MF40-R13.5AW 배열
+# MF40-R13.5AW Layouts
 
-| 번호 | 엔터 | 우측 시프트 | 스페이스바 | 키 수 | KLE |
+| No. | Enter | Right Shift | Spacebar | Keys | KLE |
 | ---: | --- | --- | --- | ---: | --- |
 | 1 | ISO | 1U + 1.75U | 6U | 44 | [JSON](001.json) |
 | 2 | ISO | 1U + 1.75U | 7U | 44 | [JSON](002.json) |
