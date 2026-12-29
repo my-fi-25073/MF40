@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "MF40 non-USB tracks"
+    (condition "A.Type == 'Track' && B.Type == 'Track' && A.NetName != B.NetName && A.NetName != 'DP' && A.NetName != 'DN' && B.NetName != 'DP' && B.NetName != 'DN'")
+    (constraint clearance (min 0.127mm)))
