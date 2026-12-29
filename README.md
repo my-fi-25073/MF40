@@ -4,8 +4,12 @@ MF series PCBs are designed to hold switches securely in plateless builds and fi
 
 | Model | Layout | PCB |
 | :--- | :--- | :---: |
+| [**MF40-R10.25AW**](KicadFiles/MF40-R10.25AW/README.md) | 10.25U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@1c9f0952edf60880c7cb5e517516f0c730f8827d/images/MF40-R10.25AW.png" alt="MF40-R10.25AW PCB, front view" width="300">](KicadFiles/MF40-R10.25AW/README.md) |
+| [**MF40-R10.5AW**](KicadFiles/MF40-R10.5AW/README.md) | 10.5U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@1c9f0952edf60880c7cb5e517516f0c730f8827d/images/MF40-R10.5AW.png" alt="MF40-R10.5AW PCB, front view" width="300">](KicadFiles/MF40-R10.5AW/README.md) |
+| [**MF40-R11AW**](KicadFiles/MF40-R11AW/README.md) | 11U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@1c9f0952edf60880c7cb5e517516f0c730f8827d/images/MF40-R11AW.png" alt="MF40-R11AW PCB, front view" width="300">](KicadFiles/MF40-R11AW/README.md) |
 | [**MF40-C12AW**](KicadFiles/MF40-C12AW/README.md) | 12U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@53d7504baf4f6ed22666ec393eb34ed52b0cd8cd/images/MF40-C12AW.png" alt="MF40-C12AW PCB, front view" width="300">](KicadFiles/MF40-C12AW/README.md) |
 | [**MF40-R12AW**](KicadFiles/MF40-R12AW/README.md) | 12U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@53d7504baf4f6ed22666ec393eb34ed52b0cd8cd/images/MF40-R12AW.png" alt="MF40-R12AW PCB, front view" width="300">](KicadFiles/MF40-R12AW/README.md) |
+| [**MF40-O12AW**](KicadFiles/MF40-O12AW/README.md) | 12U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@1c9f0952edf60880c7cb5e517516f0c730f8827d/images/MF40-O12AW.png" alt="MF40-O12AW PCB, front view" width="300">](KicadFiles/MF40-O12AW/README.md) |
 | [**MF40-R12.75AW**](KicadFiles/MF40-R12.75AW/README.md) | 12.75U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@53d7504baf4f6ed22666ec393eb34ed52b0cd8cd/images/MF40-R12.75AW.png" alt="MF40-R12.75AW PCB, front view" width="300">](KicadFiles/MF40-R12.75AW/README.md) |
 | [**MF40-R13AW**](KicadFiles/MF40-R13AW/README.md) | 13U·13Col | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@53d7504baf4f6ed22666ec393eb34ed52b0cd8cd/images/MF40-R13AW.png" alt="MF40-R13AW PCB, front view" width="300">](KicadFiles/MF40-R13AW/README.md) |
 | [**MF40-R13BW**](KicadFiles/MF40-R13BW/README.md) | 13U·12Col | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@53d7504baf4f6ed22666ec393eb34ed52b0cd8cd/images/MF40-R13BW.png" alt="MF40-R13BW PCB, front view" width="300">](KicadFiles/MF40-R13BW/README.md) |
