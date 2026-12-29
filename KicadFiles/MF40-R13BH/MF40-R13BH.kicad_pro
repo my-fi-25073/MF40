@@ -142,8 +142,8 @@
           "registered ff207a7cfe44 MX31 / MX32 · MX 스위치 쌍"
         ],
         [
-          "hole_clearance|189306250|73895000|6b9a2818-3c21-4b29-9317-21255c1fabf5|b75ceaa7-17ad-48df-a08e-e5ab8c91b65e",
-          "registered a0d38f09e7af MX52 / S50 · 선택 MX와 스테빌라이저"
+          "hole_clearance|189306250|73895000|6b9a2818-3c21-4b29-9317-21255c1fabf5|1b476b1e-e47d-4bc4-94e7-1b7d06f1a1d0",
+          "registered f130d8768142 MX52 / S50 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_clearance|242963750|22618750|53972745-f316-441d-8baf-bc5b4583734a|6b9db311-3b70-47a2-973b-810754884889",
@@ -152,6 +152,26 @@
         [
           "hole_clearance|248837500|54845000|6d03f271-d3b4-4ddd-adb7-3ee869b2acc6|dc096ba6-c52b-4188-86cd-72bd76b68306",
           "MX44.2 / S43 · 선택 MX와 스테빌라이저 · 승인된 홀 간격"
+        ],
+        [
+          "hole_clearance|25000000|63100000|d91bd89a-1f2f-40a7-a494-72643d844796|971c6710-6cc1-4231-9a76-964d73639232",
+          "registered 47087cc928fb MX29 / MX28 · MX 스위치 쌍"
+        ],
+        [
+          "hole_clearance|253600000|37065000|7fcb885a-226b-49da-a15a-7f3c2da5314f|eadecaef-b940-4028-a40a-0566d2e6f009",
+          "registered e22be06e9546 MX27 / S26 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_clearance|27381250|44050000|14cf07fb-4e65-491a-b373-47ed4132ed66|20cccd6a-dca9-4dd7-a75c-388da81eb945",
+          "registered 118394592d95 MX15 / MX14 · MX 스위치 쌍"
+        ],
+        [
+          "hole_clearance|46431250|63100000|6f58b30e-0756-46e5-9fdc-7a6cf257c41d|ba29097c-d7b7-4342-a787-ec95fa404da2",
+          "registered a06fd1b3023a MX32 / MX31 · MX 스위치 쌍"
+        ],
+        [
+          "hole_clearance|48812500|54845000|381951c6-7ca5-4f17-be76-5bc8ebbe9ea4|a0c623a6-adc9-44a7-b6a0-0739fa548351",
+          "registered d8c3f876b1d9 MX31 / S30 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_to_hole|222326250|63100000|4595c4c0-8ec0-4b5c-a122-e789468b8add|d3318d81-4259-4cb6-aed2-79210d983227",
@@ -266,20 +286,20 @@
           "registered 82b54939091b MX32 / MX31 · MX 스위치 쌍"
         ],
         [
-          "npth_inside_courtyard|144062500|73895000|592bf617-d728-4b7c-b7f8-46f4d0967e67|a854875f-8e89-4879-975d-d5ec16bfd5cb",
-          "registered feb86642d620 S51 / MX50 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|144062500|73895000|ea691abc-834f-464f-810c-0064fe9d3e5c|a854875f-8e89-4879-975d-d5ec16bfd5cb",
+          "registered 79011e37c5b2 S50 / MX50 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|144062500|89135000|cceed4a8-ce82-54da-86df-2a9eb5b4d8ec|a854875f-8e89-4879-975d-d5ec16bfd5cb",
-          "registered df7b30b97872 S51 / MX50 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|144062500|89135000|237d8eff-afac-4ac3-ab83-d6e32082570c|a854875f-8e89-4879-975d-d5ec16bfd5cb",
+          "registered d3e3878efca2 S50 / MX50 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|189306250|73895000|b75ceaa7-17ad-48df-a08e-e5ab8c91b65e|ff29d9a2-d38d-4923-8037-285c486150da",
-          "registered e02548980cfe S50 / MX52 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|189306250|73895000|1b476b1e-e47d-4bc4-94e7-1b7d06f1a1d0|ff29d9a2-d38d-4923-8037-285c486150da",
+          "registered 86ed553a74c1 S50 / MX52 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|189306250|89135000|3ab1dcaa-9e09-5e2a-b754-42ee8040f1bc|ff29d9a2-d38d-4923-8037-285c486150da",
-          "registered fa01612aa4fd S50 / MX52 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|189306250|89135000|fe0dde0c-8792-45fb-bd15-c776c520640d|ff29d9a2-d38d-4923-8037-285c486150da",
+          "registered 5c1f143bd517 S50 / MX52 · 선택 MX와 스테빌라이저"
         ],
         [
           "npth_inside_courtyard|19920000|63100000|4954bd87-58a5-4843-9be1-d0d792d0afe1|0fdcb113-2dde-4f52-9979-d46438f0739d",
@@ -546,12 +566,12 @@
           "registered dcf5181e4492 MX32 / MX31 · MX 스위치 쌍"
         ],
         [
-          "npth_inside_courtyard|89293750|73895000|aab4135c-319c-4db9-a35a-6c0bac2b98ff|495e17c3-1d12-4fc4-8a45-939c25264a91",
-          "registered c13cbc571335 S50 / MX48 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|89293750|73895000|f7ce1814-f288-441a-b818-5029016fb28d|495e17c3-1d12-4fc4-8a45-939c25264a91",
+          "registered 872b0764a714 S50 / MX48 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|89293750|89135000|e8f290d0-60dc-5998-a5b0-b91df1bf5c81|495e17c3-1d12-4fc4-8a45-939c25264a91",
-          "registered 91adf433e94f S50 / MX48 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|89293750|89135000|b31e1324-5a2c-4bcf-9b77-506715310c69|495e17c3-1d12-4fc4-8a45-939c25264a91",
+          "registered b70800f1ac3f S50 / MX48 · 선택 MX와 스테빌라이저"
         ],
         [
           "pth_inside_courtyard|21190000|60560000|7ddaa3b7-aabc-4ef8-9c1a-966397bf57f6|0fdcb113-2dde-4f52-9979-d46438f0739d",

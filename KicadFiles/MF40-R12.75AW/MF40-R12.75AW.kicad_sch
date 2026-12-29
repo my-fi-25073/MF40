@@ -6165,7 +6165,7 @@
 	)
 	(global_label "Col2"
 		(shape input)
-		(at 69.85 215.9 180)
+		(at 69.85 220.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6175,7 +6175,7 @@
 		)
 		(uuid "21d964b9-8530-4037-be79-ee5d034e5588")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 215.9 0)
+			(at 62.5711 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,9 +6307,9 @@
 			)
 		)
 	)
-	(global_label "Col12"
+	(global_label "Row0"
 		(shape input)
-		(at 69.85 256.54 180)
+		(at 69.85 254 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6319,7 +6319,7 @@
 		)
 		(uuid "43795002-e1f5-470e-bc23-b1598c20d6c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.3616 256.54 0)
+			(at 61.3616 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6381,7 +6381,7 @@
 	)
 	(global_label "Col0"
 		(shape input)
-		(at 69.85 220.98 180)
+		(at 69.85 210.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6391,7 +6391,7 @@
 		)
 		(uuid "5809c3e0-bbf7-4c4d-9438-c6a0c16528e4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 220.98 0)
+			(at 62.5711 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6429,7 +6429,7 @@
 	)
 	(global_label "Col4"
 		(shape input)
-		(at 69.85 246.38 180)
+		(at 69.85 215.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6439,7 +6439,7 @@
 		)
 		(uuid "6508e2d7-50aa-4281-a75d-21b93f2d538d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 246.38 0)
+			(at 62.5711 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,7 +6549,7 @@
 	)
 	(global_label "Col3"
 		(shape input)
-		(at 69.85 248.92 180)
+		(at 69.85 218.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6559,7 +6559,7 @@
 		)
 		(uuid "76156de3-91f5-44f8-bf0f-21fbe911c5ed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 248.92 0)
+			(at 62.5711 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6621,7 @@
 	)
 	(global_label "Col5"
 		(shape input)
-		(at 105.41 233.68 0)
+		(at 105.41 205.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6631,7 +6631,7 @@
 		)
 		(uuid "92733249-09c8-4d16-88e8-97c3984d2562")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.6889 233.68 0)
+			(at 112.6889 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6715,19 +6715,19 @@
 			)
 		)
 	)
-	(global_label "Row0"
+	(global_label "LED3"
 		(shape input)
-		(at 69.85 231.14 180)
+		(at 105.41 236.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b4ce6d3a-440e-4ce3-a59b-d7858aed764e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 231.14 0)
+			(at 113.3542 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +6735,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -6765,17 +6765,17 @@
 	)
 	(global_label "Row3"
 		(shape input)
-		(at 105.41 200.66 0)
+		(at 69.85 236.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "cbf00ab7-ba55-406d-aaf6-332570ed5b2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.3542 200.66 0)
+			(at 61.9058 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,7 +6783,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6835,7 +6835,7 @@
 			)
 		)
 	)
-	(global_label "LED4"
+	(global_label "Row2"
 		(shape input)
 		(at 69.85 241.3 180)
 		(fields_autoplaced yes)
@@ -6861,7 +6861,7 @@
 	)
 	(global_label "Col1"
 		(shape input)
-		(at 69.85 218.44 180)
+		(at 69.85 208.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6871,7 +6871,7 @@
 		)
 		(uuid "d710e812-adab-4d6d-9087-9bb7bde6dc42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 218.44 0)
+			(at 62.5711 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6907,7 +6907,7 @@
 			)
 		)
 	)
-	(global_label "LED3"
+	(global_label "Col12"
 		(shape input)
 		(at 69.85 238.76 180)
 		(fields_autoplaced yes)
@@ -6955,19 +6955,19 @@
 			)
 		)
 	)
-	(global_label "Row2"
+	(global_label "LED4"
 		(shape input)
-		(at 105.41 203.2 0)
+		(at 69.85 233.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e8b4edd3-e4ce-4f2a-9d6e-01d187454c3e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.3542 203.2 0)
+			(at 61.9058 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6975,7 +6975,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -11140,27 +11140,27 @@
 	)
 	(symbol (lib_id "Device:C") (at 137.16 255.27 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "b952870e-c64c-4530-a11a-227f82baf873") (property "Reference" "C7" (at 140.97 253.9999 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10uF" (at 140.97 256.5399 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 138.1252 259.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/datasheet/C15525.pdf" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Unpolarized capacitor" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Samsung Electro-Mechanics" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer Part Number" "CL05A106MQ5NUNC" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part Number" "C15525" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Rating" "6.3V X5R ±20%" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Package" "0402" (at 137.16 255.27 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "90dd93a1-e5e7-4278-a674-10969b1fcf6b")) (pin "1" (uuid "2afea418-3756-4283-a6e6-de70b0a56b16")) (instances (project "MF40-R12.75AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "C7") (unit 1)))))
 	(no_connect
-		(at 69.85 208.28)
+		(at 69.85 246.38)
 		(uuid "4acef09e-9108-4e30-a690-401e9d43163e")
 	)
 	(no_connect
-		(at 69.85 210.82)
+		(at 69.85 248.92)
 		(uuid "7bbeedee-a83a-45a3-88bd-41a26d5fbc35")
 	)
 	(no_connect
-		(at 69.85 233.68)
+		(at 105.41 203.2)
 		(uuid "69648d13-f7a9-45eb-ad47-20213282a24a")
 	)
 	(no_connect
-		(at 69.85 236.22)
+		(at 105.41 200.66)
 		(uuid "0e98f459-027c-4a22-8545-166b7a5db897")
 	)
 	(no_connect
-		(at 69.85 243.84)
+		(at 69.85 256.54)
 		(uuid "dcad301a-d449-433b-8911-398da8adebf2")
 	)
 	(no_connect
-		(at 69.85 254)
+		(at 69.85 243.84)
 		(uuid "d410f237-522b-48ac-a1f8-f8aeb316d078")
 	)
 	(no_connect
@@ -11168,7 +11168,7 @@
 		(uuid "e903457c-cb8c-4d97-a76e-129ca45069d9")
 	)
 	(no_connect
-		(at 105.41 205.74)
+		(at 105.41 233.68)
 		(uuid "6696ea60-26bf-4155-9ba5-7fbfad8c4e21")
 	)
 	(no_connect
@@ -11192,7 +11192,7 @@
 		(uuid "fda6eb1b-6746-498a-a6dd-4cd095f474c8")
 	)
 	(no_connect
-		(at 105.41 236.22)
+		(at 69.85 231.14)
 		(uuid "0c141ede-e6da-468d-b05b-5becdef6ee3f")
 	)
 	(symbol
@@ -11755,8 +11755,31 @@
 	(wire (pts (xy 365.76 66.04) (xy 365.76 93.98)) (stroke (width 0) (type default)) (uuid "b3054ac7-5862-4413-8ef0-dfc7eb380d3f"))
 	(junction (at 365.76 93.98) (diameter 0) (color 0 0 0 0) (uuid "b962f03a-9ba6-420f-88ca-5b7323c34110"))
 	(wire (pts (xy 365.76 93.98) (xy 365.76 121.92)) (stroke (width 0) (type default)) (uuid "8e97dba3-2ea9-4ff4-b12e-c88eb216726a"))
-	(symbol (lib_id "PCM_marbastlib-mx:MX_stab") (at 311.15 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no) (fields_autoplaced yes) (uuid "2744afa2-5030-4826-860c-85cc47720e03") (property "Reference" "S37" (at 317.5 153.5429 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "MX_stab" (at 317.5 156.0829 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "My-Fi Footprints:STAB_MX_2u" (at 311.15 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 311.15 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Cherry MX-style stabilizer" (at 311.15 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (instances (project "MF40-R12.75AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "S37") (unit 1)))))
-	(symbol (lib_id "PCM_marbastlib-mx:MX_stab") (at 359.41 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no) (fields_autoplaced yes) (uuid "4cbdcfa1-76b2-43f9-8191-ff366a67cef8") (property "Reference" "S45" (at 365.76 153.5429 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "MX_stab" (at 365.76 156.0829 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "My-Fi Footprints:STAB_MX_MF40_R12.75AW" (at 359.41 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 359.41 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Cherry MX-style stabilizer" (at 359.41 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (instances (project "MF40-R12.75AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "S45") (unit 1)))))
+	(symbol (lib_id "PCM_marbastlib-mx:MX_stab") (at 184.15 186.69 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no) (fields_autoplaced yes) (uuid "2744afa2-5030-4826-860c-85cc47720e03") (property "Reference" "S37" (at 190.5 185.42 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "MX_stab" (at 190.5 187.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "My-Fi Footprints:STAB_MX_2u" (at 184.15 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 184.15 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Cherry MX-style stabilizer" (at 184.15 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (instances (project "MF40-R12.75AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "S37") (unit 1)))))
+	(symbol (lib_id "PCM_marbastlib-mx:MX_stab") (at 207.01 186.69 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no) (fields_autoplaced yes) (uuid "4cbdcfa1-76b2-43f9-8191-ff366a67cef8") (property "Reference" "S45" (at 213.36 185.42 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "MX_stab" (at 213.36 187.96 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "My-Fi Footprints:STAB_MX_MF40_R12.75AW" (at 207.01 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 207.01 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Cherry MX-style stabilizer" (at 207.01 186.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (instances (project "MF40-R12.75AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "S45") (unit 1)))))
+	(rectangle
+		(start 176.53 172.72)
+		(end 222.25 201.93)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8760602d-dc41-49c2-8158-56761d320fe0")
+	)
+	(text "Stabilizers"
+		(exclude_from_sim no)
+		(at 177.546 174.752 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "046d2f57-837d-4762-8505-42f9b7ec3ac1")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -6,6 +6,178 @@
 	(paper "A3")
 	(title_block (title "MF40-R13AW"))
 	(lib_symbols
+		(symbol "Mechanical:Mechanical_Shape"
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "S"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Mechanical_Shape"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mechanical shape, non-electric, board outlines"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Mechanical Shape Outline"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Shape* *Outline*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Mechanical_Shape_1_1"
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy -1.27 2.54) (xy -2.54 1.27) (xy -2.54 -1.27) (xy -1.27 -2.54) (xy 1.27 -2.54)
+						(xy 2.54 -1.27) (xy 2.54 1.27) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "My-Fi Symbols:Outline"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Outline"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Outline-MF80_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyFi-Outline:Outline-MF80_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Outline_0_1"
+				(rectangle
+					(start -2.54 -1.27)
+					(end 2.54 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x01_Pin"
 			(pin_names
 				(offset 1.016)
@@ -5989,7 +6161,7 @@
 		)
 		(uuid "16f66f31-1d4f-43d9-a263-647e0f04e86f")
 	)
-	(text "GND PAD"
+	(text "Stabilizers"
 		(exclude_from_sim no)
 		(at 177.546 181.102 0)
 		(effects
@@ -6077,7 +6249,7 @@
 		)
 		(uuid "ab5409cc-361c-4f46-9f72-5e779c23da3a")
 	)
-	(text "JST Connetor"
+	(text "JST Connector"
 		(exclude_from_sim no)
 		(at 15.24 181.61 0)
 		(effects
@@ -6132,7 +6304,7 @@
 		)
 		(uuid "fb2bdb0e-390e-443b-9890-581126aa6874")
 	)
-	(text "Molex Connetor"
+	(text "Molex Connector"
 		(exclude_from_sim no)
 		(at 223.774 201.676 0)
 		(effects
@@ -15304,7 +15476,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 176.53 130.81 0)
+		(at 184.15 194.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15315,7 +15487,7 @@
 		(fields_autoplaced yes)
 		(uuid "6199ed39-d605-494a-97cc-89470fa658bb")
 		(property "Reference" "S48"
-			(at 182.88 129.4129 0)
+			(at 190.5 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15326,7 +15498,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 182.88 131.9529 0)
+			(at 190.5 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15337,7 +15509,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_6u_3u+3u"
-			(at 176.53 130.81 0)
+			(at 184.15 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +15520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 130.81 0)
+			(at 184.15 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,7 +15531,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 176.53 130.81 0)
+			(at 184.15 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15779,7 +15951,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 340.36 90.17 0)
+		(at 207.01 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15790,7 +15962,7 @@
 		(fields_autoplaced yes)
 		(uuid "6bce8ef5-4b23-4d91-a6a5-e467781d97e2")
 		(property "Reference" "S39"
-			(at 346.71 88.7729 0)
+			(at 213.36 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15801,7 +15973,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 346.71 91.3129 0)
+			(at 213.36 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15812,7 +15984,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2.25u"
-			(at 340.36 90.17 0)
+			(at 207.01 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15823,7 +15995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 340.36 90.17 0)
+			(at 207.01 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15834,7 +16006,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 340.36 90.17 0)
+			(at 207.01 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20905,7 +21077,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 337.82 43.18 0)
+		(at 184.15 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20916,7 +21088,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5aa0007-90ce-4461-93c2-360fc32abcae")
 		(property "Reference" "S13"
-			(at 344.17 41.7829 0)
+			(at 190.5 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20927,7 +21099,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 344.17 44.3229 0)
+			(at 190.5 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20938,7 +21110,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
-			(at 337.82 43.18 0)
+			(at 184.15 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20949,7 +21121,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 43.18 0)
+			(at 184.15 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20960,7 +21132,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 337.82 43.18 0)
+			(at 184.15 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21540,7 +21712,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_MountingPin"
-			(at 53.848 181.2035 0)
+			(at 54.864 181.2035 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28164,6 +28336,167 @@
 		(property "Footprint" "" (at 213.36 259.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "0b3dd605-457d-45bf-9c5e-5d4a3ed82bc6"))
 		(instances (project "MF40-R13AW" (path "/35de1736-5581-4b8d-b0c7-a84e8ff91831" (reference "#FLG04") (unit 1))))
+	)
+	(symbol
+		(lib_id "My-Fi Symbols:Outline")
+		(at 228.6 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a2bf5d8f-94d1-4bf6-8531-ce88bc05d61f")
+		(property "Reference" "Outline1"
+			(at 234.95 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Outline"
+			(at 234.95 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:Outline-MF40_13W"
+			(at 228.6 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MF40-R13AW"
+				(path "/35de1736-5581-4b8d-b0c7-a84e8ff91831"
+					(reference "Outline1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Mechanical_Shape")
+		(at 228.6 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c0c6591f-2b77-4ab1-a0fc-2f13e87b69fd")
+		(property "Reference" "Logo1"
+			(at 234.95 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MyFi Logo"
+			(at 234.95 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "My-Fi Footprints:Logo-MyFi_Silk"
+			(at 228.6 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MF40-R13AW"
+				(path "/35de1736-5581-4b8d-b0c7-a84e8ff91831"
+					(reference "Logo1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(rectangle
+		(start 222.25 179.07)
+		(end 262.89 199.39)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4bf882ca-cac0-45d4-b305-a1785f88cae8")
+	)
+	(text "Outline / Logo"
+		(exclude_from_sim no)
+		(at 223.52 181.102 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a0f8f97-07ae-40b7-8308-28b85d2d0be8")
 	)
 	(sheet_instances
 		(path "/"

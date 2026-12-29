@@ -128,16 +128,24 @@
           "MF40 R13.5AW MX46 / MX45 · 납땜식 MX 선택 조합 (18조합 배타)"
         ],
         [
-          "courtyards_overlap|48650312|55967500|23b8dac3-d998-40fe-bf25-2911f261e962|4268bc48-8519-4398-8356-e9aa0db0a855",
-          ""
-        ],
-        [
           "courtyards_overlap|70243750|75155000|2a12c6b8-d967-4c84-ae5f-18327d500f74|a9731953-71c5-4b21-adcb-d52da2d25cb8",
           "MF40 R13.5AW MX47 / MX48 · 납땜식 MX 선택 조합 (18조합 배타)"
         ],
         [
+          "hole_clearance|25000000|82150000|49d1deac-9171-4870-b30e-078acc37d02b|a42ef284-d2ab-4e9b-b776-14547e0f71db",
+          "registered 486579f40ea8 MX44 / MX43 · MX 스위치 쌍"
+        ],
+        [
+          "hole_clearance|252488750|22618750|83e399b4-e459-49ff-9c58-083449caf782|bdfc8956-569b-4c37-b627-188b75aef96f",
+          "registered 8cf5d39f897d MX13 / S14 · 선택 MX와 스테빌라이저"
+        ],
+        [
           "hole_clearance|260743750|82150000|845284d3-1360-4ac6-8ae8-d1cd46de8f92|805b20d4-bd10-4d46-9a18-bb139452faa5",
           "MF40 R13.5AW MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|263125000|37065000|13709d15-0612-4d86-ad58-ca7ec3fd3194|fce4c0bb-f900-4764-b7c8-8d7ab1c25cf5",
+          "registered 48bf89fb70d5 MX56 / S27 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_to_hole|218198750|82150000|48fd4afa-9e41-4320-a228-9196e9798c66|d1aa61ab-ab1c-4edd-a75d-c8f524656938",

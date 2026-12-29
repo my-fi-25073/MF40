@@ -8,6 +8,68 @@
 		(title "MF40-R12AW")
 	)
 	(lib_symbols
+		(symbol "My-Fi Symbols:Outline-MF80_JST"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "Outline"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Outline-MF80_JST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyFi-Outline:Outline-MF80_JST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Outline-MF80_JST_0_1"
+				(rectangle
+					(start -2.54 -1.27)
+					(end 2.54 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x01_Pin"
 			(pin_names
 				(offset 1.016)
@@ -5739,7 +5801,7 @@
 		)
 		(uuid "23e475e8-51de-4219-83bf-3b3a4af69f8b")
 	)
-	(text "GND PAD"
+	(text "Stabilizers"
 		(exclude_from_sim no)
 		(at 176.276 182.372 0)
 		(effects
@@ -5783,7 +5845,7 @@
 		)
 		(uuid "a8c8d131-a6ff-4d74-8355-84b1c2599857")
 	)
-	(text "JST Connetor"
+	(text "JST Connector"
 		(exclude_from_sim no)
 		(at 13.97 182.88 0)
 		(effects
@@ -5816,7 +5878,7 @@
 		)
 		(uuid "b84ffb86-6ca3-4685-8b1b-99c386749474")
 	)
-	(text "Molex Connetor"
+	(text "Molex Connector"
 		(exclude_from_sim no)
 		(at 222.504 202.946 0)
 		(effects
@@ -12127,7 +12189,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 260.35 130.81 0)
+		(at 205.74 191.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12137,7 +12199,7 @@
 		(fields_autoplaced yes)
 		(uuid "47e31dc5-bcfa-460f-8f9f-65748fb3d162")
 		(property "Reference" "S44"
-			(at 266.7 129.4129 0)
+			(at 212.09 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12146,7 +12208,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 266.7 131.9529 0)
+			(at 212.09 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12155,7 +12217,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_4.5u+5u+7u_tri"
-			(at 260.35 130.81 0)
+			(at 205.74 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12164,7 +12226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 130.81 0)
+			(at 205.74 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12173,7 +12235,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 260.35 130.81 0)
+			(at 205.74 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17420,7 +17482,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_MountingPin"
-			(at 52.578 182.4735 0)
+			(at 53.594 182.4735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18526,7 +18588,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 234.95 130.81 0)
+		(at 182.88 191.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18536,7 +18598,7 @@
 		(fields_autoplaced yes)
 		(uuid "c776bd20-6701-441a-b9b8-6b568acfb2e9")
 		(property "Reference" "S35"
-			(at 241.3 129.4129 0)
+			(at 189.23 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18545,7 +18607,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 241.3 131.9529 0)
+			(at 189.23 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18554,7 +18616,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2.25u"
-			(at 234.95 130.81 0)
+			(at 182.88 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18563,7 +18625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 130.81 0)
+			(at 182.88 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18572,7 +18634,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 234.95 130.81 0)
+			(at 182.88 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24372,6 +24434,45 @@
 		(property "Footprint" "" (at 212.09 260.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "aa78d160-dfb0-47e4-b2a6-f7853e60aad8"))
 		(instances (project "MF40-R12AW" (path "/89516db4-9994-44d3-ab66-27e7433db9d8" (reference "#FLG04") (unit 1))))
+	)
+	(symbol (lib_id "My-Fi Symbols:Outline-MF80_JST") (at 227.33 186.69 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp no)
+		(uuid "c434dd51-3dbf-46ec-9025-07deba81e210")
+		(property "Reference" "Outline1" (at 233.68 185.42 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Outline-MF40_12W" (at 233.68 187.96 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "My-Fi Footprints:Outline-MF40_12W" (at 227.33 186.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "MF40-R12AW" (path "/89516db4-9994-44d3-ab66-27e7433db9d8" (reference "Outline1") (unit 1))))
+	)
+	(symbol (lib_id "My-Fi Symbols:Outline-MF80_JST") (at 227.33 195.58 0) (unit 1)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp no)
+		(uuid "c434dd51-3dbf-46ec-9025-07deba81e211")
+		(property "Reference" "Logo1" (at 233.68 194.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "MyFi Logo" (at 233.68 196.85 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "My-Fi Footprints:Logo-MyFi_Silk" (at 227.33 195.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "MF40-R12AW" (path "/89516db4-9994-44d3-ab66-27e7433db9d8" (reference "Logo1") (unit 1))))
+	)
+	(rectangle
+		(start 220.98 180.34)
+		(end 261.62 200.66)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "57267926-ffba-4595-9918-4fde954789d2")
+	)
+	(text "Outline / Logo"
+		(exclude_from_sim no)
+		(at 222.25 182.372 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c4d4294-931f-4975-bce9-6e10e996e8f8")
 	)
 	(sheet_instances
 		(path "/"

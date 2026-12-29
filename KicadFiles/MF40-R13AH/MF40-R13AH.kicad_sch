@@ -5702,7 +5702,7 @@
 		)
 		(uuid "0204cd5d-5057-4f8e-96bf-91c7a7bfaf66")
 	)
-	(text "Molex Connetor"
+	(text "Molex Connector"
 		(exclude_from_sim no)
 		(at 223.774 202.946 0)
 		(effects
@@ -5724,7 +5724,7 @@
 		)
 		(uuid "24bbd3d0-1cd0-4bf0-a1b2-4528661105b1")
 	)
-	(text "JST Connetor"
+	(text "JST Connector"
 		(exclude_from_sim no)
 		(at 15.24 182.88 0)
 		(effects
@@ -5735,7 +5735,7 @@
 		)
 		(uuid "43064a07-52b9-4a33-8786-ecec9ae07499")
 	)
-	(text "GND PAD"
+	(text "Stabilizers"
 		(exclude_from_sim no)
 		(at 177.546 182.372 0)
 		(effects
@@ -8472,9 +8472,9 @@
 			)
 		)
 	)
-	(global_label "Col4"
+	(global_label "Row2"
 		(shape input)
-		(at 69.85 222.25 180)
+		(at 69.85 245.11 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8484,7 +8484,7 @@
 		)
 		(uuid "08b254ee-d065-49cf-b959-7647a8c80af6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 222.25 0)
+			(at 61.9058 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8518,7 +8518,7 @@
 	)
 	(global_label "LED4"
 		(shape input)
-		(at 69.85 242.57 180)
+		(at 69.85 237.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8528,7 +8528,7 @@
 		)
 		(uuid "13fcbe86-ed1e-4cc3-be33-69e7e570eb6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.2082 242.57 0)
+			(at 62.2082 237.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8848,7 +8848,7 @@
 	)
 	(global_label "LED3"
 		(shape input)
-		(at 69.85 240.03 180)
+		(at 69.85 234.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8858,7 +8858,7 @@
 		)
 		(uuid "643408f4-88e8-4ccb-98e9-ae5b5ff278eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.2082 240.03 0)
+			(at 62.2082 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9178,7 +9178,7 @@
 	)
 	(global_label "Col0"
 		(shape input)
-		(at 105.41 204.47 0)
+		(at 105.41 207.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9188,7 +9188,7 @@
 		)
 		(uuid "b3571d10-b6e9-428a-b166-8f9fac67ca07")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.6889 204.47 0)
+			(at 112.689 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9220,9 +9220,9 @@
 			)
 		)
 	)
-	(global_label "Row3"
+	(global_label "Col4"
 		(shape input)
-		(at 105.41 199.39 0)
+		(at 105.41 217.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9232,7 +9232,7 @@
 		)
 		(uuid "b91b9ade-0683-4635-98c0-15d452b975e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.3542 199.39 0)
+			(at 112.689 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9244,7 +9244,7 @@
 	)
 	(global_label "Row1"
 		(shape input)
-		(at 69.85 255.27 180)
+		(at 69.85 232.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9254,7 +9254,7 @@
 		)
 		(uuid "bbe1abf1-0f91-4d90-bc28-87f8307b6563")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 255.27 0)
+			(at 61.9058 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9264,31 +9264,31 @@
 			)
 		)
 	)
-	(global_label "Row2"
+	(global_label "Row3"
 		(shape input)
-		(at 105.41 207.01 0)
+		(at 69.85 242.57 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c304954e-46ef-46ae-9ec2-7014b915ec89")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.3542 207.01 0)
+			(at 61.9058 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "Col1"
 		(shape input)
-		(at 105.41 201.93 0)
+		(at 105.41 209.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9298,7 +9298,7 @@
 		)
 		(uuid "c92eb482-f260-44d5-b1fc-321588f4c29f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.6889 201.93 0)
+			(at 112.689 209.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9310,22 +9310,22 @@
 	)
 	(global_label "Col2"
 		(shape input)
-		(at 69.85 217.17 180)
+		(at 105.41 212.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ccc9d605-0655-406f-9016-ffb8b83178cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 217.17 0)
+			(at 112.689 212.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -9398,29 +9398,29 @@
 	)
 	(global_label "Col3"
 		(shape input)
-		(at 69.85 219.71 180)
+		(at 105.41 214.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d9c58ee0-2a6d-4d1c-8eb9-0f9a504365cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.5711 219.71 0)
+			(at 112.689 214.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "Row0"
 		(shape input)
-		(at 69.85 252.73 180)
+		(at 69.85 240.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9430,7 +9430,7 @@
 		)
 		(uuid "dbdda80a-bdf1-4338-a12f-6834f659b2c4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 252.73 0)
+			(at 61.9058 240.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9552,7 +9552,7 @@
 	)
 	(global_label "Col11"
 		(shape input)
-		(at 69.85 257.81 180)
+		(at 69.85 247.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9562,7 +9562,7 @@
 		)
 		(uuid "eaf7c658-553a-4179-aafe-e147d7990fcd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.3616 257.81 0)
+			(at 61.3616 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9618,22 +9618,22 @@
 	)
 	(global_label "Col12"
 		(shape input)
-		(at 105.41 232.41 0)
+		(at 69.85 250.19 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f47e30fb-0629-4ded-b33c-31c72b54d280")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.8984 232.41 0)
+			(at 61.3616 250.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -10804,7 +10804,7 @@
 		(fields_autoplaced yes)
 		(uuid "19c397b2-4ae1-4653-aec7-1a302258c55f")
 		(property "Reference" "J1"
-			(at 137.795 185.42 0)
+			(at 137.795 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10812,7 +10812,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 137.795 187.96 0)
+			(at 137.795 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13789,7 +13789,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 161.29 132.08 0)
+		(at 184.15 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13799,7 +13799,7 @@
 		(fields_autoplaced yes)
 		(uuid "6199ed39-d605-494a-97cc-89470fa658bb")
 		(property "Reference" "S46"
-			(at 167.64 130.6829 0)
+			(at 190.5 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13808,7 +13808,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 167.64 133.2229 0)
+			(at 190.5 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13817,7 +13817,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_6.25u_1.25u+1.75u+2u+1.25u"
-			(at 161.29 132.08 0)
+			(at 184.15 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13826,7 +13826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 132.08 0)
+			(at 184.15 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13835,7 +13835,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 161.29 132.08 0)
+			(at 184.15 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13854,7 +13854,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 181.61 132.08 0)
+		(at 207.01 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13863,7 +13863,7 @@
 		(fields_autoplaced yes)
 		(uuid "6249d434-5cd6-4c2a-8e1b-967b301c8644")
 		(property "Reference" "S47"
-			(at 187.96 130.6829 0)
+			(at 213.36 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13872,7 +13872,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 187.96 133.2229 0)
+			(at 213.36 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13881,7 +13881,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
-			(at 181.61 132.08 0)
+			(at 207.01 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13890,7 +13890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 132.08 0)
+			(at 207.01 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13899,7 +13899,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 181.61 132.08 0)
+			(at 207.01 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14239,7 +14239,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 347.98 87.63 0)
+		(at 207.01 187.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14249,7 +14249,7 @@
 		(fields_autoplaced yes)
 		(uuid "6bce8ef5-4b23-4d91-a6a5-e467781d97e2")
 		(property "Reference" "S39"
-			(at 354.33 86.2329 0)
+			(at 213.36 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14258,7 +14258,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 354.33 88.7729 0)
+			(at 213.36 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14267,7 +14267,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2.25u"
-			(at 347.98 87.63 0)
+			(at 207.01 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14276,7 +14276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 347.98 87.63 0)
+			(at 207.01 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14285,7 +14285,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 347.98 87.63 0)
+			(at 207.01 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18200,7 +18200,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 345.44 40.64 0)
+		(at 184.15 187.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18210,7 +18210,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5aa0007-90ce-4461-93c2-360fc32abcae")
 		(property "Reference" "S13"
-			(at 351.79 39.2429 0)
+			(at 190.5 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18219,7 +18219,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 351.79 41.7829 0)
+			(at 190.5 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18228,7 +18228,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
-			(at 345.44 40.64 0)
+			(at 184.15 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18237,7 +18237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 40.64 0)
+			(at 184.15 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18246,7 +18246,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 345.44 40.64 0)
+			(at 184.15 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18728,7 +18728,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_MountingPin"
-			(at 53.848 182.4735 0)
+			(at 54.864 182.4735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24046,7 +24046,7 @@
 		)
 	)
 	(no_connect
-		(at 69.85 209.55)
+		(at 69.85 222.25)
 		(uuid "2bdcfbbf-e2be-46a0-926f-ce10d9069366")
 	)
 	(no_connect
@@ -24054,43 +24054,43 @@
 		(uuid "84a8ac9a-8610-475e-b216-d0d1f836a10e")
 	)
 	(no_connect
-		(at 69.85 232.41)
+		(at 105.41 201.93)
 		(uuid "504f6e4b-410a-43a8-ac9b-8e333b48f236")
 	)
 	(no_connect
-		(at 69.85 234.95)
+		(at 105.41 204.47)
 		(uuid "8f7bd47f-9c9a-4118-a5ad-46f3d3ce1128")
 	)
 	(no_connect
-		(at 69.85 237.49)
+		(at 69.85 252.73)
 		(uuid "ea08022d-7d33-4a4e-bd0f-6ff0d0206616")
 	)
 	(no_connect
-		(at 69.85 245.11)
+		(at 69.85 255.27)
 		(uuid "0986863a-457a-4410-9fab-c918f4027d34")
 	)
 	(no_connect
-		(at 69.85 247.65)
+		(at 69.85 257.81)
 		(uuid "918feee8-d305-4ea5-8bb9-936c622e42ad")
 	)
 	(no_connect
-		(at 69.85 250.19)
+		(at 105.41 237.49)
 		(uuid "9b267010-a523-451b-8da9-e36a7e8ae9bf")
 	)
 	(no_connect
-		(at 105.41 209.55)
+		(at 69.85 217.17)
 		(uuid "d953984b-a948-47e7-b1d2-a26f98c6cd07")
 	)
 	(no_connect
-		(at 105.41 212.09)
+		(at 69.85 219.71)
 		(uuid "84d0a685-8606-47c0-91d0-5da4238224e6")
 	)
 	(no_connect
-		(at 105.41 214.63)
+		(at 69.85 209.55)
 		(uuid "7e46d125-1741-4e52-987b-470915ccd2a1")
 	)
 	(no_connect
-		(at 105.41 217.17)
+		(at 105.41 199.39)
 		(uuid "038caa0a-3021-4c16-b4cb-cdd767d770d8")
 	)
 	(no_connect
@@ -24098,7 +24098,7 @@
 		(uuid "50a45a7d-be1a-4e53-86d2-06d1a25c35bc")
 	)
 	(no_connect
-		(at 105.41 237.49)
+		(at 105.41 232.41)
 		(uuid "fa9c0f0c-e3e4-4ba1-8006-c8c40ea58227")
 	)
 	(symbol

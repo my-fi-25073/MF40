@@ -5735,15 +5735,15 @@
 		(uuid "a46d66b1-f323-4758-95c9-9b22def06218")
 	)
 	(no_connect
-		(at 66.04 234.95)
+		(at 66.04 222.25)
 		(uuid "bfc6f88b-44dd-4887-8cee-db684092f0a9")
 	)
 	(no_connect
-		(at 66.04 257.81)
+		(at 101.6 207.01)
 		(uuid "10efdbd4-1323-413d-b169-df97fc61b9da")
 	)
 	(no_connect
-		(at 66.04 265.43)
+		(at 66.04 224.79)
 		(uuid "843eb29d-24f8-4b1e-b197-64450e6e00e6")
 	)
 	(no_connect
@@ -9437,7 +9437,7 @@
 	)
 	(text "36 / 42 keys    4 × 12"
 		(exclude_from_sim no)
-		(at 176.276 182.372 0)
+		(at 328.93 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9777,9 +9777,9 @@
 			)
 		)
 	)
-	(global_label "Col0"
+	(global_label "Col7"
 		(shape input)
-		(at 66.04 222.25 180)
+		(at 66.04 234.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9789,7 +9789,7 @@
 		)
 		(uuid "d541b962-a884-401f-9b53-fc7aac33975c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.0958 222.25 0)
+			(at 58.0958 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9799,9 +9799,9 @@
 			)
 		)
 	)
-	(global_label "Col1"
+	(global_label "Col8"
 		(shape input)
-		(at 66.04 224.79 180)
+		(at 66.04 265.43 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9811,7 +9811,7 @@
 		)
 		(uuid "341d643b-b3f8-4217-8bf3-e96441a64324")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.0958 224.79 0)
+			(at 58.0958 265.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9843,29 +9843,29 @@
 			)
 		)
 	)
-	(global_label "Row1"
+	(global_label "LED1"
 		(shape input)
-		(at 101.6 207.01 0)
+		(at 66.04 257.81 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d2cac0f3-df7f-41ae-b5ce-85d28dc8bdbb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.1252 207.01 0)
+			(at 58.0958 257.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
-	(global_label "Col2"
+	(global_label "Col0"
 		(shape input)
 		(at 101.6 209.55 0)
 		(fields_autoplaced yes)
@@ -9887,7 +9887,7 @@
 			)
 		)
 	)
-	(global_label "Col3"
+	(global_label "Col1"
 		(shape input)
 		(at 101.6 212.09 0)
 		(fields_autoplaced yes)
@@ -9909,7 +9909,7 @@
 			)
 		)
 	)
-	(global_label "Col4"
+	(global_label "Col2"
 		(shape input)
 		(at 101.6 214.63 0)
 		(fields_autoplaced yes)
@@ -9931,7 +9931,7 @@
 			)
 		)
 	)
-	(global_label "Col5"
+	(global_label "Col3"
 		(shape input)
 		(at 101.6 217.17 0)
 		(fields_autoplaced yes)
@@ -9953,7 +9953,7 @@
 			)
 		)
 	)
-	(global_label "Col6"
+	(global_label "Col4"
 		(shape input)
 		(at 101.6 219.71 0)
 		(fields_autoplaced yes)
@@ -9975,7 +9975,7 @@
 			)
 		)
 	)
-	(global_label "LED1"
+	(global_label "Col5"
 		(shape input)
 		(at 66.04 229.87 180)
 		(fields_autoplaced yes)
@@ -9997,7 +9997,7 @@
 			)
 		)
 	)
-	(global_label "Col9"
+	(global_label "Col6"
 		(shape input)
 		(at 66.04 232.41 180)
 		(fields_autoplaced yes)
@@ -10019,7 +10019,7 @@
 			)
 		)
 	)
-	(global_label "Col10"
+	(global_label "Row1"
 		(shape input)
 		(at 66.04 255.27 180)
 		(fields_autoplaced yes)
@@ -10041,7 +10041,7 @@
 			)
 		)
 	)
-	(global_label "Col8"
+	(global_label "Col10"
 		(shape input)
 		(at 66.04 260.35 180)
 		(fields_autoplaced yes)
@@ -10063,7 +10063,7 @@
 			)
 		)
 	)
-	(global_label "Col7"
+	(global_label "Col9"
 		(shape input)
 		(at 66.04 262.89 180)
 		(fields_autoplaced yes)
@@ -12926,7 +12926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:Outline-MF40_R12"
+		(property "Footprint" "My-Fi Footprints:Outline-MF40_12W"
 			(at 349.25 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13603,7 +13603,7 @@
 	)
 	(symbol
 		(lib_id "My-Fi Symbols:MX_stab")
-		(at 234.95 130.81 0)
+		(at 182.88 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13613,7 +13613,7 @@
 		(dnp no)
 		(uuid "44529a21-331c-4558-8a6d-07f984b4f002")
 		(property "Reference" "S35"
-			(at 241.3 129.54 0)
+			(at 189.23 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13622,7 +13622,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 241.3 132.08 0)
+			(at 189.23 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13631,7 +13631,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
-			(at 234.95 128.27 0)
+			(at 182.88 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13642,7 +13642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 130.81 0)
+			(at 182.88 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13652,7 +13652,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 130.81 0)
+			(at 182.88 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20872,7 +20872,7 @@
 	)
 	(symbol
 		(lib_id "My-Fi Symbols:MX_stab")
-		(at 260.35 130.81 0)
+		(at 205.74 191.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20882,7 +20882,7 @@
 		(dnp no)
 		(uuid "c32ca4d4-b58c-41e7-a37a-f52edaf04e58")
 		(property "Reference" "S41"
-			(at 266.7 129.54 0)
+			(at 212.09 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20891,7 +20891,7 @@
 			)
 		)
 		(property "Value" "MX_stab"
-			(at 266.7 132.08 0)
+			(at 212.09 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20900,7 +20900,7 @@
 			)
 		)
 		(property "Footprint" "My-Fi Footprints:STAB_MX_2u"
-			(at 260.35 128.27 0)
+			(at 205.74 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20911,7 +20911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 130.81 0)
+			(at 205.74 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20921,7 +20921,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 130.81 0)
+			(at 205.74 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26667,6 +26667,17 @@
 				)
 			)
 		)
+	)
+	(text "Stabilizers"
+		(exclude_from_sim no)
+		(at 176.276 182.372 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d92a4855-e9a3-40af-bf9b-0ea8edce59fe")
 	)
 	(sheet_instances
 		(path "/"

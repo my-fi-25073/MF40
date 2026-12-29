@@ -218,6 +218,10 @@
           "registered e3b9c58eb004 MX1 / MX2 · MX 스위치 쌍"
         ],
         [
+          "hole_clearance|96120000|25000000|93621b07-9610-4a8f-ae1c-191406c04be5|c0b79350-4d04-49da-82b4-a668cffcac0b",
+          "registered c2e6b8a00409 MX6 / MX7 · MX 스위치 쌍"
+        ],
+        [
           "hole_to_hole|101200000|27381250|25b442d8-ebb2-45c5-aba7-05f8099245de|c503ec83-3925-43dc-820a-f40a46a5f634",
           "registered 1fef2fdf1341 MX6 / MX7 · MX 스위치 쌍"
         ],
