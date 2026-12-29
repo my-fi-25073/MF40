@@ -1,0 +1,7 @@
+(version 1)
+
+# 서로 다른 넷의 도선끼리만 0.127 mm. 패드, 비아, 홀, 존은 넷클래스 0.20 mm를 따르고
+# USB D+/D-는 쌍 간격과 옆 도선 모두 0.20 mm를 유지한다.
+(rule "Track to track 0.127"
+	(condition "A.Type == 'Track' && B.Type == 'Track' && A.NetName != B.NetName && A.NetName != 'DP' && A.NetName != 'DN' && B.NetName != 'DP' && B.NetName != 'DN'")
+	(constraint clearance (min 0.127mm)))
