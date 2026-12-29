@@ -20,7 +20,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 };
 
 // One active-high DIP indicator per layer, in Esc/Q/W/E order.
-static const pin_t indicators[] = {B10, B11, B5, B6};
+static const pin_t indicators[] = {B10, B11, A8, B14};
 
 static void show_layer(layer_state_t state) {
     uint8_t layer = get_highest_layer(state | default_layer_state);
