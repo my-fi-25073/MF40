@@ -5901,7 +5901,7 @@
 		(uuid "aa5463bd-a485-4097-9d65-7891813817fd")
 	)
 	(no_connect
-		(at 68.58 262.89)
+		(at 68.58 242.57)
 		(uuid "ad78f676-9851-4ea1-b2df-e2361a62614f")
 	)
 	(no_connect
@@ -5909,7 +5909,7 @@
 		(uuid "b12afc55-5dc1-4eff-aa57-d938f753b827")
 	)
 	(no_connect
-		(at 104.14 219.71)
+		(at 68.58 240.03)
 		(uuid "d2e7cce4-0bed-4988-a006-107b318c8acd")
 	)
 	(no_connect
@@ -9685,13 +9685,13 @@
 	)
 	(global_label "LED3"
 		(shape input)
-		(at 68.58 240.03 180)
+		(at 104.14 219.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "37f862d4-c558-48fd-ba13-4e3c4982eeb2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -9703,7 +9703,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -10141,7 +10141,7 @@
 	)
 	(global_label "LED4"
 		(shape input)
-		(at 68.58 242.57 180)
+		(at 68.58 262.89 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
