@@ -152,7 +152,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -458,7 +458,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -763,7 +763,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -16.66875 -9.525)
@@ -1068,7 +1068,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -16.66875 -9.525)
@@ -1374,7 +1374,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -1679,7 +1679,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -1985,7 +1985,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -2291,7 +2291,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -2597,7 +2597,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -2903,7 +2903,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -3209,7 +3209,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -3515,7 +3515,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -3819,6 +3819,12 @@
 		(path "/a2bf5d8f-94d1-4bf6-8531-ce88bc05d61f")
 		(sheetname "/")
 		(sheetfile "MF40-R13AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6690,7 +6696,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -6995,7 +7001,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -16.66875 -9.525)
@@ -7301,7 +7307,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -7607,7 +7613,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -7913,7 +7919,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -8235,7 +8241,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -8539,7 +8545,7 @@
 				(pins)
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -47.625 -10.85)
@@ -10005,7 +10011,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -10311,7 +10317,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -10616,7 +10622,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -10922,7 +10928,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -11228,7 +11234,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -11533,7 +11539,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -11839,7 +11845,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -12145,7 +12151,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -12451,7 +12457,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -12757,7 +12763,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -13063,7 +13069,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -13369,7 +13375,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -13675,7 +13681,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -13980,7 +13986,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -16.66875 -9.525)
@@ -14286,7 +14292,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -14592,7 +14598,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -14897,7 +14903,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -15203,7 +15209,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -15508,7 +15514,7 @@
 				(pins)
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 10.85)
@@ -16071,7 +16077,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -16377,7 +16383,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -16682,7 +16688,7 @@
 				(pins)
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 10.85)
@@ -17306,7 +17312,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -19396,7 +19402,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -19702,7 +19708,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -20008,7 +20014,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -20313,7 +20319,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -20619,7 +20625,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -20925,7 +20931,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -21230,7 +21236,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -21535,7 +21541,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -21841,7 +21847,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -22147,7 +22153,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -22469,7 +22475,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -22774,7 +22780,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -23080,7 +23086,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -23385,7 +23391,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -11.90625 -9.525)
@@ -23691,7 +23697,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -24013,7 +24019,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -24334,7 +24340,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -24639,7 +24645,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -24945,7 +24951,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -9.525 -9.525)
@@ -34330,6 +34336,12 @@
 		(path "/da16aee3-f683-4699-84c5-064ac712efa7")
 		(sheetname "/")
 		(sheetfile "MF40-R13AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34448,7 +34460,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9d9b76789af5b670db8e123c61b358b0.pdf"
+		(property "Datasheet" "https://product.torexsemi.com/system/files/series/xc6206.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -34460,7 +34472,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "3.3V 300mA Low Dropout Regulator, Fixed Output, SOT-23"
+		(property "Description" "3.3V 200mA Low Dropout Regulator, Fixed Output, SOT-23"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -34485,7 +34497,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "XC6206P332MR"
+		(property "MPN" "XC6206P332MR-G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34499,7 +34511,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "HXY MOSFET"
+		(property "Manufacturer" "TOREX"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34513,7 +34525,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "XC6206P332MR"
+		(property "Manufacturer Part Number" "XC6206P332MR-G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34527,7 +34539,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C5148692"
+		(property "LCSC Part Number" "C5446"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34555,7 +34567,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Rating" "3.3V 300mA"
+		(property "Rating" "3.3V 200mA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40893,7 +40905,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/61b8a52ad9f6bbda0838948a03e436a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1538.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -40930,7 +40942,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40944,7 +40956,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B472KB5NNNC"
+		(property "Manufacturer Part Number" "0402B472K500NT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40958,7 +40970,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL05B472KB5NNNC"
+		(property "MPN" "0402B472K500NT"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40972,7 +40984,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C84705"
+		(property "LCSC Part Number" "C1538"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47389,7 +47401,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15195.pdf"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -47440,7 +47452,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B103MB5NNNC"
+		(property "Manufacturer Part Number" "CL05B103KB5NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47454,7 +47466,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL05B103MB5NNNC"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47468,7 +47480,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C730430"
+		(property "LCSC Part Number" "C15195"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47514,6 +47526,12 @@
 		(path "/7acd6007-968d-4847-8464-bae198ea9163")
 		(sheetname "/")
 		(sheetfile "MF40-R13AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48090,7 +48108,7 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.2 1.2)
@@ -50508,7 +50526,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col2")
 			(pinfunction "PC13_2")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50529,7 +50547,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col1")
 			(pinfunction "PC14_3")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50550,7 +50568,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col0")
 			(pinfunction "PC15_4")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50697,7 +50715,7 @@
 			(roundrect_rratio 0.25)
 			(net "Row3")
 			(pinfunction "PA1_11")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50718,7 +50736,7 @@
 			(roundrect_rratio 0.25)
 			(net "Row2")
 			(pinfunction "PA2_12")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50739,7 +50757,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA3-Pad13)")
 			(pinfunction "PA3_13")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50760,7 +50778,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA4-Pad14)")
 			(pinfunction "PA4_14")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50781,7 +50799,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA5-Pad15)")
 			(pinfunction "PA5_15")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50802,7 +50820,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA6-Pad16)")
 			(pinfunction "PA6_16")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50823,7 +50841,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA7-Pad17)")
 			(pinfunction "PA7_17")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -50907,7 +50925,7 @@
 			(roundrect_rratio 0.25)
 			(net "Row1")
 			(pinfunction "PB10_21")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51117,7 +51135,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col6")
 			(pinfunction "PA10_31")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51243,7 +51261,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col5")
 			(pinfunction "PA14_37")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51285,7 +51303,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PB3-Pad39)")
 			(pinfunction "PB3_39")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51306,7 +51324,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PB4-Pad40)")
 			(pinfunction "PB4_40")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51369,7 +51387,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PB7-Pad43)")
 			(pinfunction "PB7_43")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -51532,7 +51550,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3ac5aea2c6d0ef59e7c328983fdc1e52.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C26083.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -51569,7 +51587,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "VISHAY"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51583,7 +51601,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CRCW04021M00FKED"
+		(property "Manufacturer Part Number" "0402WGF1004TCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51597,7 +51615,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CRCW04021M00FKED"
+		(property "MPN" "0402WGF1004TCE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51611,7 +51629,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C482082"
+		(property "LCSC Part Number" "C26083"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54501,7 +54519,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -54552,7 +54570,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A475KP5NRNC"
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54566,7 +54584,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54580,7 +54598,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C368809"
+		(property "LCSC Part Number" "C23733"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54772,7 +54790,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -54823,7 +54841,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A475KP5NRNC"
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54837,7 +54855,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -54851,7 +54869,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C368809"
+		(property "LCSC Part Number" "C23733"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")

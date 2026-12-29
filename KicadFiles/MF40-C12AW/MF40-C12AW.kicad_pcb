@@ -15920,6 +15920,12 @@
 		(path "/37b7a6ce-c578-4cdb-b124-2c2ab42af148")
 		(sheetname "/")
 		(sheetfile "MF40-C12AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30842,6 +30848,16 @@
 		(path "/4af7c33f-ac7c-4ebf-a0c9-f04c8ce08ba9")
 		(sheetname "/")
 		(sheetfile "MF40-C12AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "7" "44" "5" "6" "2" "3" "4" "18" "19" "20" "39" "40" "41" "42"
+					"43" "45" "46" "21" "22" "25" "26" "27" "28" "1" "24" "48" "35" "23"
+					"47" "9" "8" "36" "10" "11" "12" "13" "14" "15" "16" "17" "29" "30"
+					"31" "32" "33" "34" "37" "38"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31187,7 +31203,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PC14-Pad3)")
 			(pinfunction "PC14_3")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "53e7c8f6-4485-4276-ac78-342488fde469")
 		)
 		(pad "4" smd roundrect
@@ -31197,7 +31213,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PC15-Pad4)")
 			(pinfunction "PC15_4")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4f16ba6a-d386-4703-abfa-001553d07e6d")
 		)
 		(pad "5" smd roundrect
@@ -31277,7 +31293,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PA2-Pad12)")
 			(pinfunction "PA2_12")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "afcfefee-ef62-46eb-bef4-3be67d468269")
 		)
 		(pad "13" smd roundrect
@@ -31357,7 +31373,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col7")
 			(pinfunction "PB2_20")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "41594cd5-2019-4a96-9894-0a0e0233c8ad")
 		)
 		(pad "21" smd roundrect
@@ -31377,7 +31393,7 @@
 			(roundrect_rratio 0.25)
 			(net "LED1")
 			(pinfunction "PB11_22")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "d79adf61-561c-4d82-a496-cb4c0a408de1")
 		)
 		(pad "23" smd roundrect
@@ -31427,7 +31443,7 @@
 			(roundrect_rratio 0.25)
 			(net "Col8")
 			(pinfunction "PB14_27")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "2aba13e2-40fd-4aec-8f23-ac2d877ddc9d")
 		)
 		(pad "28" smd roundrect
@@ -32960,6 +32976,12 @@
 		(path "/4867e073-80a9-44af-80a4-d97d0101ad51")
 		(sheetname "/")
 		(sheetfile "MF40-C12AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38495,6 +38517,12 @@
 		(path "/84b90fdb-a372-4c80-b0ec-cff258e1b82d")
 		(sheetname "/")
 		(sheetfile "MF40-C12AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41200,6 +41228,12 @@
 		(path "/44356b5f-6be1-4901-a19c-ccbadf159833")
 		(sheetname "/")
 		(sheetfile "MF40-C12AW.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47370,7 +47404,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05B472KB5NNW.do"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1538.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -47394,7 +47428,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47408,7 +47442,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B472KB5NNWC"
+		(property "Manufacturer Part Number" "0402B472K500NT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -47422,7 +47456,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part Number" "C6150036"
+		(property "LCSC Part Number" "C1538"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
