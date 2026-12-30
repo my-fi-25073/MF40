@@ -321,7 +321,7 @@
           "solder_mask_bridge|43335625|80880000|8a633ee9-a6ff-4f1e-bf06-f2bdc5bd8e4b|c80dcd03-7dd5-4cfa-ba5b-4ad0e4ae8ee2",
           "registered 98aef6b92245 MX32 / MX33 · MX 스위치 쌍"
         ]
-      ],
+      ,["hole_clearance|184543750|82150000|4180d566-78cf-4053-b4f9-619a355f5d43|84f023ff-2e16-486a-a7ac-a545c3e8e884","registered 867e7f01cfce MX40 / MX39 · MX 스위치 쌍"],["hole_clearance|44050000|82150000|c80dcd03-7dd5-4cfa-ba5b-4ad0e4ae8ee2|8a633ee9-a6ff-4f1e-bf06-f2bdc5bd8e4b","registered c88127e579bc MX33 / MX32 · MX 스위치 쌍"]],
       "meta": {
         "version": 2
       },

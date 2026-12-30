@@ -6680,7 +6680,7 @@
 		(uuid "520add8f-cd96-491d-93a6-c5b087aa8e72")
 	)
 	(no_connect
-		(at 105.41 205.74)
+		(at 105.41 220.98)
 		(uuid "6e6b87f7-4fb4-4327-ae0c-93061b6ea391")
 	)
 	(no_connect
@@ -6692,7 +6692,7 @@
 		(uuid "9c546a0b-94d7-4dfb-890d-ca071168d85f")
 	)
 	(no_connect
-		(at 105.41 236.22)
+		(at 69.85 259.08)
 		(uuid "a09f031b-2c3a-4cf9-93c6-7b2a921a20a1")
 	)
 	(no_connect
@@ -8661,7 +8661,7 @@
 			)
 		)
 	)
-	(global_label "Col0"
+	(global_label "Col6"
 		(shape input)
 		(at 105.41 210.82 0)
 		(fields_autoplaced yes)
@@ -8673,7 +8673,7 @@
 		)
 		(uuid "18b5ea61-f00f-4d40-98e4-f8a12c6f919c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 210.82 0)
+			(at 112.6889 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8709,7 +8709,7 @@
 			)
 		)
 	)
-	(global_label "LED3"
+	(global_label "Col0"
 		(shape input)
 		(at 69.85 251.46 180)
 		(fields_autoplaced yes)
@@ -8721,7 +8721,7 @@
 		)
 		(uuid "1ffd9b12-9e60-4aa9-b9ce-cde326f384cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 251.46 0)
+			(at 62.5711 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8733,7 +8733,7 @@
 			)
 		)
 	)
-	(global_label "LED2"
+	(global_label "Col1"
 		(shape input)
 		(at 69.85 231.14 180)
 		(fields_autoplaced yes)
@@ -8745,7 +8745,7 @@
 		)
 		(uuid "21f2206f-c680-4d05-81a8-8888e46d0158")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 231.14 0)
+			(at 62.5711 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8829,7 +8829,7 @@
 			)
 		)
 	)
-	(global_label "Col7"
+	(global_label "LED4"
 		(shape input)
 		(at 69.85 238.76 180)
 		(fields_autoplaced yes)
@@ -8841,7 +8841,7 @@
 		)
 		(uuid "322d0408-bbfd-428b-97be-b42968dc146b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 238.76 0)
+			(at 62.0269 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8853,7 +8853,7 @@
 			)
 		)
 	)
-	(global_label "Col6"
+	(global_label "Row0"
 		(shape input)
 		(at 69.85 241.3 180)
 		(fields_autoplaced yes)
@@ -8901,7 +8901,7 @@
 			)
 		)
 	)
-	(global_label "Col1"
+	(global_label "Col5"
 		(shape input)
 		(at 105.41 213.36 0)
 		(fields_autoplaced yes)
@@ -8913,7 +8913,7 @@
 		)
 		(uuid "46f79772-abdd-45c1-a8bc-1a740ea07df7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 213.36 0)
+			(at 112.6889 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8925,7 +8925,7 @@
 			)
 		)
 	)
-	(global_label "Col4"
+	(global_label "Col7"
 		(shape input)
 		(at 105.41 208.28 0)
 		(fields_autoplaced yes)
@@ -8937,7 +8937,7 @@
 		)
 		(uuid "4762a4e8-e892-4dc5-b5a0-7433f1b17a26")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 208.28 0)
+			(at 112.6889 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8997,19 +8997,19 @@
 			)
 		)
 	)
-	(global_label "Row1"
+	(global_label "LED1"
 		(shape input)
-		(at 69.85 259.08 180)
+		(at 105.41 236.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "5830b026-a3a7-4344-8d8a-6a7ae53a4c74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 259.08 0)
+			(at 113.2331 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9017,7 +9017,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -9069,7 +9069,7 @@
 			)
 		)
 	)
-	(global_label "Row3"
+	(global_label "Row2"
 		(shape input)
 		(at 105.41 203.2 0)
 		(fields_autoplaced yes)
@@ -9081,7 +9081,7 @@
 		)
 		(uuid "67132149-ab15-4e99-be25-dd6d603630f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 203.2 0)
+			(at 113.3542 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9105,7 +9105,7 @@
 		)
 		(uuid "68c024c8-2fd9-4e09-b668-936a64fc449b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 226.06 0)
+			(at 62.5711 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9165,7 +9165,7 @@
 			)
 		)
 	)
-	(global_label "Col5"
+	(global_label "Col9"
 		(shape input)
 		(at 69.85 243.84 180)
 		(fields_autoplaced yes)
@@ -9177,7 +9177,7 @@
 		)
 		(uuid "75818320-16c0-4706-858b-5636cd5867f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 243.84 0)
+			(at 62.5711 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9309,7 +9309,7 @@
 			)
 		)
 	)
-	(global_label "Col2"
+	(global_label "Col4"
 		(shape input)
 		(at 105.41 215.9 0)
 		(fields_autoplaced yes)
@@ -9321,7 +9321,7 @@
 		)
 		(uuid "8f89e887-0e6b-403b-ae98-1110d4d40b5c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 215.9 0)
+			(at 112.6889 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +9357,7 @@
 			)
 		)
 	)
-	(global_label "Col8"
+	(global_label "LED3"
 		(shape input)
 		(at 69.85 236.22 180)
 		(fields_autoplaced yes)
@@ -9369,7 +9369,7 @@
 		)
 		(uuid "99793d13-cf85-4684-859f-85e6101e1cd5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 236.22 0)
+			(at 62.0269 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9549,7 +9549,7 @@
 			)
 		)
 	)
-	(global_label "Col9"
+	(global_label "LED2"
 		(shape input)
 		(at 69.85 233.68 180)
 		(fields_autoplaced yes)
@@ -9561,7 +9561,7 @@
 		)
 		(uuid "d3f0ad47-1a35-4d22-95d7-fbf81a59f9cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 233.68 0)
+			(at 62.0269 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9573,7 +9573,7 @@
 			)
 		)
 	)
-	(global_label "LED1"
+	(global_label "Col2"
 		(shape input)
 		(at 69.85 228.6 180)
 		(fields_autoplaced yes)
@@ -9585,7 +9585,7 @@
 		)
 		(uuid "d6622730-0eb7-4c66-834f-939464b354c5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.9058 228.6 0)
+			(at 62.5711 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9597,7 +9597,7 @@
 			)
 		)
 	)
-	(global_label "LED4"
+	(global_label "Row1"
 		(shape input)
 		(at 69.85 254 180)
 		(fields_autoplaced yes)
@@ -9645,9 +9645,9 @@
 			)
 		)
 	)
-	(global_label "Row0"
+	(global_label "Col8"
 		(shape input)
-		(at 105.41 220.98 0)
+		(at 105.41 205.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9657,7 +9657,7 @@
 		)
 		(uuid "eeb04b3b-65ae-4d20-a9b3-4f649b33ca38")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 220.98 0)
+			(at 112.6889 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9669,7 +9669,7 @@
 			)
 		)
 	)
-	(global_label "Row2"
+	(global_label "Row3"
 		(shape input)
 		(at 105.41 200.66 0)
 		(fields_autoplaced yes)
@@ -9681,7 +9681,7 @@
 		)
 		(uuid "fe8ff719-28fb-488e-9d65-e689a864fdac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.9957 200.66 0)
+			(at 113.3542 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15802,7 +15802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My-Fi Footprints:Logo-MyFi_Silk"
+		(property "Footprint" "My-Fi Footprints:Logo-MyFi_10.5mm_Silk"
 			(at 228.6 189.23 0)
 			(hide yes)
 			(show_name no)
