@@ -709,7 +709,7 @@
           "solder_mask_bridge|62385625|80880000|9afb0a08-521e-491c-873e-1c21a1cd23ab|86f38c0d-784b-4d28-beb4-979f3cde9589",
           "registered fa5233e22d4c MX38 / MX39 · MX 스위치 쌍"
         ]
-      ],
+      ,["hole_clearance|175018750|82150000|d0c54167-bf11-4359-814e-2525a64325aa|103c654c-0e9e-4b55-8062-83af74157cb7","registered 3f09addf8880 MX44 / MX43 · MX 스위치 쌍"],["hole_clearance|207245000|22618750|787dd898-e77b-4ea9-acb7-92f27ad59a85|bac14815-4a61-4db9-8213-2d9390844303","registered 477f20a3f76c MX11 / S13 · MX 관통 패드·홀과 다른 홀"],["hole_clearance|213118750|82150000|bd13f2d4-d7f2-428c-8643-92aa07897e42|3001757a-4653-44e6-be69-021a1d1d3d4c","registered ed6eab65763e MX48 / MX47 · MX 스위치 쌍"],["hole_clearance|63100000|82150000|86f38c0d-784b-4d28-beb4-979f3cde9589|9afb0a08-521e-491c-873e-1c21a1cd23ab","registered 2624bfd47778 MX39 / MX38 · MX 스위치 쌍"]],
       "meta": {
         "version": 2
       },
