@@ -12,10 +12,10 @@ typedef bool (*key_handler_t)(bool pressed, os_variant_t host);
 // 효과 비트 매크로는 my_effect.h에서 제공
 
 // LED 핀 정의
-#define LED_PIN_0 B11
-#define LED_PIN_1 B10
-#define LED_PIN_2 B2
-#define LED_PIN_3 B1
+#define LED_PIN_0 A5
+#define LED_PIN_1 A7
+#define LED_PIN_2 B1
+#define LED_PIN_3 B10
 
 #define PIN_COUNT 4
 static const pin_t kPins[PIN_COUNT] = {LED_PIN_0, LED_PIN_1, LED_PIN_2, LED_PIN_3};

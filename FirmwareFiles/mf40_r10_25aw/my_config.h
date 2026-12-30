@@ -43,7 +43,7 @@ enum custom_value_id {
 };
 #endif
 
-// LED 인덱스 순서 사용: 0:B11(LED1), 1:B10(LED2), 2:B2(LED3), 3:B1(LED4)
+// LED 인덱스 순서 사용: 0:A5(LED1), 1:A7(LED2), 2:B1(LED3), 3:B10(LED4)
 uint8_t my_config_get_led_flags(uint8_t idx);
 void my_config_set_led_flags(uint8_t idx, uint8_t flags);
 

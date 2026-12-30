@@ -1,12 +1,12 @@
 #pragma once
 
-// LED Pins: B11(LED1), B10(LED2), B2(LED3), B1(LED4)
+// LED Pins: A5(LED1), A7(LED2), B1(LED3), B10(LED4)
 
 // // LED Indicators 설정
-// #define LED_1_PIN B11
-// #define LED_2_PIN B10
-// #define LED_3_PIN B2
-// #define LED_4_PIN B1
+// #define LED_1_PIN A5
+// #define LED_2_PIN A7
+// #define LED_3_PIN B1
+// #define LED_4_PIN B10
 
 // // LED가 켜질 때의 핀 상태 (1: HIGH, 0: LOW)
 // #define LED_PIN_ON_STATE 1
