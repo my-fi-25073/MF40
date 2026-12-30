@@ -29494,7 +29494,7 @@
 			)
 		)
 	)
-	(global_label "Col6"
+	(global_label "Row1"
 		(shape input)
 		(at 69.85 233.68 180)
 		(fields_autoplaced yes)
@@ -29518,7 +29518,7 @@
 			)
 		)
 	)
-	(global_label "Row1"
+	(global_label "Col11"
 		(shape input)
 		(at 69.85 236.22 180)
 		(fields_autoplaced yes)
@@ -29542,7 +29542,7 @@
 			)
 		)
 	)
-	(global_label "Col11"
+	(global_label "Col10"
 		(shape input)
 		(at 69.85 238.76 180)
 		(fields_autoplaced yes)
@@ -29566,7 +29566,7 @@
 			)
 		)
 	)
-	(global_label "Col10"
+	(global_label "Col9"
 		(shape input)
 		(at 69.85 241.3 180)
 		(fields_autoplaced yes)
@@ -29590,7 +29590,7 @@
 			)
 		)
 	)
-	(global_label "Col9"
+	(global_label "Col8"
 		(shape input)
 		(at 69.85 243.84 180)
 		(fields_autoplaced yes)
@@ -29638,7 +29638,7 @@
 			)
 		)
 	)
-	(global_label "Col8"
+	(global_label "Col7"
 		(shape input)
 		(at 69.85 246.38 180)
 		(fields_autoplaced yes)
@@ -29662,7 +29662,7 @@
 			)
 		)
 	)
-	(global_label "Col7"
+	(global_label "Col6"
 		(shape input)
 		(at 69.85 248.92 180)
 		(fields_autoplaced yes)

@@ -373,7 +373,7 @@
           "pth_inside_courtyard|83420000|30080000|e5a3cad0-cf8e-4cd3-9a13-9a35f566d811|cc0e88ad-d54c-4937-8437-5ce996b821de",
           "registered 1bd80a2efced LED4 / MX4 · MX 내부 DIP LED"
         ]
-      ],
+      ,["hole_clearance|141681250|73895000|c652d1e9-cebc-4a6b-be89-68e412c09e15|1a579eaf-639d-4f3c-ba6d-c1fe409d245c","registered 180be04a161c MX45 / S44 · MX 관통 패드·홀과 다른 홀"]],
       "meta": {
         "version": 2
       },
