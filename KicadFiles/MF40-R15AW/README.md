@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF40-R15AW/README.md)
 
-[![MF40-R15AW layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@144463e1edcddeed690c98baefaf598f6225f7be/layouts/MF40-R15AW/multi-layout.png)](../../layouts/MF40-R15AW/multi-layout.json)
+[![MF40-R15AW layout options](../../layouts/MF40-R15AW/multi-layout.png)](../../layouts/MF40-R15AW/multi-layout.json)
 
 Choose one right Shift option (green) and one bottom row (purple) for 6 layouts with 49–54 keys. Gray keys are shared.
 
@@ -19,4 +19,4 @@ The 4 × 15 matrix has 54 inputs across 62 switch positions. Rows follow the phy
 
 ## Render
 
-![MF40-R15AW PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@144463e1edcddeed690c98baefaf598f6225f7be/images/MF40-R15AW-render.png)
+![MF40-R15AW PCB, front, back and angled views](../../images/MF40-R15AW-render.png)

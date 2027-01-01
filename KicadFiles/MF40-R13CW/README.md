@@ -24,4 +24,4 @@ Case fit, stabilizer retention and solderability have not been tested on a physi
 
 ## Render
 
-![MF40-R13CW PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@82054a5cb6990ed6e8d05b20dd2746c69d655be7/images/MF40-R13CW-render.png)
+![MF40-R13CW PCB, front, back and angled views](../../images/MF40-R13CW-render.png)
