@@ -19,6 +19,7 @@ MF series PCBs are designed to hold switches securely in plateless builds and fi
 | [**MF40-R13BH**](KicadFiles/MF40-R13BH/README.md) | 13U·12Col | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@33ca48824145b8321000b080f48e7f1cbcd7ea11/images/MF40-R13BH.png" alt="MF40-R13BH PCB, front view" width="300">](KicadFiles/MF40-R13BH/README.md) |
 | [**MF40-R13.5AW**](KicadFiles/MF40-R13.5AW/README.md) | 13.5U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@82054a5cb6990ed6e8d05b20dd2746c69d655be7/images/MF40-R13.5AW.png" alt="MF40-R13.5AW PCB, front view" width="300">](KicadFiles/MF40-R13.5AW/README.md) |
 | [**MF40-R13.75AW**](KicadFiles/MF40-R13.75AW/README.md) | 13.75U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@03c5aa7d60972af3c5f11b748f49620c406e6353/images/MF40-R13.75AW.png" alt="MF40-R13.75AW PCB, front view" width="300">](KicadFiles/MF40-R13.75AW/README.md) |
+| [**MF40-R15AW**](KicadFiles/MF40-R15AW/README.md) | 15U | [<img src="https://cdn.jsdelivr.net/gh/my-fi-25073/MF40@144463e1edcddeed690c98baefaf598f6225f7be/images/MF40-R15AW.png" alt="MF40-R15AW PCB, front view" width="300">](KicadFiles/MF40-R15AW/README.md) |
 
 [Original hardware designs by MYFI · MIT](LICENSE)　 [QMK firmware · GNU GPL and file notices](FirmwareFiles/LICENSE.md)
 
