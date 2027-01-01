@@ -18,5 +18,6 @@ The QMK firmware in this directory is distributed under the GNU General Public L
 - MF40-R13.5AW (original PCB) keymaps ([default](mf40_r13_5aw/keymaps/default/keymap.c), [via](mf40_r13_5aw/keymaps/via/keymap.c)) — `GPL-2.0-or-later`
 - MF40-R13.5AW keymaps ([default](mf40_r13_5aw_v2/keymaps/default/keymap.c), [via](mf40_r13_5aw_v2/keymaps/via/keymap.c)) — `GPL-2.0-or-later`
 - MF40-R13.75AW keymaps ([default](mf40_r13_75aw/keymaps/default/keymap.c), [via](mf40_r13_75aw/keymaps/via/keymap.c)) — `GPL-2.0-or-later`
+- MF40-R15AW keymaps ([default](mf40_r15aw/keymaps/default/keymap.c), [via](mf40_r15aw/keymaps/via/keymap.c)) — `GPL-2.0-or-later`
 
 [GNU GPL v2](../LICENSES/GPL-2.0.txt)
